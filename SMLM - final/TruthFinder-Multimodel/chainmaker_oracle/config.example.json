@@ -1,0 +1,31 @@
+{
+  "chain": {
+    "command": ["wsl.exe", "-d", "Ubuntu", "--exec", "/home/YOUR_LINUX_USER/multimodal-chain/chainmaker-go/bin/cmc"],
+    "sdk_config": "/home/YOUR_LINUX_USER/multimodal-chain/sdk_config.yml",
+    "abi_file": "/home/YOUR_LINUX_USER/multimodal-chain/contract/build/MultimodalOracle.abi",
+    "contract_name": "multimodal_oracle",
+    "timeout_seconds": 90
+  },
+  "datasets": {
+    "weather": "decentralized_truth_discovery/data_agent-50_WeatherPicture-10/pic_demo.json",
+    "audio": "decentralized_truth_discovery/data_agent-50_MIMIIAudio-10/audio_demo.json",
+    "video": "decentralized_truth_discovery/data_agent-50_CDnet2014Video-10/video_demo.json"
+  },
+  "replay": {
+    "workers": 8,
+    "device": "auto",
+    "local_files_only": true,
+    "clip_model": "Y:/SMLM/image-models/clip-vit-base-patch32",
+    "chart_model": "Y:/SMLM/image-models/PP-Chart2Table_safetensors",
+    "beats_checkpoint": "Y:/SMLM/audio-models/BEATs_iter3_plus_AS2M.pt",
+    "ffmpeg": null,
+    "model": null
+  },
+  "publication": {
+    "directory": "published",
+    "host": "127.0.0.1",
+    "port": 8091,
+    "public_base_url": "http://127.0.0.1:8091"
+  },
+  "poll_seconds": 3
+}
