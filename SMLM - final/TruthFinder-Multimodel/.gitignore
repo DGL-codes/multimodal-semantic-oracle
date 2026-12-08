@@ -1,0 +1,9 @@
+decentralized_truth_discovery/data_agent-10
+decentralized_truth_discovery/data_agent-50_news-300
+decentralized_truth_discovery/data_agent-50_weather-300
+decentralized_truth_discovery/data_CLLM
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+decentralized_truth_discovery/core/circuits/snarkjs_artifacts/semantic_batch_*/

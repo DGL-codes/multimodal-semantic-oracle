@@ -1,0 +1,2408 @@
+{
+  "description": "300 distinct cities: 293 prefecture-level cities, 4 municipalities, and Kunshan, Yiwu, Jinghong. First three are Beijing, Shanghai, Shenyang. Remaining prefecture-level cities follow administrative-code order. Coordinates represent a city-center point, not an administrative-area average.",
+  "coordinate_source": "https://github.com/public-wheels/china-cities",
+  "administrative_name_source": "https://github.com/modood/Administrative-divisions-of-China",
+  "coordinate_license": "MIT License\n\nCopyright (c) 2017 Drfish\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "cities": [
+    {
+      "id": "CN101010100",
+      "name": "北京",
+      "name_en": "Beijing",
+      "province": "北京",
+      "latitude": 39.904989,
+      "longitude": 116.405285
+    },
+    {
+      "id": "CN101020100",
+      "name": "上海",
+      "name_en": "Shanghai",
+      "province": "上海",
+      "latitude": 31.231706,
+      "longitude": 121.472644
+    },
+    {
+      "id": "CN101070101",
+      "name": "沈阳",
+      "name_en": "Shenyang",
+      "province": "辽宁",
+      "latitude": 41.796767,
+      "longitude": 123.429096
+    },
+    {
+      "id": "CN101090101",
+      "name": "石家庄",
+      "name_en": "Shijiazhuang",
+      "province": "河北",
+      "latitude": 38.045474,
+      "longitude": 114.502461
+    },
+    {
+      "id": "CN101090501",
+      "name": "唐山",
+      "name_en": "Tangshan",
+      "province": "河北",
+      "latitude": 39.635113,
+      "longitude": 118.175393
+    },
+    {
+      "id": "CN101091101",
+      "name": "秦皇岛",
+      "name_en": "Qinhuangdao",
+      "province": "河北",
+      "latitude": 39.942531,
+      "longitude": 119.586579
+    },
+    {
+      "id": "CN101091001",
+      "name": "邯郸",
+      "name_en": "Handan",
+      "province": "河北",
+      "latitude": 36.612273,
+      "longitude": 114.490686
+    },
+    {
+      "id": "CN101090901",
+      "name": "邢台",
+      "name_en": "Xingtai",
+      "province": "河北",
+      "latitude": 37.05073,
+      "longitude": 114.561132
+    },
+    {
+      "id": "CN101090201",
+      "name": "保定",
+      "name_en": "Baoding",
+      "province": "河北",
+      "latitude": 38.867657,
+      "longitude": 115.482331
+    },
+    {
+      "id": "CN101090301",
+      "name": "张家口",
+      "name_en": "Zhangjiakou",
+      "province": "河北",
+      "latitude": 40.811901,
+      "longitude": 114.884091
+    },
+    {
+      "id": "CN101090402",
+      "name": "承德",
+      "name_en": "Chengde",
+      "province": "河北",
+      "latitude": 40.976204,
+      "longitude": 117.939152
+    },
+    {
+      "id": "CN101090701",
+      "name": "沧州",
+      "name_en": "Cangzhou",
+      "province": "河北",
+      "latitude": 38.310582,
+      "longitude": 116.857461
+    },
+    {
+      "id": "CN101090601",
+      "name": "廊坊",
+      "name_en": "Langfang",
+      "province": "河北",
+      "latitude": 39.523927,
+      "longitude": 116.704441
+    },
+    {
+      "id": "CN101090801",
+      "name": "衡水",
+      "name_en": "Hengshui",
+      "province": "河北",
+      "latitude": 37.735097,
+      "longitude": 115.665993
+    },
+    {
+      "id": "CN101100101",
+      "name": "太原",
+      "name_en": "Taiyuan",
+      "province": "山西",
+      "latitude": 37.857014,
+      "longitude": 112.549248
+    },
+    {
+      "id": "CN101100201",
+      "name": "大同",
+      "name_en": "Datong",
+      "province": "山西",
+      "latitude": 40.090511,
+      "longitude": 113.301438
+    },
+    {
+      "id": "CN101100301",
+      "name": "阳泉",
+      "name_en": "Yangquan",
+      "province": "山西",
+      "latitude": 37.861188,
+      "longitude": 113.583285
+    },
+    {
+      "id": "CN101100501",
+      "name": "长治",
+      "name_en": "Changzhi",
+      "province": "山西",
+      "latitude": 36.191112,
+      "longitude": 113.113556
+    },
+    {
+      "id": "CN101100601",
+      "name": "晋城",
+      "name_en": "Jincheng",
+      "province": "山西",
+      "latitude": 35.497553,
+      "longitude": 112.851274
+    },
+    {
+      "id": "CN101100901",
+      "name": "朔州",
+      "name_en": "Shuozhou",
+      "province": "山西",
+      "latitude": 39.331261,
+      "longitude": 112.433387
+    },
+    {
+      "id": "CN101100401",
+      "name": "晋中",
+      "name_en": "Jinzhong",
+      "province": "山西",
+      "latitude": 37.696495,
+      "longitude": 112.736465
+    },
+    {
+      "id": "CN101100801",
+      "name": "运城",
+      "name_en": "Yuncheng",
+      "province": "山西",
+      "latitude": 35.022778,
+      "longitude": 111.003957
+    },
+    {
+      "id": "CN101101001",
+      "name": "忻州",
+      "name_en": "Xinzhou",
+      "province": "山西",
+      "latitude": 38.41769,
+      "longitude": 112.733538
+    },
+    {
+      "id": "CN101100701",
+      "name": "临汾",
+      "name_en": "Linfen",
+      "province": "山西",
+      "latitude": 36.08415,
+      "longitude": 111.517973
+    },
+    {
+      "id": "CN101101100",
+      "name": "吕梁",
+      "name_en": "Lvliang",
+      "province": "山西",
+      "latitude": 37.524366,
+      "longitude": 111.134335
+    },
+    {
+      "id": "CN101080101",
+      "name": "呼和浩特",
+      "name_en": "Huhehaote",
+      "province": "内蒙古",
+      "latitude": 40.818311,
+      "longitude": 111.670801
+    },
+    {
+      "id": "CN101080201",
+      "name": "包头",
+      "name_en": "Baotou",
+      "province": "内蒙古",
+      "latitude": 40.658168,
+      "longitude": 109.840405
+    },
+    {
+      "id": "CN101080301",
+      "name": "乌海",
+      "name_en": "Wuhai",
+      "province": "内蒙古",
+      "latitude": 39.673734,
+      "longitude": 106.825563
+    },
+    {
+      "id": "CN101080601",
+      "name": "赤峰",
+      "name_en": "Chifeng",
+      "province": "内蒙古",
+      "latitude": 42.275317,
+      "longitude": 118.956806
+    },
+    {
+      "id": "CN101080501",
+      "name": "通辽",
+      "name_en": "Tongliao",
+      "province": "内蒙古",
+      "latitude": 43.617429,
+      "longitude": 122.263119
+    },
+    {
+      "id": "CN101080701",
+      "name": "鄂尔多斯",
+      "name_en": "Eerduosi",
+      "province": "内蒙古",
+      "latitude": 39.817179,
+      "longitude": 109.99029
+    },
+    {
+      "id": "CN101081013",
+      "name": "呼伦贝尔",
+      "name_en": "Hulunbeier",
+      "province": "内蒙古",
+      "latitude": 49.215333,
+      "longitude": 119.758168
+    },
+    {
+      "id": "CN101080811",
+      "name": "巴彦淖尔",
+      "name_en": "Bayannaoer",
+      "province": "内蒙古",
+      "latitude": 40.757402,
+      "longitude": 107.416959
+    },
+    {
+      "id": "CN101080405",
+      "name": "乌兰察布",
+      "name_en": "Wulanchabu",
+      "province": "内蒙古",
+      "latitude": 41.034126,
+      "longitude": 113.114543
+    },
+    {
+      "id": "CN101070201",
+      "name": "大连",
+      "name_en": "Dalian",
+      "province": "辽宁",
+      "latitude": 38.91459,
+      "longitude": 121.618622
+    },
+    {
+      "id": "CN101070301",
+      "name": "鞍山",
+      "name_en": "Anshan",
+      "province": "辽宁",
+      "latitude": 41.110626,
+      "longitude": 122.995632
+    },
+    {
+      "id": "CN101070401",
+      "name": "抚顺",
+      "name_en": "Fushun",
+      "province": "辽宁",
+      "latitude": 41.922644,
+      "longitude": 124.097979
+    },
+    {
+      "id": "CN101070501",
+      "name": "本溪",
+      "name_en": "Benxi",
+      "province": "辽宁",
+      "latitude": 41.297909,
+      "longitude": 123.770519
+    },
+    {
+      "id": "CN101070601",
+      "name": "丹东",
+      "name_en": "Dandong",
+      "province": "辽宁",
+      "latitude": 40.124296,
+      "longitude": 124.383044
+    },
+    {
+      "id": "CN101070701",
+      "name": "锦州",
+      "name_en": "Jinzhou",
+      "province": "辽宁",
+      "latitude": 41.119269,
+      "longitude": 121.135742
+    },
+    {
+      "id": "CN101070801",
+      "name": "营口",
+      "name_en": "Yingkou",
+      "province": "辽宁",
+      "latitude": 40.667432,
+      "longitude": 122.235151
+    },
+    {
+      "id": "CN101070901",
+      "name": "阜新",
+      "name_en": "Fuxin",
+      "province": "辽宁",
+      "latitude": 42.058607,
+      "longitude": 121.743125
+    },
+    {
+      "id": "CN101071001",
+      "name": "辽阳",
+      "name_en": "Liaoyang",
+      "province": "辽宁",
+      "latitude": 41.269402,
+      "longitude": 123.18152
+    },
+    {
+      "id": "CN101071301",
+      "name": "盘锦",
+      "name_en": "Panjin",
+      "province": "辽宁",
+      "latitude": 41.124484,
+      "longitude": 122.06957
+    },
+    {
+      "id": "CN101071101",
+      "name": "铁岭",
+      "name_en": "Tieling",
+      "province": "辽宁",
+      "latitude": 42.223316,
+      "longitude": 123.725669
+    },
+    {
+      "id": "CN101071201",
+      "name": "朝阳",
+      "name_en": "Chaoyang",
+      "province": "辽宁",
+      "latitude": 41.576758,
+      "longitude": 120.451176
+    },
+    {
+      "id": "CN101071401",
+      "name": "葫芦岛",
+      "name_en": "Huludao",
+      "province": "辽宁",
+      "latitude": 40.755572,
+      "longitude": 120.856394
+    },
+    {
+      "id": "CN101060101",
+      "name": "长春",
+      "name_en": "Changchun",
+      "province": "吉林",
+      "latitude": 43.886841,
+      "longitude": 125.3245
+    },
+    {
+      "id": "CN101060201",
+      "name": "吉林",
+      "name_en": "Jilin",
+      "province": "吉林",
+      "latitude": 43.843577,
+      "longitude": 126.55302
+    },
+    {
+      "id": "CN101060401",
+      "name": "四平",
+      "name_en": "Siping",
+      "province": "吉林",
+      "latitude": 43.170344,
+      "longitude": 124.370785
+    },
+    {
+      "id": "CN101060701",
+      "name": "辽源",
+      "name_en": "Liaoyuan",
+      "province": "吉林",
+      "latitude": 42.902692,
+      "longitude": 125.145349
+    },
+    {
+      "id": "CN101060501",
+      "name": "通化",
+      "name_en": "Tonghua",
+      "province": "吉林",
+      "latitude": 41.721177,
+      "longitude": 125.936501
+    },
+    {
+      "id": "CN101060901",
+      "name": "白山",
+      "name_en": "Baishan",
+      "province": "吉林",
+      "latitude": 41.942505,
+      "longitude": 126.427839
+    },
+    {
+      "id": "CN101060801",
+      "name": "松原",
+      "name_en": "Songyuan",
+      "province": "吉林",
+      "latitude": 45.118243,
+      "longitude": 124.823608
+    },
+    {
+      "id": "CN101060601",
+      "name": "白城",
+      "name_en": "Baicheng",
+      "province": "吉林",
+      "latitude": 45.619026,
+      "longitude": 122.841114
+    },
+    {
+      "id": "CN101050101",
+      "name": "哈尔滨",
+      "name_en": "Haerbin",
+      "province": "黑龙江",
+      "latitude": 45.756967,
+      "longitude": 126.642464
+    },
+    {
+      "id": "CN101050201",
+      "name": "齐齐哈尔",
+      "name_en": "Qiqihaer",
+      "province": "黑龙江",
+      "latitude": 47.342081,
+      "longitude": 123.95792
+    },
+    {
+      "id": "CN101051101",
+      "name": "鸡西",
+      "name_en": "Jixi",
+      "province": "黑龙江",
+      "latitude": 45.300046,
+      "longitude": 130.975966
+    },
+    {
+      "id": "CN101051201",
+      "name": "鹤岗",
+      "name_en": "Hegang",
+      "province": "黑龙江",
+      "latitude": 47.332085,
+      "longitude": 130.277487
+    },
+    {
+      "id": "CN101051301",
+      "name": "双鸭山",
+      "name_en": "Shuangyashan",
+      "province": "黑龙江",
+      "latitude": 46.643442,
+      "longitude": 131.157304
+    },
+    {
+      "id": "CN101050901",
+      "name": "大庆",
+      "name_en": "Daqing",
+      "province": "黑龙江",
+      "latitude": 46.590734,
+      "longitude": 125.11272
+    },
+    {
+      "id": "CN101050801",
+      "name": "伊春",
+      "name_en": "Yichun",
+      "province": "黑龙江",
+      "latitude": 47.726851,
+      "longitude": 128.899284
+    },
+    {
+      "id": "CN101050401",
+      "name": "佳木斯",
+      "name_en": "Jiamusi",
+      "province": "黑龙江",
+      "latitude": 46.809606,
+      "longitude": 130.361634
+    },
+    {
+      "id": "CN101051002",
+      "name": "七台河",
+      "name_en": "Qitaihe",
+      "province": "黑龙江",
+      "latitude": 45.771266,
+      "longitude": 131.015584
+    },
+    {
+      "id": "CN101050301",
+      "name": "牡丹江",
+      "name_en": "Mudanjiang",
+      "province": "黑龙江",
+      "latitude": 44.582962,
+      "longitude": 129.618602
+    },
+    {
+      "id": "CN101050601",
+      "name": "黑河",
+      "name_en": "Heihe",
+      "province": "黑龙江",
+      "latitude": 50.249585,
+      "longitude": 127.499023
+    },
+    {
+      "id": "CN101050501",
+      "name": "绥化",
+      "name_en": "Suihua",
+      "province": "黑龙江",
+      "latitude": 46.637393,
+      "longitude": 126.99293
+    },
+    {
+      "id": "CN101190101",
+      "name": "南京",
+      "name_en": "Nanjing",
+      "province": "江苏",
+      "latitude": 32.041544,
+      "longitude": 118.767413
+    },
+    {
+      "id": "CN101190201",
+      "name": "无锡",
+      "name_en": "Wuxi",
+      "province": "江苏",
+      "latitude": 31.574729,
+      "longitude": 120.301663
+    },
+    {
+      "id": "CN101190801",
+      "name": "徐州",
+      "name_en": "Xuzhou",
+      "province": "江苏",
+      "latitude": 34.261792,
+      "longitude": 117.184811
+    },
+    {
+      "id": "CN101191101",
+      "name": "常州",
+      "name_en": "Changzhou",
+      "province": "江苏",
+      "latitude": 31.772752,
+      "longitude": 119.946973
+    },
+    {
+      "id": "CN101190401",
+      "name": "苏州",
+      "name_en": "Suzhou",
+      "province": "江苏",
+      "latitude": 31.299379,
+      "longitude": 120.619585
+    },
+    {
+      "id": "CN101190501",
+      "name": "南通",
+      "name_en": "Nantong",
+      "province": "江苏",
+      "latitude": 32.016212,
+      "longitude": 120.864608
+    },
+    {
+      "id": "CN101191001",
+      "name": "连云港",
+      "name_en": "Lianyungang",
+      "province": "江苏",
+      "latitude": 34.600018,
+      "longitude": 119.178821
+    },
+    {
+      "id": "CN101190901",
+      "name": "淮安",
+      "name_en": "Huaian",
+      "province": "江苏",
+      "latitude": 33.597506,
+      "longitude": 119.021265
+    },
+    {
+      "id": "CN101190701",
+      "name": "盐城",
+      "name_en": "Yancheng",
+      "province": "江苏",
+      "latitude": 33.377631,
+      "longitude": 120.139998
+    },
+    {
+      "id": "CN101190601",
+      "name": "扬州",
+      "name_en": "Yangzhou",
+      "province": "江苏",
+      "latitude": 32.393159,
+      "longitude": 119.421003
+    },
+    {
+      "id": "CN101190301",
+      "name": "镇江",
+      "name_en": "Zhenjiang",
+      "province": "江苏",
+      "latitude": 32.204402,
+      "longitude": 119.452753
+    },
+    {
+      "id": "CN101191201",
+      "name": "泰州",
+      "name_en": "Taizhou",
+      "province": "江苏",
+      "latitude": 32.484882,
+      "longitude": 119.915176
+    },
+    {
+      "id": "CN101191301",
+      "name": "宿迁",
+      "name_en": "Suqian",
+      "province": "江苏",
+      "latitude": 33.963008,
+      "longitude": 118.275162
+    },
+    {
+      "id": "CN101210101",
+      "name": "杭州",
+      "name_en": "Hangzhou",
+      "province": "浙江",
+      "latitude": 30.287459,
+      "longitude": 120.153576
+    },
+    {
+      "id": "CN101210401",
+      "name": "宁波",
+      "name_en": "Ningbo",
+      "province": "浙江",
+      "latitude": 29.868388,
+      "longitude": 121.549792
+    },
+    {
+      "id": "CN101210701",
+      "name": "温州",
+      "name_en": "Wenzhou",
+      "province": "浙江",
+      "latitude": 28.000575,
+      "longitude": 120.672111
+    },
+    {
+      "id": "CN101210301",
+      "name": "嘉兴",
+      "name_en": "Jiaxing",
+      "province": "浙江",
+      "latitude": 30.762653,
+      "longitude": 120.750865
+    },
+    {
+      "id": "CN101210201",
+      "name": "湖州",
+      "name_en": "Huzhou",
+      "province": "浙江",
+      "latitude": 30.867198,
+      "longitude": 120.102398
+    },
+    {
+      "id": "CN101210507",
+      "name": "绍兴",
+      "name_en": "Shaoxing",
+      "province": "浙江",
+      "latitude": 29.997117,
+      "longitude": 120.582112
+    },
+    {
+      "id": "CN101210901",
+      "name": "金华",
+      "name_en": "Jinhua",
+      "province": "浙江",
+      "latitude": 29.089524,
+      "longitude": 119.649506
+    },
+    {
+      "id": "CN101211001",
+      "name": "衢州",
+      "name_en": "Quzhou",
+      "province": "浙江",
+      "latitude": 28.941708,
+      "longitude": 118.87263
+    },
+    {
+      "id": "CN101211101",
+      "name": "舟山",
+      "name_en": "Zhoushan",
+      "province": "浙江",
+      "latitude": 30.016028,
+      "longitude": 122.106863
+    },
+    {
+      "id": "CN101210601",
+      "name": "台州",
+      "name_en": "Taizhou",
+      "province": "浙江",
+      "latitude": 28.661378,
+      "longitude": 121.428599
+    },
+    {
+      "id": "CN101210801",
+      "name": "丽水",
+      "name_en": "Lishui",
+      "province": "浙江",
+      "latitude": 28.451993,
+      "longitude": 119.921786
+    },
+    {
+      "id": "CN101220101",
+      "name": "合肥",
+      "name_en": "Hefei",
+      "province": "安徽",
+      "latitude": 31.86119,
+      "longitude": 117.283042
+    },
+    {
+      "id": "CN101220301",
+      "name": "芜湖",
+      "name_en": "Wuhu",
+      "province": "安徽",
+      "latitude": 31.326319,
+      "longitude": 118.376451
+    },
+    {
+      "id": "CN101220201",
+      "name": "蚌埠",
+      "name_en": "Bengbu",
+      "province": "安徽",
+      "latitude": 32.939667,
+      "longitude": 117.363228
+    },
+    {
+      "id": "CN101220401",
+      "name": "淮南",
+      "name_en": "Huainan",
+      "province": "安徽",
+      "latitude": 32.647574,
+      "longitude": 117.018329
+    },
+    {
+      "id": "CN101220501",
+      "name": "马鞍山",
+      "name_en": "Maanshan",
+      "province": "安徽",
+      "latitude": 31.689362,
+      "longitude": 118.507906
+    },
+    {
+      "id": "CN101221201",
+      "name": "淮北",
+      "name_en": "Huaibei",
+      "province": "安徽",
+      "latitude": 33.971707,
+      "longitude": 116.794664
+    },
+    {
+      "id": "CN101221301",
+      "name": "铜陵",
+      "name_en": "Tongling",
+      "province": "安徽",
+      "latitude": 30.929935,
+      "longitude": 117.816576
+    },
+    {
+      "id": "CN101220601",
+      "name": "安庆",
+      "name_en": "Anqing",
+      "province": "安徽",
+      "latitude": 30.50883,
+      "longitude": 117.043551
+    },
+    {
+      "id": "CN101221001",
+      "name": "黄山",
+      "name_en": "Huangshan",
+      "province": "安徽",
+      "latitude": 29.709239,
+      "longitude": 118.317325
+    },
+    {
+      "id": "CN101221101",
+      "name": "滁州",
+      "name_en": "Chuzhou",
+      "province": "安徽",
+      "latitude": 32.303627,
+      "longitude": 118.316264
+    },
+    {
+      "id": "CN101220801",
+      "name": "阜阳",
+      "name_en": "Fuyang",
+      "province": "安徽",
+      "latitude": 32.896969,
+      "longitude": 115.819729
+    },
+    {
+      "id": "CN101220701",
+      "name": "宿州",
+      "name_en": "Suzhou",
+      "province": "安徽",
+      "latitude": 33.633891,
+      "longitude": 116.984084
+    },
+    {
+      "id": "CN101221501",
+      "name": "六安",
+      "name_en": "Luan",
+      "province": "安徽",
+      "latitude": 31.752889,
+      "longitude": 116.507676
+    },
+    {
+      "id": "CN101220901",
+      "name": "亳州",
+      "name_en": "Bozhou",
+      "province": "安徽",
+      "latitude": 33.869338,
+      "longitude": 115.782939
+    },
+    {
+      "id": "CN101221701",
+      "name": "池州",
+      "name_en": "Chizhou",
+      "province": "安徽",
+      "latitude": 30.656037,
+      "longitude": 117.489157
+    },
+    {
+      "id": "CN101221401",
+      "name": "宣城",
+      "name_en": "Xuancheng",
+      "province": "安徽",
+      "latitude": 30.945667,
+      "longitude": 118.757995
+    },
+    {
+      "id": "CN101230101",
+      "name": "福州",
+      "name_en": "Fuzhou",
+      "province": "福建",
+      "latitude": 26.075302,
+      "longitude": 119.306239
+    },
+    {
+      "id": "CN101230201",
+      "name": "厦门",
+      "name_en": "Xiamen",
+      "province": "福建",
+      "latitude": 24.490474,
+      "longitude": 118.11022
+    },
+    {
+      "id": "CN101230401",
+      "name": "莆田",
+      "name_en": "Putian",
+      "province": "福建",
+      "latitude": 25.431011,
+      "longitude": 119.007558
+    },
+    {
+      "id": "CN101230801",
+      "name": "三明",
+      "name_en": "Sanming",
+      "province": "福建",
+      "latitude": 26.265444,
+      "longitude": 117.635001
+    },
+    {
+      "id": "CN101230501",
+      "name": "泉州",
+      "name_en": "Quanzhou",
+      "province": "福建",
+      "latitude": 24.908853,
+      "longitude": 118.589421
+    },
+    {
+      "id": "CN101230601",
+      "name": "漳州",
+      "name_en": "Zhangzhou",
+      "province": "福建",
+      "latitude": 24.510897,
+      "longitude": 117.661801
+    },
+    {
+      "id": "CN101230901",
+      "name": "南平",
+      "name_en": "Nanping",
+      "province": "福建",
+      "latitude": 26.635627,
+      "longitude": 118.178459
+    },
+    {
+      "id": "CN101230701",
+      "name": "龙岩",
+      "name_en": "Longyan",
+      "province": "福建",
+      "latitude": 25.091603,
+      "longitude": 117.02978
+    },
+    {
+      "id": "CN101230301",
+      "name": "宁德",
+      "name_en": "Ningde",
+      "province": "福建",
+      "latitude": 26.65924,
+      "longitude": 119.527082
+    },
+    {
+      "id": "CN101240101",
+      "name": "南昌",
+      "name_en": "Nanchang",
+      "province": "江西",
+      "latitude": 28.676493,
+      "longitude": 115.892151
+    },
+    {
+      "id": "CN101240801",
+      "name": "景德镇",
+      "name_en": "Jingdezhen",
+      "province": "江西",
+      "latitude": 29.29256,
+      "longitude": 117.214664
+    },
+    {
+      "id": "CN101240901",
+      "name": "萍乡",
+      "name_en": "Pingxiang",
+      "province": "江西",
+      "latitude": 27.622946,
+      "longitude": 113.852186
+    },
+    {
+      "id": "CN101240201",
+      "name": "九江",
+      "name_en": "Jiujiang",
+      "province": "江西",
+      "latitude": 29.712034,
+      "longitude": 115.992811
+    },
+    {
+      "id": "CN101241001",
+      "name": "新余",
+      "name_en": "Xinyu",
+      "province": "江西",
+      "latitude": 27.810834,
+      "longitude": 114.930835
+    },
+    {
+      "id": "CN101241101",
+      "name": "鹰潭",
+      "name_en": "Yingtan",
+      "province": "江西",
+      "latitude": 28.238638,
+      "longitude": 117.033838
+    },
+    {
+      "id": "CN101240701",
+      "name": "赣州",
+      "name_en": "Ganzhou",
+      "province": "江西",
+      "latitude": 25.85097,
+      "longitude": 114.940278
+    },
+    {
+      "id": "CN101240601",
+      "name": "吉安",
+      "name_en": "Jian",
+      "province": "江西",
+      "latitude": 27.111699,
+      "longitude": 114.986373
+    },
+    {
+      "id": "CN101240501",
+      "name": "宜春",
+      "name_en": "Yichun",
+      "province": "江西",
+      "latitude": 27.8043,
+      "longitude": 114.391136
+    },
+    {
+      "id": "CN101240401",
+      "name": "抚州",
+      "name_en": "Fuzhou",
+      "province": "江西",
+      "latitude": 27.98385,
+      "longitude": 116.358351
+    },
+    {
+      "id": "CN101240301",
+      "name": "上饶",
+      "name_en": "Shangrao",
+      "province": "江西",
+      "latitude": 28.44442,
+      "longitude": 117.971185
+    },
+    {
+      "id": "CN101120101",
+      "name": "济南",
+      "name_en": "Jinan",
+      "province": "山东",
+      "latitude": 36.675807,
+      "longitude": 117.000923
+    },
+    {
+      "id": "CN101120201",
+      "name": "青岛",
+      "name_en": "Qingdao",
+      "province": "山东",
+      "latitude": 36.082982,
+      "longitude": 120.355173
+    },
+    {
+      "id": "CN101120301",
+      "name": "淄博",
+      "name_en": "Zibo",
+      "province": "山东",
+      "latitude": 36.814939,
+      "longitude": 118.047648
+    },
+    {
+      "id": "CN101121401",
+      "name": "枣庄",
+      "name_en": "Zaozhuang",
+      "province": "山东",
+      "latitude": 34.856424,
+      "longitude": 117.557964
+    },
+    {
+      "id": "CN101121201",
+      "name": "东营",
+      "name_en": "Dongying",
+      "province": "山东",
+      "latitude": 37.461567,
+      "longitude": 118.507543
+    },
+    {
+      "id": "CN101120501",
+      "name": "烟台",
+      "name_en": "Yantai",
+      "province": "山东",
+      "latitude": 37.539297,
+      "longitude": 121.391382
+    },
+    {
+      "id": "CN101120601",
+      "name": "潍坊",
+      "name_en": "Weifang",
+      "province": "山东",
+      "latitude": 36.70925,
+      "longitude": 119.107078
+    },
+    {
+      "id": "CN101120701",
+      "name": "济宁",
+      "name_en": "Jining",
+      "province": "山东",
+      "latitude": 35.415393,
+      "longitude": 116.587245
+    },
+    {
+      "id": "CN101120801",
+      "name": "泰安",
+      "name_en": "Taian",
+      "province": "山东",
+      "latitude": 36.194968,
+      "longitude": 117.129063
+    },
+    {
+      "id": "CN101121301",
+      "name": "威海",
+      "name_en": "Weihai",
+      "province": "山东",
+      "latitude": 37.509691,
+      "longitude": 122.116394
+    },
+    {
+      "id": "CN101121501",
+      "name": "日照",
+      "name_en": "Rizhao",
+      "province": "山东",
+      "latitude": 35.428588,
+      "longitude": 119.461208
+    },
+    {
+      "id": "CN101120901",
+      "name": "临沂",
+      "name_en": "Linyi",
+      "province": "山东",
+      "latitude": 35.065282,
+      "longitude": 118.326443
+    },
+    {
+      "id": "CN101120401",
+      "name": "德州",
+      "name_en": "Dezhou",
+      "province": "山东",
+      "latitude": 37.453968,
+      "longitude": 116.307428
+    },
+    {
+      "id": "CN101121701",
+      "name": "聊城",
+      "name_en": "Liaocheng",
+      "province": "山东",
+      "latitude": 36.456013,
+      "longitude": 115.980367
+    },
+    {
+      "id": "CN101121101",
+      "name": "滨州",
+      "name_en": "Binzhou",
+      "province": "山东",
+      "latitude": 37.383542,
+      "longitude": 118.016974
+    },
+    {
+      "id": "CN101121001",
+      "name": "菏泽",
+      "name_en": "Heze",
+      "province": "山东",
+      "latitude": 35.246531,
+      "longitude": 115.469381
+    },
+    {
+      "id": "CN101180101",
+      "name": "郑州",
+      "name_en": "Zhengzhou",
+      "province": "河南",
+      "latitude": 34.757975,
+      "longitude": 113.665412
+    },
+    {
+      "id": "CN101180801",
+      "name": "开封",
+      "name_en": "Kaifeng",
+      "province": "河南",
+      "latitude": 34.797049,
+      "longitude": 114.341447
+    },
+    {
+      "id": "CN101180901",
+      "name": "洛阳",
+      "name_en": "Luoyang",
+      "province": "河南",
+      "latitude": 34.663041,
+      "longitude": 112.434468
+    },
+    {
+      "id": "CN101180501",
+      "name": "平顶山",
+      "name_en": "Pingdingshan",
+      "province": "河南",
+      "latitude": 33.735241,
+      "longitude": 113.307718
+    },
+    {
+      "id": "CN101180201",
+      "name": "安阳",
+      "name_en": "Anyang",
+      "province": "河南",
+      "latitude": 36.103442,
+      "longitude": 114.352482
+    },
+    {
+      "id": "CN101181201",
+      "name": "鹤壁",
+      "name_en": "Hebi",
+      "province": "河南",
+      "latitude": 35.748236,
+      "longitude": 114.295444
+    },
+    {
+      "id": "CN101180301",
+      "name": "新乡",
+      "name_en": "Xinxiang",
+      "province": "河南",
+      "latitude": 35.190021,
+      "longitude": 113.806186
+    },
+    {
+      "id": "CN101181101",
+      "name": "焦作",
+      "name_en": "Jiaozuo",
+      "province": "河南",
+      "latitude": 35.23904,
+      "longitude": 113.238266
+    },
+    {
+      "id": "CN101181301",
+      "name": "濮阳",
+      "name_en": "Puyang",
+      "province": "河南",
+      "latitude": 35.768234,
+      "longitude": 115.041299
+    },
+    {
+      "id": "CN101180401",
+      "name": "许昌",
+      "name_en": "Xuchang",
+      "province": "河南",
+      "latitude": 34.022956,
+      "longitude": 113.826063
+    },
+    {
+      "id": "CN101181501",
+      "name": "漯河",
+      "name_en": "Luohe",
+      "province": "河南",
+      "latitude": 33.575855,
+      "longitude": 114.026405
+    },
+    {
+      "id": "CN101181701",
+      "name": "三门峡",
+      "name_en": "Sanmenxia",
+      "province": "河南",
+      "latitude": 34.777338,
+      "longitude": 111.194099
+    },
+    {
+      "id": "CN101180701",
+      "name": "南阳",
+      "name_en": "Nanyang",
+      "province": "河南",
+      "latitude": 32.999082,
+      "longitude": 112.540918
+    },
+    {
+      "id": "CN101181001",
+      "name": "商丘",
+      "name_en": "Shangqiu",
+      "province": "河南",
+      "latitude": 34.437054,
+      "longitude": 115.650497
+    },
+    {
+      "id": "CN101180601",
+      "name": "信阳",
+      "name_en": "Xinyang",
+      "province": "河南",
+      "latitude": 32.123274,
+      "longitude": 114.075031
+    },
+    {
+      "id": "CN101181401",
+      "name": "周口",
+      "name_en": "Zhoukou",
+      "province": "河南",
+      "latitude": 33.620357,
+      "longitude": 114.649653
+    },
+    {
+      "id": "CN101181601",
+      "name": "驻马店",
+      "name_en": "Zhumadian",
+      "province": "河南",
+      "latitude": 32.980169,
+      "longitude": 114.024736
+    },
+    {
+      "id": "CN101200101",
+      "name": "武汉",
+      "name_en": "Wuhan",
+      "province": "湖北",
+      "latitude": 30.584355,
+      "longitude": 114.298572
+    },
+    {
+      "id": "CN101200601",
+      "name": "黄石",
+      "name_en": "Huangshi",
+      "province": "湖北",
+      "latitude": 30.220074,
+      "longitude": 115.077048
+    },
+    {
+      "id": "CN101201101",
+      "name": "十堰",
+      "name_en": "Shiyan",
+      "province": "湖北",
+      "latitude": 32.646907,
+      "longitude": 110.787916
+    },
+    {
+      "id": "CN101200901",
+      "name": "宜昌",
+      "name_en": "Yichang",
+      "province": "湖北",
+      "latitude": 30.702636,
+      "longitude": 111.290843
+    },
+    {
+      "id": "CN101200201",
+      "name": "襄阳",
+      "name_en": "Xiangyang",
+      "province": "湖北",
+      "latitude": 32.042426,
+      "longitude": 112.144146
+    },
+    {
+      "id": "CN101200301",
+      "name": "鄂州",
+      "name_en": "Ezhou",
+      "province": "湖北",
+      "latitude": 30.396536,
+      "longitude": 114.890593
+    },
+    {
+      "id": "CN101201401",
+      "name": "荆门",
+      "name_en": "Jingmen",
+      "province": "湖北",
+      "latitude": 31.03542,
+      "longitude": 112.204251
+    },
+    {
+      "id": "CN101200401",
+      "name": "孝感",
+      "name_en": "Xiaogan",
+      "province": "湖北",
+      "latitude": 30.926423,
+      "longitude": 113.926655
+    },
+    {
+      "id": "CN101200801",
+      "name": "荆州",
+      "name_en": "Jingzhou",
+      "province": "湖北",
+      "latitude": 30.326857,
+      "longitude": 112.23813
+    },
+    {
+      "id": "CN101200501",
+      "name": "黄冈",
+      "name_en": "Huanggang",
+      "province": "湖北",
+      "latitude": 30.447711,
+      "longitude": 114.879365
+    },
+    {
+      "id": "CN101200701",
+      "name": "咸宁",
+      "name_en": "Xianning",
+      "province": "湖北",
+      "latitude": 29.832798,
+      "longitude": 114.328963
+    },
+    {
+      "id": "CN101201301",
+      "name": "随州",
+      "name_en": "Suizhou",
+      "province": "湖北",
+      "latitude": 31.717497,
+      "longitude": 113.37377
+    },
+    {
+      "id": "CN101250101",
+      "name": "长沙",
+      "name_en": "Changsha",
+      "province": "湖南",
+      "latitude": 28.19409,
+      "longitude": 112.982279
+    },
+    {
+      "id": "CN101250301",
+      "name": "株洲",
+      "name_en": "Zhuzhou",
+      "province": "湖南",
+      "latitude": 27.835806,
+      "longitude": 113.151737
+    },
+    {
+      "id": "CN101250201",
+      "name": "湘潭",
+      "name_en": "Xiangtan",
+      "province": "湖南",
+      "latitude": 27.82973,
+      "longitude": 112.944052
+    },
+    {
+      "id": "CN101250401",
+      "name": "衡阳",
+      "name_en": "Hengyang",
+      "province": "湖南",
+      "latitude": 26.900358,
+      "longitude": 112.607693
+    },
+    {
+      "id": "CN101250901",
+      "name": "邵阳",
+      "name_en": "Shaoyang",
+      "province": "湖南",
+      "latitude": 27.237842,
+      "longitude": 111.46923
+    },
+    {
+      "id": "CN101251001",
+      "name": "岳阳",
+      "name_en": "Yueyang",
+      "province": "湖南",
+      "latitude": 29.37029,
+      "longitude": 113.132855
+    },
+    {
+      "id": "CN101250601",
+      "name": "常德",
+      "name_en": "Changde",
+      "province": "湖南",
+      "latitude": 29.040225,
+      "longitude": 111.691347
+    },
+    {
+      "id": "CN101251101",
+      "name": "张家界",
+      "name_en": "Zhangjiajie",
+      "province": "湖南",
+      "latitude": 29.127401,
+      "longitude": 110.479921
+    },
+    {
+      "id": "CN101250700",
+      "name": "益阳",
+      "name_en": "Yiyang",
+      "province": "湖南",
+      "latitude": 28.570066,
+      "longitude": 112.355042
+    },
+    {
+      "id": "CN101250501",
+      "name": "郴州",
+      "name_en": "Chenzhou",
+      "province": "湖南",
+      "latitude": 25.793589,
+      "longitude": 113.032067
+    },
+    {
+      "id": "CN101251401",
+      "name": "永州",
+      "name_en": "Yongzhou",
+      "province": "湖南",
+      "latitude": 26.434516,
+      "longitude": 111.608019
+    },
+    {
+      "id": "CN101251201",
+      "name": "怀化",
+      "name_en": "Huaihua",
+      "province": "湖南",
+      "latitude": 27.550082,
+      "longitude": 109.97824
+    },
+    {
+      "id": "CN101250801",
+      "name": "娄底",
+      "name_en": "Loudi",
+      "province": "湖南",
+      "latitude": 27.728136,
+      "longitude": 112.008497
+    },
+    {
+      "id": "CN101280101",
+      "name": "广州",
+      "name_en": "Guangzhou",
+      "province": "广东",
+      "latitude": 23.125178,
+      "longitude": 113.280637
+    },
+    {
+      "id": "CN101280201",
+      "name": "韶关",
+      "name_en": "Shaoguan",
+      "province": "广东",
+      "latitude": 24.801322,
+      "longitude": 113.591544
+    },
+    {
+      "id": "CN101280601",
+      "name": "深圳",
+      "name_en": "Shenzhen",
+      "province": "广东",
+      "latitude": 22.547,
+      "longitude": 114.085947
+    },
+    {
+      "id": "CN101280701",
+      "name": "珠海",
+      "name_en": "Zhuhai",
+      "province": "广东",
+      "latitude": 22.224979,
+      "longitude": 113.553986
+    },
+    {
+      "id": "CN101280501",
+      "name": "汕头",
+      "name_en": "Shantou",
+      "province": "广东",
+      "latitude": 23.37102,
+      "longitude": 116.708463
+    },
+    {
+      "id": "CN101280800",
+      "name": "佛山",
+      "name_en": "Foshan",
+      "province": "广东",
+      "latitude": 23.028762,
+      "longitude": 113.122717
+    },
+    {
+      "id": "CN101281101",
+      "name": "江门",
+      "name_en": "Jiangmen",
+      "province": "广东",
+      "latitude": 22.590431,
+      "longitude": 113.094942
+    },
+    {
+      "id": "CN101281001",
+      "name": "湛江",
+      "name_en": "Zhanjiang",
+      "province": "广东",
+      "latitude": 21.274898,
+      "longitude": 110.364977
+    },
+    {
+      "id": "CN101282001",
+      "name": "茂名",
+      "name_en": "Maoming",
+      "province": "广东",
+      "latitude": 21.659751,
+      "longitude": 110.919229
+    },
+    {
+      "id": "CN101280901",
+      "name": "肇庆",
+      "name_en": "Zhaoqing",
+      "province": "广东",
+      "latitude": 23.051546,
+      "longitude": 112.472529
+    },
+    {
+      "id": "CN101280301",
+      "name": "惠州",
+      "name_en": "Huizhou",
+      "province": "广东",
+      "latitude": 23.079404,
+      "longitude": 114.412599
+    },
+    {
+      "id": "CN101280401",
+      "name": "梅州",
+      "name_en": "Meizhou",
+      "province": "广东",
+      "latitude": 24.299112,
+      "longitude": 116.117582
+    },
+    {
+      "id": "CN101282101",
+      "name": "汕尾",
+      "name_en": "Shanwei",
+      "province": "广东",
+      "latitude": 22.774485,
+      "longitude": 115.364238
+    },
+    {
+      "id": "CN101281201",
+      "name": "河源",
+      "name_en": "Heyuan",
+      "province": "广东",
+      "latitude": 23.746266,
+      "longitude": 114.697802
+    },
+    {
+      "id": "CN101281801",
+      "name": "阳江",
+      "name_en": "Yangjiang",
+      "province": "广东",
+      "latitude": 21.859222,
+      "longitude": 111.975107
+    },
+    {
+      "id": "CN101281301",
+      "name": "清远",
+      "name_en": "Qingyuan",
+      "province": "广东",
+      "latitude": 23.685022,
+      "longitude": 113.051227
+    },
+    {
+      "id": "CN101281601",
+      "name": "东莞",
+      "name_en": "Dongguan",
+      "province": "广东",
+      "latitude": 23.046237,
+      "longitude": 113.746262
+    },
+    {
+      "id": "CN101281701",
+      "name": "中山",
+      "name_en": "Zhongshan",
+      "province": "广东",
+      "latitude": 22.521113,
+      "longitude": 113.382391
+    },
+    {
+      "id": "CN101281501",
+      "name": "潮州",
+      "name_en": "Chaozhou",
+      "province": "广东",
+      "latitude": 23.661701,
+      "longitude": 116.632301
+    },
+    {
+      "id": "CN101281901",
+      "name": "揭阳",
+      "name_en": "Jieyang",
+      "province": "广东",
+      "latitude": 23.543778,
+      "longitude": 116.355733
+    },
+    {
+      "id": "CN101281401",
+      "name": "云浮",
+      "name_en": "Yunfu",
+      "province": "广东",
+      "latitude": 22.929801,
+      "longitude": 112.044439
+    },
+    {
+      "id": "CN101300101",
+      "name": "南宁",
+      "name_en": "Nanning",
+      "province": "广西",
+      "latitude": 22.82402,
+      "longitude": 108.320004
+    },
+    {
+      "id": "CN101300301",
+      "name": "柳州",
+      "name_en": "Liuzhou",
+      "province": "广西",
+      "latitude": 24.314617,
+      "longitude": 109.411703
+    },
+    {
+      "id": "CN101300501",
+      "name": "桂林",
+      "name_en": "Guilin",
+      "province": "广西",
+      "latitude": 25.274215,
+      "longitude": 110.299121
+    },
+    {
+      "id": "CN101300601",
+      "name": "梧州",
+      "name_en": "Wuzhou",
+      "province": "广西",
+      "latitude": 23.474803,
+      "longitude": 111.297604
+    },
+    {
+      "id": "CN101301301",
+      "name": "北海",
+      "name_en": "Beihai",
+      "province": "广西",
+      "latitude": 21.473343,
+      "longitude": 109.119254
+    },
+    {
+      "id": "CN101301401",
+      "name": "防城港",
+      "name_en": "Fangchenggang",
+      "province": "广西",
+      "latitude": 21.614631,
+      "longitude": 108.345478
+    },
+    {
+      "id": "CN101301101",
+      "name": "钦州",
+      "name_en": "Qinzhou",
+      "province": "广西",
+      "latitude": 21.967127,
+      "longitude": 108.624175
+    },
+    {
+      "id": "CN101300801",
+      "name": "贵港",
+      "name_en": "Guigang",
+      "province": "广西",
+      "latitude": 23.0936,
+      "longitude": 109.602146
+    },
+    {
+      "id": "CN101300901",
+      "name": "玉林",
+      "name_en": "Yulin",
+      "province": "广西",
+      "latitude": 22.63136,
+      "longitude": 110.154393
+    },
+    {
+      "id": "CN101301001",
+      "name": "百色",
+      "name_en": "Baise",
+      "province": "广西",
+      "latitude": 23.897742,
+      "longitude": 106.616285
+    },
+    {
+      "id": "CN101300701",
+      "name": "贺州",
+      "name_en": "Hezhou",
+      "province": "广西",
+      "latitude": 24.414141,
+      "longitude": 111.552056
+    },
+    {
+      "id": "CN101301201",
+      "name": "河池",
+      "name_en": "Hechi",
+      "province": "广西",
+      "latitude": 24.695899,
+      "longitude": 108.062105
+    },
+    {
+      "id": "CN101300401",
+      "name": "来宾",
+      "name_en": "Laibin",
+      "province": "广西",
+      "latitude": 23.733766,
+      "longitude": 109.229772
+    },
+    {
+      "id": "CN101300201",
+      "name": "崇左",
+      "name_en": "Chongzuo",
+      "province": "广西",
+      "latitude": 22.404108,
+      "longitude": 107.353926
+    },
+    {
+      "id": "CN101310101",
+      "name": "海口",
+      "name_en": "Haikou",
+      "province": "海南",
+      "latitude": 20.031971,
+      "longitude": 110.33119
+    },
+    {
+      "id": "CN101310201",
+      "name": "三亚",
+      "name_en": "Sanya",
+      "province": "海南",
+      "latitude": 18.247872,
+      "longitude": 109.508268
+    },
+    {
+      "id": "CN101310301",
+      "name": "三沙",
+      "name_en": "Sansha",
+      "province": "海南",
+      "latitude": 16.831039,
+      "longitude": 112.34882
+    },
+    {
+      "id": "CN101310205",
+      "name": "儋州",
+      "name_en": "Danzhou",
+      "province": "海南",
+      "latitude": 19.517486,
+      "longitude": 109.576782
+    },
+    {
+      "id": "CN101270101",
+      "name": "成都",
+      "name_en": "Chengdu",
+      "province": "四川",
+      "latitude": 30.659462,
+      "longitude": 104.065735
+    },
+    {
+      "id": "CN101270301",
+      "name": "自贡",
+      "name_en": "Zigong",
+      "province": "四川",
+      "latitude": 29.352765,
+      "longitude": 104.773447
+    },
+    {
+      "id": "CN101270201",
+      "name": "攀枝花",
+      "name_en": "Panzhihua",
+      "province": "四川",
+      "latitude": 26.580446,
+      "longitude": 101.716007
+    },
+    {
+      "id": "CN101271001",
+      "name": "泸州",
+      "name_en": "Luzhou",
+      "province": "四川",
+      "latitude": 28.889138,
+      "longitude": 105.443348
+    },
+    {
+      "id": "CN101272001",
+      "name": "德阳",
+      "name_en": "Deyang",
+      "province": "四川",
+      "latitude": 31.127991,
+      "longitude": 104.398651
+    },
+    {
+      "id": "CN101270401",
+      "name": "绵阳",
+      "name_en": "Mianyang",
+      "province": "四川",
+      "latitude": 31.46402,
+      "longitude": 104.741722
+    },
+    {
+      "id": "CN101272101",
+      "name": "广元",
+      "name_en": "Guangyuan",
+      "province": "四川",
+      "latitude": 32.433668,
+      "longitude": 105.829757
+    },
+    {
+      "id": "CN101270701",
+      "name": "遂宁",
+      "name_en": "Suining",
+      "province": "四川",
+      "latitude": 30.513311,
+      "longitude": 105.571331
+    },
+    {
+      "id": "CN101271201",
+      "name": "内江",
+      "name_en": "Neijiang",
+      "province": "四川",
+      "latitude": 29.58708,
+      "longitude": 105.066138
+    },
+    {
+      "id": "CN101271401",
+      "name": "乐山",
+      "name_en": "Leshan",
+      "province": "四川",
+      "latitude": 29.582024,
+      "longitude": 103.761263
+    },
+    {
+      "id": "CN101270501",
+      "name": "南充",
+      "name_en": "Nanchong",
+      "province": "四川",
+      "latitude": 30.795281,
+      "longitude": 106.082974
+    },
+    {
+      "id": "CN101271501",
+      "name": "眉山",
+      "name_en": "Meishan",
+      "province": "四川",
+      "latitude": 30.048318,
+      "longitude": 103.831788
+    },
+    {
+      "id": "CN101271101",
+      "name": "宜宾",
+      "name_en": "Yibin",
+      "province": "四川",
+      "latitude": 28.760189,
+      "longitude": 104.630825
+    },
+    {
+      "id": "CN101270801",
+      "name": "广安",
+      "name_en": "Guangan",
+      "province": "四川",
+      "latitude": 30.456398,
+      "longitude": 106.633369
+    },
+    {
+      "id": "CN101270601",
+      "name": "达州",
+      "name_en": "Dazhou",
+      "province": "四川",
+      "latitude": 31.209484,
+      "longitude": 107.502262
+    },
+    {
+      "id": "CN101271701",
+      "name": "雅安",
+      "name_en": "Yaan",
+      "province": "四川",
+      "latitude": 29.987722,
+      "longitude": 103.001033
+    },
+    {
+      "id": "CN101270901",
+      "name": "巴中",
+      "name_en": "Bazhong",
+      "province": "四川",
+      "latitude": 31.858809,
+      "longitude": 106.753669
+    },
+    {
+      "id": "CN101271301",
+      "name": "资阳",
+      "name_en": "Ziyang",
+      "province": "四川",
+      "latitude": 30.122211,
+      "longitude": 104.641917
+    },
+    {
+      "id": "CN101260101",
+      "name": "贵阳",
+      "name_en": "Guiyang",
+      "province": "贵州",
+      "latitude": 26.578343,
+      "longitude": 106.713478
+    },
+    {
+      "id": "CN101260803",
+      "name": "六盘水",
+      "name_en": "Liupanshui",
+      "province": "贵州",
+      "latitude": 26.584643,
+      "longitude": 104.846743
+    },
+    {
+      "id": "CN101260201",
+      "name": "遵义",
+      "name_en": "Zunyi",
+      "province": "贵州",
+      "latitude": 27.706626,
+      "longitude": 106.937265
+    },
+    {
+      "id": "CN101260301",
+      "name": "安顺",
+      "name_en": "Anshun",
+      "province": "贵州",
+      "latitude": 26.245544,
+      "longitude": 105.932188
+    },
+    {
+      "id": "CN101260701",
+      "name": "毕节",
+      "name_en": "Bijie",
+      "province": "贵州",
+      "latitude": 27.301693,
+      "longitude": 105.28501
+    },
+    {
+      "id": "CN101260601",
+      "name": "铜仁",
+      "name_en": "Tongren",
+      "province": "贵州",
+      "latitude": 27.718346,
+      "longitude": 109.191555
+    },
+    {
+      "id": "CN101290101",
+      "name": "昆明",
+      "name_en": "Kunming",
+      "province": "云南",
+      "latitude": 25.040609,
+      "longitude": 102.712251
+    },
+    {
+      "id": "CN101290401",
+      "name": "曲靖",
+      "name_en": "Qujing",
+      "province": "云南",
+      "latitude": 25.501557,
+      "longitude": 103.797851
+    },
+    {
+      "id": "CN101290701",
+      "name": "玉溪",
+      "name_en": "Yuxi",
+      "province": "云南",
+      "latitude": 24.350461,
+      "longitude": 102.543907
+    },
+    {
+      "id": "CN101290501",
+      "name": "保山",
+      "name_en": "Baoshan",
+      "province": "云南",
+      "latitude": 25.111802,
+      "longitude": 99.167133
+    },
+    {
+      "id": "CN101291001",
+      "name": "昭通",
+      "name_en": "Zhaotong",
+      "province": "云南",
+      "latitude": 27.336999,
+      "longitude": 103.717216
+    },
+    {
+      "id": "CN101291401",
+      "name": "丽江",
+      "name_en": "Lijiang",
+      "province": "云南",
+      "latitude": 26.872108,
+      "longitude": 100.233026
+    },
+    {
+      "id": "CN101290901",
+      "name": "普洱",
+      "name_en": "Puer",
+      "province": "云南",
+      "latitude": 22.777321,
+      "longitude": 100.972344
+    },
+    {
+      "id": "CN101291101",
+      "name": "临沧",
+      "name_en": "Lincang",
+      "province": "云南",
+      "latitude": 23.886567,
+      "longitude": 100.08697
+    },
+    {
+      "id": "CN101140101",
+      "name": "拉萨",
+      "name_en": "Lasa",
+      "province": "西藏",
+      "latitude": 29.660361,
+      "longitude": 91.132212
+    },
+    {
+      "id": "CN101140201",
+      "name": "日喀则",
+      "name_en": "Rikaze",
+      "province": "西藏",
+      "latitude": 29.267519,
+      "longitude": 88.885148
+    },
+    {
+      "id": "CN101140501",
+      "name": "昌都",
+      "name_en": "Changdu",
+      "province": "西藏",
+      "latitude": 31.136875,
+      "longitude": 97.178452
+    },
+    {
+      "id": "CN101140401",
+      "name": "林芝",
+      "name_en": "Linzhi",
+      "province": "西藏",
+      "latitude": 29.654693,
+      "longitude": 94.362348
+    },
+    {
+      "id": "CN101140301",
+      "name": "山南",
+      "name_en": "Shannan",
+      "province": "西藏",
+      "latitude": 29.236023,
+      "longitude": 91.766529
+    },
+    {
+      "id": "CN101140601",
+      "name": "那曲",
+      "name_en": "Naqu",
+      "province": "西藏",
+      "latitude": 31.476004,
+      "longitude": 92.060214
+    },
+    {
+      "id": "CN101110101",
+      "name": "西安",
+      "name_en": "Xian",
+      "province": "陕西",
+      "latitude": 34.263161,
+      "longitude": 108.948024
+    },
+    {
+      "id": "CN101111001",
+      "name": "铜川",
+      "name_en": "Tongchuan",
+      "province": "陕西",
+      "latitude": 34.916582,
+      "longitude": 108.979608
+    },
+    {
+      "id": "CN101110901",
+      "name": "宝鸡",
+      "name_en": "Baoji",
+      "province": "陕西",
+      "latitude": 34.369315,
+      "longitude": 107.14487
+    },
+    {
+      "id": "CN101110200",
+      "name": "咸阳",
+      "name_en": "Xianyang",
+      "province": "陕西",
+      "latitude": 34.333439,
+      "longitude": 108.705117
+    },
+    {
+      "id": "CN101110501",
+      "name": "渭南",
+      "name_en": "Weinan",
+      "province": "陕西",
+      "latitude": 34.499381,
+      "longitude": 109.502882
+    },
+    {
+      "id": "CN101110300",
+      "name": "延安",
+      "name_en": "Yanan",
+      "province": "陕西",
+      "latitude": 36.596537,
+      "longitude": 109.49081
+    },
+    {
+      "id": "CN101110801",
+      "name": "汉中",
+      "name_en": "Hanzhong",
+      "province": "陕西",
+      "latitude": 33.077668,
+      "longitude": 107.028621
+    },
+    {
+      "id": "CN101110401",
+      "name": "榆林",
+      "name_en": "Yulin",
+      "province": "陕西",
+      "latitude": 38.290162,
+      "longitude": 109.741193
+    },
+    {
+      "id": "CN101110701",
+      "name": "安康",
+      "name_en": "Ankang",
+      "province": "陕西",
+      "latitude": 32.6903,
+      "longitude": 109.029273
+    },
+    {
+      "id": "CN101110601",
+      "name": "商洛",
+      "name_en": "Shangluo",
+      "province": "陕西",
+      "latitude": 33.868319,
+      "longitude": 109.939776
+    },
+    {
+      "id": "CN101160101",
+      "name": "兰州",
+      "name_en": "Lanzhou",
+      "province": "甘肃",
+      "latitude": 36.058039,
+      "longitude": 103.823557
+    },
+    {
+      "id": "CN101161401",
+      "name": "嘉峪关",
+      "name_en": "Jiayuguan",
+      "province": "甘肃",
+      "latitude": 39.786529,
+      "longitude": 98.277304
+    },
+    {
+      "id": "CN101160601",
+      "name": "金昌",
+      "name_en": "Jinchang",
+      "province": "甘肃",
+      "latitude": 38.514238,
+      "longitude": 102.187888
+    },
+    {
+      "id": "CN101161301",
+      "name": "白银",
+      "name_en": "Baiyin",
+      "province": "甘肃",
+      "latitude": 36.54568,
+      "longitude": 104.173606
+    },
+    {
+      "id": "CN101160901",
+      "name": "天水",
+      "name_en": "Tianshui",
+      "province": "甘肃",
+      "latitude": 34.578529,
+      "longitude": 105.724998
+    },
+    {
+      "id": "CN101160501",
+      "name": "武威",
+      "name_en": "Wuwei",
+      "province": "甘肃",
+      "latitude": 37.929996,
+      "longitude": 102.634697
+    },
+    {
+      "id": "CN101160701",
+      "name": "张掖",
+      "name_en": "Zhangye",
+      "province": "甘肃",
+      "latitude": 38.932897,
+      "longitude": 100.455472
+    },
+    {
+      "id": "CN101160301",
+      "name": "平凉",
+      "name_en": "Pingliang",
+      "province": "甘肃",
+      "latitude": 35.54279,
+      "longitude": 106.684691
+    },
+    {
+      "id": "CN101160801",
+      "name": "酒泉",
+      "name_en": "Jiuquan",
+      "province": "甘肃",
+      "latitude": 39.744023,
+      "longitude": 98.510795
+    },
+    {
+      "id": "CN101160401",
+      "name": "庆阳",
+      "name_en": "Qingyang",
+      "province": "甘肃",
+      "latitude": 35.734218,
+      "longitude": 107.638372
+    },
+    {
+      "id": "CN101160201",
+      "name": "定西",
+      "name_en": "Dingxi",
+      "province": "甘肃",
+      "latitude": 35.579578,
+      "longitude": 104.626294
+    },
+    {
+      "id": "CN101161010",
+      "name": "陇南",
+      "name_en": "Longnan",
+      "province": "甘肃",
+      "latitude": 33.388598,
+      "longitude": 104.929379
+    },
+    {
+      "id": "CN101150101",
+      "name": "西宁",
+      "name_en": "Xining",
+      "province": "青海",
+      "latitude": 36.623178,
+      "longitude": 101.778916
+    },
+    {
+      "id": "CN101150207",
+      "name": "海东",
+      "name_en": "Haidong",
+      "province": "青海",
+      "latitude": 36.502916,
+      "longitude": 102.10327
+    },
+    {
+      "id": "CN101170101",
+      "name": "银川",
+      "name_en": "Yinchuan",
+      "province": "宁夏",
+      "latitude": 38.46637,
+      "longitude": 106.278179
+    },
+    {
+      "id": "CN101170201",
+      "name": "石嘴山",
+      "name_en": "Shizuishan",
+      "province": "宁夏",
+      "latitude": 39.01333,
+      "longitude": 106.376173
+    },
+    {
+      "id": "CN101170301",
+      "name": "吴忠",
+      "name_en": "Wuzhong",
+      "province": "宁夏",
+      "latitude": 37.986165,
+      "longitude": 106.199409
+    },
+    {
+      "id": "CN101170401",
+      "name": "固原",
+      "name_en": "Guyuan",
+      "province": "宁夏",
+      "latitude": 36.004561,
+      "longitude": 106.285241
+    },
+    {
+      "id": "CN101170501",
+      "name": "中卫",
+      "name_en": "Zhongwei",
+      "province": "宁夏",
+      "latitude": 37.514951,
+      "longitude": 105.189568
+    },
+    {
+      "id": "CN101130101",
+      "name": "乌鲁木齐",
+      "name_en": "Wulumuqi",
+      "province": "新疆",
+      "latitude": 43.792818,
+      "longitude": 87.617733
+    },
+    {
+      "id": "CN101130201",
+      "name": "克拉玛依",
+      "name_en": "Kelamayi",
+      "province": "新疆",
+      "latitude": 45.595886,
+      "longitude": 84.873946
+    },
+    {
+      "id": "CN101130501",
+      "name": "吐鲁番",
+      "name_en": "Tulufan",
+      "province": "新疆",
+      "latitude": 42.947613,
+      "longitude": 89.184078
+    },
+    {
+      "id": "CN101131201",
+      "name": "哈密",
+      "name_en": "Hami",
+      "province": "新疆",
+      "latitude": 42.833248,
+      "longitude": 93.51316
+    },
+    {
+      "id": "CN101030100",
+      "name": "天津",
+      "name_en": "Tianjin",
+      "province": "天津",
+      "latitude": 39.125596,
+      "longitude": 117.190182
+    },
+    {
+      "id": "CN101040100",
+      "name": "重庆",
+      "name_en": "Chongqing",
+      "province": "重庆",
+      "latitude": 29.291965,
+      "longitude": 108.170255
+    },
+    {
+      "id": "CN101190404",
+      "name": "昆山",
+      "name_en": "Kunshan",
+      "province": "江苏",
+      "latitude": 31.381925,
+      "longitude": 120.958137
+    },
+    {
+      "id": "CN101210904",
+      "name": "义乌",
+      "name_en": "Yiwu",
+      "province": "浙江",
+      "latitude": 29.306863,
+      "longitude": 120.074911
+    },
+    {
+      "id": "CN101291601",
+      "name": "景洪",
+      "name_en": "Jinghong",
+      "province": "云南",
+      "latitude": 22.002087,
+      "longitude": 100.797947
+    }
+  ]
+}
