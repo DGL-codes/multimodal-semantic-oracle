@@ -51,6 +51,7 @@ class ClipChartTableExtractor:
         self.local_files_only = local_files_only
         self._clip = None
         self._chart = None
+        self.inference = None
 
     def _load(self):
         if self._clip is not None and self._chart is not None:
@@ -78,13 +79,21 @@ class ClipChartTableExtractor:
 
     def extract(self, path, **_legacy_context) -> ChartFeatures:
         from PIL import Image, UnidentifiedImageError
-        import torch
 
         try:
             with Image.open(path) as image:
                 rgb = image.convert("RGB")
         except (OSError, UnidentifiedImageError) as exc:
             raise ChartDataError(f"Cannot read image: {exc}") from exc
+        vector, table = (self.inference or self.infer)(rgb)
+        # 将 PP-Chart2Table 的竖线分隔文本交给表格解析器。
+        data = parse_chart_table(table)
+        values = data.values[:, 0] if data.values.shape[1] == 1 else data.values
+        return ChartFeatures(vector, data.coordinates, values, table, data)
+
+    def infer(self, rgb):
+        import torch
+
         self._load()
         with torch.inference_mode():
             clip_inputs = self._clip_processor(images=rgb, return_tensors="pt").to(self.device)
@@ -101,13 +110,12 @@ class ClipChartTableExtractor:
             table = self._chart_processor.batch_decode(
                 generated, skip_special_tokens=True, clean_up_tokenization_spaces=False,
             )[0].strip()
-        # 将 PP-Chart2Table 的竖线分隔文本交给表格解析器。
-        data = parse_chart_table(table)
-        values = data.values[:, 0] if data.values.shape[1] == 1 else data.values
-        return ChartFeatures(vector, data.coordinates, values, table, data)
+        return vector, table
 
 
 class ChartImageAggregator:
+    feature_error = ChartDataError
+
     def __init__(self, *, extractor=None, base_dir=None, grid_points=32,
                  numeric_scale=None, trend_scale=None, weights=(0.1, 0.5, 0.4),
                  clip_model="openai/clip-vit-base-patch32", deplot_model=None,
@@ -184,45 +192,50 @@ class ChartImageAggregator:
         for object_id, candidates, pairs, errors in self.build_pairwise(frame, reliabilities, weighted_median):
             yield object_id, candidates, support_matrix(len(candidates), pairs, self._mix), errors
 
+    def extract_candidate(self, path):
+        if not path.is_file():
+            raise ChartDataError(f"Image file does not exist: {path}")
+        features = self.extractor.extract(path)
+        vector = np.asarray(features.vector, dtype=float)
+        norm = np.linalg.norm(vector)
+        if vector.ndim != 1 or not np.isfinite(vector).all() or not np.isfinite(norm) or norm <= 1e-12:
+            raise ChartDataError("Invalid image embedding.")
+        return vector / (norm + 1e-8), self._table(features)
+
     def build_pairwise(self, frame, reliabilities, weighted_median: Callable):
         frame = self.normalize_frame(frame)
         for object_id, group in frame.groupby("object", sort=True):
-            candidates, vectors, tables, errors = [], [], [], []
+            candidates, extracted, errors = [], [], []
             for row in group.sort_values(["website", "fact"], kind="stable").itertuples():
                 try:
                     path = Path(row.fact)
                     path = (path if path.is_absolute() else self.base_dir / path).resolve()
-                    if not path.is_file():
-                        raise ChartDataError(f"Image file does not exist: {path}")
-                    features = self.extractor.extract(path)
-                    vector = np.asarray(features.vector, dtype=float)
-                    norm = np.linalg.norm(vector)
-                    if vector.ndim != 1 or not np.isfinite(vector).all() or not np.isfinite(norm) or norm <= 1e-12:
-                        raise ChartDataError("Invalid image embedding.")
-                    table = self._table(features)
+                    extracted.append(self.extract_candidate(path))
                 except ChartDataError as exc:
                     errors.append({"agent": row.website, "error": str(exc)})
                     continue
                 candidates.append((row.website, str(path)))
-                vectors.append(vector / (norm + 1e-8))
-                tables.append(table)
-            count = len(candidates)
-            pairs = []
-            if count < 2:
-                yield str(object_id), candidates, pairs, errors
-                continue
-
-            weights = np.array([reliabilities[source] for source, _ in candidates], dtype=float)
-            if not np.isfinite(weights).all() or (weights < 0).any():
-                raise ValueError("EqO-RepW requires finite, nonnegative source reputations.")
-            aligned = align_chart_tables(tables, weights, weighted_median, self.grid_points)
-            vectors = np.stack(vectors)
-            visual = np.clip(vectors @ vectors.T, 0.0, 1.0)
-            for i in range(count):
-                for j in range(i + 1, count):
-                    numeric, structure, _ = compare_aligned(
-                        aligned.values[i], aligned.values[j], aligned.groups,
-                        scales=aligned.scales, trend_scales=aligned.trend_scales,
-                    )
-                    pairs.append((i, j, (visual[i, j], numeric, structure)))
+            pairs = self.compare_features([source for source, _ in candidates], extracted, reliabilities, weighted_median)
             yield str(object_id), candidates, pairs, errors
+
+    def compare_features(self, sources, extracted, reliabilities, weighted_median: Callable):
+        count = len(sources)
+        if count < 2:
+            return []
+
+        weights = np.array([reliabilities[source] for source in sources], dtype=float)
+        if not np.isfinite(weights).all() or (weights < 0).any():
+            raise ValueError("EqO-RepW requires finite, nonnegative source reputations.")
+        vectors, tables = zip(*extracted)
+        aligned = align_chart_tables(tables, weights, weighted_median, self.grid_points)
+        vectors = np.stack(vectors)
+        visual = np.clip(vectors @ vectors.T, 0.0, 1.0)
+        pairs = []
+        for i in range(count):
+            for j in range(i + 1, count):
+                numeric, structure, _ = compare_aligned(
+                    aligned.values[i], aligned.values[j], aligned.groups,
+                    scales=aligned.scales, trend_scales=aligned.trend_scales,
+                )
+                pairs.append((i, j, (visual[i, j], numeric, structure)))
+        return pairs

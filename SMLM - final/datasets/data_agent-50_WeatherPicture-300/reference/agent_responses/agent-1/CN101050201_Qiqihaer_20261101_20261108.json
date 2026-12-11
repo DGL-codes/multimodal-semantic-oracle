@@ -1,0 +1,87 @@
+{
+  "request": {
+    "model": "qwen-plus",
+    "messages": [
+      {
+        "role": "system",
+        "content": "你负责把已提供的天气数据转换为可绘图的 JSON 配置，准确保留日期、顺序和温度。"
+      },
+      {
+        "role": "user",
+        "content": "你是 agent-1，正在回答第 57 个齐齐哈尔气温图表任务。根据提供的真实历史日平均气温生成单条折线图配置，只输出一个 JSON 对象。dates 与 temperatures_c 必须逐项使用给定数据。图表标题使用英文并包含城市名 Qiqihaer。你可以独立选择配色、线型、标记和尺寸。color 从 ['#2563eb', '#dc2626', '#059669', '#7c3aed', '#d97706', '#0891b2'] 选择，line_style 从 ['-', '--', '-.', ':'] 选择，marker 从 ['o', 's', '^', 'D', 'v'] 选择。width 从 [960,1000,1200] 选择，height 从 [540,600,675] 选择。输出格式示例及本次数据如下。\n{\"title\": \"Qiqihaer Daily Mean Temperature\", \"dates\": [\"2026-11-01\", \"2026-11-02\", \"2026-11-03\", \"2026-11-04\", \"2026-11-05\", \"2026-11-06\", \"2026-11-07\", \"2026-11-08\"], \"temperatures_c\": [-3.6, -2.6, -2.5, -2.0, -8.8, -10.2, -10.6, -9.5], \"style\": {\"color\": \"#2563eb\", \"line_style\": \"-\", \"marker\": \"o\", \"width\": 1000, \"height\": 600}}"
+      }
+    ],
+    "response_format": {
+      "type": "json_object"
+    },
+    "enable_thinking": false,
+    "temperature": 0.7,
+    "max_tokens": 2048
+  },
+  "completion": {
+    "model": "qwen-plus",
+    "id": "chatcmpl-09c49b49-5a05-90a3-91e0-108d3970bf3c",
+    "choices": [
+      {
+        "message": {
+          "content": "{\"title\": \"Qiqihaer Daily Mean Temperature\", \"dates\": [\"2026-11-01\", \"2026-11-02\", \"2026-11-03\", \"2026-11-04\", \"2026-11-05\", \"2026-11-06\", \"2026-11-07\", \"2026-11-08\"], \"temperatures_c\": [-3.6, -2.6, -2.5, -2.0, -8.8, -10.2, -10.6, -9.5], \"style\": {\"color\": \"#059669\", \"line_style\": \"--\", \"marker\": \"s\", \"width\": 1200, \"height\": 675}}",
+          "role": "assistant"
+        },
+        "index": 0,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1794473447,
+    "object": "chat.completion",
+    "usage": {
+      "total_tokens": 663,
+      "completion_tokens": 203,
+      "prompt_tokens": 460,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "spec": {
+    "title": "Qiqihaer Daily Mean Temperature",
+    "dates": [
+      "2026-11-01",
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08"
+    ],
+    "temperatures_c": [
+      -3.6,
+      -2.6,
+      -2.5,
+      -2.0,
+      -8.8,
+      -10.2,
+      -10.6,
+      -9.5
+    ],
+    "style": {
+      "color": "#059669",
+      "line_style": "--",
+      "marker": "s",
+      "width": 1200,
+      "height": 675
+    }
+  },
+  "input_hash": "f2a8031c643c63216801143dd3038501dcd5fcbb8614a2c150cdce645a06110d",
+  "provenance": {
+    "generator": "agent1_style_variants_v1",
+    "seed": 42,
+    "reference_dataset": "data_agent-50_WeatherPicture-300",
+    "reference_response": "images/agent-1/CN101050201_Qiqihaer_20261101_20261108.png",
+    "reference_image_sha256": "646caa2668bafc2e89463050c686ba7a64908a04308fd9b8f0fe44a412230788",
+    "batch_index": 57,
+    "agent": "agent-1",
+    "synthetic_style_variant": false
+  },
+  "image_sha256": "646caa2668bafc2e89463050c686ba7a64908a04308fd9b8f0fe44a412230788"
+}

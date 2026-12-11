@@ -2,29 +2,38 @@
 
 import argparse
 from copy import copy
-from functools import cache
+from functools import cache, partial
 import os
 from pathlib import Path
 
 from decentralized_truth_discovery.baselines.deepseek_tools import EquilibriumTools, SenteTruthTools
 from decentralized_truth_discovery.baselines.image_baselines import ImageDigests, atomic_json
 from decentralized_truth_discovery.core.chart_images import DEFAULT_CHART_MODEL
+from .agent_processes import SourceRuntime
 from .compare_multimodal_truth import _image_settings, _make_baseline
-from .deepseek_agents import AgentWorkflow, DeepSeekClient
+from .deepseek_agents import DeepSeekClient, SourceAgent
 from .evaluate_deepseek_agents import RATIOS, experiments, run_case
 
 
 METHODS = {"EqO-RepW": ("eqo", EquilibriumTools), "SenteTruth": ("sentetruth", SenteTruthTools)}
 
 
-class BaselineAgentWorkflow(AgentWorkflow):
-    def __init__(self, client, tools, *, workers):
-        super().__init__(client, tools, workers=workers)
-        self.tools = tools
+def make_baseline_tools(method, args, *, inference=None):
+    digests = ImageDigests()
+
+    @cache
+    def frontend_for(modality):
+        settings = copy(args)
+        settings.modality = modality
+        if modality == "image":
+            _image_settings(settings)
+        return _make_baseline(method, settings, digests, inference=inference).frontend
+
+    return METHODS[method][1](frontend_for)
 
 
-def main(method, argv=None):
-    slug, tools_class = METHODS[method]
+def main(method, workflow_type, argv=None):
+    slug, _ = METHODS[method]
     parser = argparse.ArgumentParser(description=f"Evaluate {method} with the DeepSeek three-tool workflow.")
     parser.add_argument("--data-dir", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path,
@@ -65,17 +74,12 @@ def main(method, argv=None):
 
         args.device = "cuda" if torch.cuda.is_available() else "cpu"
 
-    @cache
-    def frontend_for(modality):
-        settings = copy(args)
-        settings.modality = modality
-        if modality == "image":
-            _image_settings(settings)
-        return _make_baseline(method, settings, digests).frontend
-
-    client = DeepSeekClient(key, model=args.model)
-    workflow = BaselineAgentWorkflow(client, tools_class(frontend_for), workers=args.workers)
+    tools_factory = partial(make_baseline_tools, method, args)
+    client_factory = partial(DeepSeekClient, key, model=args.model)
+    node_factory = partial(SourceAgent, client_factory, tools_factory, reuse_extractor=not args.refresh)
     summaries = []
-    for case in experiments(args, digests):
-        summaries.append(run_case(workflow, case, args.output_dir))
-        atomic_json(args.output_dir / "summary.json", {"method": method, "model": args.model, "cases": summaries})
+    with SourceRuntime(node_factory, workers=args.workers) as agents:
+        workflow = workflow_type(client_factory(), tools_factory(), agents)
+        for case in experiments(args, digests):
+            summaries.append(run_case(workflow, case, args.output_dir))
+            atomic_json(args.output_dir / "summary.json", {"method": method, "model": args.model, "cases": summaries})

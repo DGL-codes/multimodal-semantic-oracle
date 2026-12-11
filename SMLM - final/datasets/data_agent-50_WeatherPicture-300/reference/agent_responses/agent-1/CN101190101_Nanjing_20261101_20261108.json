@@ -1,0 +1,87 @@
+{
+  "request": {
+    "model": "qwen-plus",
+    "messages": [
+      {
+        "role": "system",
+        "content": "你负责把已提供的天气数据转换为可绘图的 JSON 配置，准确保留日期、顺序和温度。"
+      },
+      {
+        "role": "user",
+        "content": "你是 agent-1，正在回答第 68 个南京气温图表任务。根据提供的真实历史日平均气温生成单条折线图配置，只输出一个 JSON 对象。dates 与 temperatures_c 必须逐项使用给定数据。图表标题使用英文并包含城市名 Nanjing。你可以独立选择配色、线型、标记和尺寸。color 从 ['#2563eb', '#dc2626', '#059669', '#7c3aed', '#d97706', '#0891b2'] 选择，line_style 从 ['-', '--', '-.', ':'] 选择，marker 从 ['o', 's', '^', 'D', 'v'] 选择。width 从 [960,1000,1200] 选择，height 从 [540,600,675] 选择。输出格式示例及本次数据如下。\n{\"title\": \"Nanjing Daily Mean Temperature\", \"dates\": [\"2026-11-01\", \"2026-11-02\", \"2026-11-03\", \"2026-11-04\", \"2026-11-05\", \"2026-11-06\", \"2026-11-07\", \"2026-11-08\"], \"temperatures_c\": [16.7, 15.3, 15.5, 16.2, 16.0, 15.4, 15.5, 14.8], \"style\": {\"color\": \"#2563eb\", \"line_style\": \"-\", \"marker\": \"o\", \"width\": 1000, \"height\": 600}}"
+      }
+    ],
+    "response_format": {
+      "type": "json_object"
+    },
+    "enable_thinking": false,
+    "temperature": 0.7,
+    "max_tokens": 2048
+  },
+  "completion": {
+    "model": "qwen-plus",
+    "id": "chatcmpl-d7f345ea-8a94-9097-8281-ccd82019d3bb",
+    "choices": [
+      {
+        "message": {
+          "content": "{\"title\": \"Nanjing Daily Mean Temperature\", \"dates\": [\"2026-11-01\", \"2026-11-02\", \"2026-11-03\", \"2026-11-04\", \"2026-11-05\", \"2026-11-06\", \"2026-11-07\", \"2026-11-08\"], \"temperatures_c\": [16.7, 15.3, 15.5, 16.2, 16.0, 15.4, 15.5, 14.8], \"style\": {\"color\": \"#059669\", \"line_style\": \"--\", \"marker\": \"s\", \"width\": 1200, \"height\": 675}}",
+          "role": "assistant"
+        },
+        "index": 0,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1794476118,
+    "object": "chat.completion",
+    "usage": {
+      "total_tokens": 666,
+      "completion_tokens": 207,
+      "prompt_tokens": 459,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "spec": {
+    "title": "Nanjing Daily Mean Temperature",
+    "dates": [
+      "2026-11-01",
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08"
+    ],
+    "temperatures_c": [
+      16.7,
+      15.3,
+      15.5,
+      16.2,
+      16.0,
+      15.4,
+      15.5,
+      14.8
+    ],
+    "style": {
+      "color": "#059669",
+      "line_style": "--",
+      "marker": "s",
+      "width": 1200,
+      "height": 675
+    }
+  },
+  "input_hash": "8a3712c7215d335d5bab1e81b69deabf7cf55ff0c701fcc599611823328d6888",
+  "provenance": {
+    "generator": "agent1_style_variants_v1",
+    "seed": 42,
+    "reference_dataset": "data_agent-50_WeatherPicture-300",
+    "reference_response": "images/agent-1/CN101190101_Nanjing_20261101_20261108.png",
+    "reference_image_sha256": "b037c494a3c45032eab88b2b68b14f22d75bfb28f710b28c767b866aaf85a206",
+    "batch_index": 68,
+    "agent": "agent-1",
+    "synthetic_style_variant": false
+  },
+  "image_sha256": "b037c494a3c45032eab88b2b68b14f22d75bfb28f710b28c767b866aaf85a206"
+}

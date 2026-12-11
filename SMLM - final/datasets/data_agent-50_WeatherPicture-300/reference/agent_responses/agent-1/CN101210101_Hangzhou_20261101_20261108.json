@@ -1,0 +1,87 @@
+{
+  "request": {
+    "model": "qwen-plus",
+    "messages": [
+      {
+        "role": "system",
+        "content": "你负责把已提供的天气数据转换为可绘图的 JSON 配置，准确保留日期、顺序和温度。"
+      },
+      {
+        "role": "user",
+        "content": "你是 agent-1，正在回答第 81 个杭州气温图表任务。根据提供的真实历史日平均气温生成单条折线图配置，只输出一个 JSON 对象。dates 与 temperatures_c 必须逐项使用给定数据。图表标题使用英文并包含城市名 Hangzhou。你可以独立选择配色、线型、标记和尺寸。color 从 ['#2563eb', '#dc2626', '#059669', '#7c3aed', '#d97706', '#0891b2'] 选择，line_style 从 ['-', '--', '-.', ':'] 选择，marker 从 ['o', 's', '^', 'D', 'v'] 选择。width 从 [960,1000,1200] 选择，height 从 [540,600,675] 选择。输出格式示例及本次数据如下。\n{\"title\": \"Hangzhou Daily Mean Temperature\", \"dates\": [\"2026-11-01\", \"2026-11-02\", \"2026-11-03\", \"2026-11-04\", \"2026-11-05\", \"2026-11-06\", \"2026-11-07\", \"2026-11-08\"], \"temperatures_c\": [20.1, 16.8, 15.3, 16.7, 17.0, 15.9, 16.8, 16.0], \"style\": {\"color\": \"#2563eb\", \"line_style\": \"-\", \"marker\": \"o\", \"width\": 1000, \"height\": 600}}"
+      }
+    ],
+    "response_format": {
+      "type": "json_object"
+    },
+    "enable_thinking": false,
+    "temperature": 0.7,
+    "max_tokens": 2048
+  },
+  "completion": {
+    "model": "qwen-plus",
+    "id": "chatcmpl-3cf9bf7d-d156-94b0-9872-ce4ed7983207",
+    "choices": [
+      {
+        "message": {
+          "content": "{\"title\": \"Hangzhou Daily Mean Temperature\", \"dates\": [\"2026-11-01\", \"2026-11-02\", \"2026-11-03\", \"2026-11-04\", \"2026-11-05\", \"2026-11-06\", \"2026-11-07\", \"2026-11-08\"], \"temperatures_c\": [20.1, 16.8, 15.3, 16.7, 17.0, 15.9, 16.8, 16.0], \"style\": {\"color\": \"#059669\", \"line_style\": \"--\", \"marker\": \"s\", \"width\": 1200, \"height\": 675}}",
+          "role": "assistant"
+        },
+        "index": 0,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1794479334,
+    "object": "chat.completion",
+    "usage": {
+      "total_tokens": 664,
+      "completion_tokens": 206,
+      "prompt_tokens": 458,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "spec": {
+    "title": "Hangzhou Daily Mean Temperature",
+    "dates": [
+      "2026-11-01",
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08"
+    ],
+    "temperatures_c": [
+      20.1,
+      16.8,
+      15.3,
+      16.7,
+      17.0,
+      15.9,
+      16.8,
+      16.0
+    ],
+    "style": {
+      "color": "#059669",
+      "line_style": "--",
+      "marker": "s",
+      "width": 1200,
+      "height": 675
+    }
+  },
+  "input_hash": "cd79dd8fb7aa652dd8d9270ea18faea042631b565b605887a479a4a032fba8f5",
+  "provenance": {
+    "generator": "agent1_style_variants_v1",
+    "seed": 42,
+    "reference_dataset": "data_agent-50_WeatherPicture-300",
+    "reference_response": "images/agent-1/CN101210101_Hangzhou_20261101_20261108.png",
+    "reference_image_sha256": "a9f7766f080915e9f431f0cb475a86ae839de2478c08b84ef519577ad7bea3fb",
+    "batch_index": 81,
+    "agent": "agent-1",
+    "synthetic_style_variant": false
+  },
+  "image_sha256": "a9f7766f080915e9f431f0cb475a86ae839de2478c08b84ef519577ad7bea3fb"
+}

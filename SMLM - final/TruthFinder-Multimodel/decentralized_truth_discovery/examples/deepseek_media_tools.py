@@ -17,6 +17,14 @@ class Candidate:
     path: Path
 
 
+@dataclass(frozen=True)
+class ExtractedCandidate:
+    report: Candidate
+    modality: str
+    feature: object = None
+    error: str | None = None
+
+
 @dataclass
 class ImageEvidence:
     aggregator: object
@@ -53,8 +61,39 @@ class ImageEvidence:
         return reference
 
     def consistency(self, index, winner, reference):
-        components = self.visual[index, winner], *self.compare(index, reference)
-        return float(np.clip(self.mix(components), 0, 1))
+        return image_consistency(self.aggregator, *self.source_comparison(index, winner, reference))
+
+    def source_comparison(self, index, winner, reference):
+        return (self.aligned.values[index], reference, self.aligned.groups, self.aligned.scales,
+                self.aligned.trend_scales, self.visual[index, winner])
+
+
+def image_consistency(aggregator, values, reference, groups, scales, trend_scales, visual):
+    numeric, structure, _ = compare_aligned(values, reference, groups, scales=scales, trend_scales=trend_scales)
+    return float(np.clip(aggregator._mix(visual, numeric, structure), 0, 1))
+
+
+def compare_temporal(left, right, scales, interval, is_audio):
+    if is_audio:
+        return audio._similarities(left, right, scales)
+
+    from decentralized_truth_discovery.core import video_recordings as video
+
+    return video._similarities(left, right, scales, interval)
+
+
+def mix_temporal(components, is_audio):
+    if is_audio:
+        return audio.WEIGHTS @ components
+    return 0.5 * (components[0] + components[1])
+
+
+def temporal_consistency(values, reference, scales, interval, embedding):
+    is_audio = embedding is not None
+    components = compare_temporal(values, reference, scales, interval, is_audio)
+    if is_audio:
+        return float(np.clip(mix_temporal((embedding, *components), True), 0, 1))
+    return float(mix_temporal(components, False))
 
 
 @dataclass
@@ -82,12 +121,7 @@ class TemporalEvidence:
         return cls(series, video._common_scales(series, weights, weighted_median), offsets, interval=interval)
 
     def compare(self, left, right):
-        if self.embedding is not None:
-            return audio._similarities(left, right, self.scales)
-
-        from decentralized_truth_discovery.core import video_recordings as video
-
-        return video._similarities(left, right, self.scales, self.interval)
+        return compare_temporal(left, right, self.scales, self.interval, self.embedding is not None)
 
     def pair(self, i, j):
         if self.embedding is not None:
@@ -107,9 +141,7 @@ class TemporalEvidence:
         return scores
 
     def mix(self, components):
-        if self.embedding is not None:
-            return audio.WEIGHTS @ components
-        return 0.5 * (components[0] + components[1])
+        return mix_temporal(components, self.embedding is not None)
 
     def consensus(self, winner, weights):
         aligned = [tuple(x.move(-delta) for x in features)
@@ -119,10 +151,12 @@ class TemporalEvidence:
         return aligned, reference
 
     def consistency(self, index, winner, consensus):
+        return temporal_consistency(*self.source_comparison(index, winner, consensus))
+
+    def source_comparison(self, index, winner, consensus):
         aligned, reference = consensus
-        components = self.components(self.compare(aligned[index], reference), index, winner)
-        score = self.mix(components)
-        return float(np.clip(score, 0, 1)) if self.embedding is not None else float(score)
+        embedding = float(self.embedding[index, winner]) if self.embedding is not None else None
+        return aligned[index], reference, self.scales, self.interval, embedding
 
 
 @dataclass
@@ -141,6 +175,7 @@ class ConsensusGroup:
     winner: int | None
     votes: np.ndarray | None = None
     reference: object = None
+    source_inputs: dict | None = None
 
     @property
     def selected(self):
@@ -167,30 +202,44 @@ class MediaTools:
             self.finder._video_aggregator = video.VideoAggregator(**self.finder._video_options)
         return self.finder._video_aggregator.extractor, video.VideoDataError
 
-    def tool1(self, groups, reputations):
-        """Extract and compare candidates using the shared pre-batch reputations."""
-        prepared = []
-        for key, reports in sorted(groups.items()):
-            modality = key[1]
+    def tool1(self, routed):
+        """Extract features for the candidates of one source."""
+        for report, modality in routed:
             extractor, data_error = self._extractor(modality)
+            try:
+                if modality == "image" and not report.path.is_file():
+                    raise ChartDataError(f"Image file does not exist: {report.path}")
+                feature = extractor.extract(report.path)
+                if modality == "image":
+                    vector = np.asarray(feature.vector, dtype=float)
+                    norm = np.linalg.norm(vector)
+                    if vector.ndim != 1 or not np.isfinite(norm) or norm <= 1e-12:
+                        raise ChartDataError("Invalid image embedding.")
+                    feature = vector / (norm + 1e-8), self.finder._image_aggregator._table(feature)
+            except data_error as exc:
+                yield ExtractedCandidate(report, modality, error=str(exc))
+            else:
+                yield ExtractedCandidate(report, modality, feature)
+
+    @staticmethod
+    def ordered_groups(groups):
+        return sorted(groups.items())
+
+    def tool2(self, groups, reputations):
+        """Align features, compare candidates, select originals and build consensus."""
+        results = []
+        for key, items in groups:
+            modality = key[1]
             candidates, features, errors = [], [], []
-            image = self.finder._image_aggregator
-            for report in sorted(reports, key=lambda item: item.source):
-                try:
-                    if modality == "image" and not report.path.is_file():
-                        raise ChartDataError(f"Image file does not exist: {report.path}")
-                    feature = extractor.extract(report.path)
-                    if modality == "image":
-                        vector = np.asarray(feature.vector, dtype=float)
-                        norm = np.linalg.norm(vector)
-                        if vector.ndim != 1 or not np.isfinite(norm) or norm <= 1e-12:
-                            raise ChartDataError("Invalid image embedding.")
-                        feature = vector / (norm + 1e-8), image._table(feature)
-                except data_error as exc:
-                    errors.append({"source_id": report.source, "candidate_id": report.id, "error": str(exc)})
+            for item in sorted(items, key=lambda item: item.report.source):
+                report = item.report
+                if item.error is not None:
+                    errors.append({"source_id": report.source, "candidate_id": report.id, "error": item.error})
                     continue
                 candidates.append(report)
-                features.append(feature)
+                features.append(item.feature)
+            # Keep native features in one list so video sampling can release them.
+            items.clear()
 
             weights = np.array([reputations[item.source] for item in candidates], dtype=float)
             evidence, pairs = None, {}
@@ -198,29 +247,12 @@ class MediaTools:
                 self._validate_weights(modality, weights)
                 median = self.finder._weighted_median
                 if modality == "image":
-                    evidence = ImageEvidence.prepare(image, features, weights, median)
+                    evidence = ImageEvidence.prepare(self.finder._image_aggregator, features, weights, median)
                 else:
                     evidence = TemporalEvidence.prepare(modality, features, weights, median)
                 pairs = {(i, j): evidence.pair(i, j) for i in range(len(candidates))
                          for j in range(i + 1, len(candidates))}
-            prepared.append(PreparedGroup(key, candidates, errors, weights, evidence, pairs))
-        return prepared
-
-    @staticmethod
-    def _validate_weights(modality, weights):
-        valid = np.isfinite(weights).all()
-        if modality == "image":
-            valid = valid and (weights >= 0).all() and weights.sum() > 0
-        else:
-            valid = valid and (weights > 0).all()
-        if not valid:
-            raise ValueError(f"Invalid source reputations for {modality} voting.")
-
-    @staticmethod
-    def tool2(prepared):
-        """Build support matrices, select original candidates and build consensus."""
-        results = []
-        for group in prepared:
+            group = PreparedGroup(key, candidates, errors, weights, evidence, pairs)
             count = len(group.candidates)
             if count <= 1:
                 results.append(ConsensusGroup(group, 0 if count else None))
@@ -236,6 +268,16 @@ class MediaTools:
             reference = group.evidence.consensus(winner, weights)
             results.append(ConsensusGroup(group, winner, votes, reference))
         return results
+
+    @staticmethod
+    def _validate_weights(modality, weights):
+        valid = np.isfinite(weights).all()
+        if modality == "image":
+            valid = valid and (weights >= 0).all() and weights.sum() > 0
+        else:
+            valid = valid and (weights > 0).all()
+        if not valid:
+            raise ValueError(f"Invalid source reputations for {modality} voting.")
 
     @staticmethod
     def tool3(groups, source):
@@ -265,3 +307,27 @@ class MediaTools:
         except Exception:
             self.finder.source_state = previous
             raise
+
+    @staticmethod
+    def source_inputs(groups):
+        inputs = {}
+        for group in groups:
+            if group.votes is None:
+                continue
+            prepared = group.prepared
+            for index, report in enumerate(prepared.candidates):
+                comparison = prepared.evidence.source_comparison(index, group.winner, group.reference)
+                inputs.setdefault(report.source, {})[prepared.key] = comparison
+        return inputs
+
+    def score_source(self, source, comparisons, previous):
+        if previous is not None:
+            self.finder.source_state[source] = previous.copy()
+        scores = {}
+        for key, comparison in comparisons.items():
+            if key[1] == "image":
+                scores[key] = image_consistency(self.finder._image_aggregator, *comparison)
+            else:
+                scores[key] = temporal_consistency(*comparison)
+        self.update_reputations({source: scores})
+        return scores, self.finder.get_reliability(source)

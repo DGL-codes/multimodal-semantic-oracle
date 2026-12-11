@@ -1,0 +1,87 @@
+{
+  "request": {
+    "model": "qwen-plus",
+    "messages": [
+      {
+        "role": "system",
+        "content": "你负责把已提供的天气数据转换为可绘图的 JSON 配置，准确保留日期、顺序和温度。"
+      },
+      {
+        "role": "user",
+        "content": "你是 agent-1，正在回答第 218 个河池气温图表任务。根据提供的真实历史日平均气温生成单条折线图配置，只输出一个 JSON 对象。dates 与 temperatures_c 必须逐项使用给定数据。图表标题使用英文并包含城市名 Hechi。你可以独立选择配色、线型、标记和尺寸。color 从 ['#2563eb', '#dc2626', '#059669', '#7c3aed', '#d97706', '#0891b2'] 选择，line_style 从 ['-', '--', '-.', ':'] 选择，marker 从 ['o', 's', '^', 'D', 'v'] 选择。width 从 [960,1000,1200] 选择，height 从 [540,600,675] 选择。输出格式示例及本次数据如下。\n{\"title\": \"Hechi Daily Mean Temperature\", \"dates\": [\"2026-11-01\", \"2026-11-02\", \"2026-11-03\", \"2026-11-04\", \"2026-11-05\", \"2026-11-06\", \"2026-11-07\", \"2026-11-08\"], \"temperatures_c\": [25.0, 19.0, 19.8, 23.2, 21.4, 19.5, 19.5, 20.5], \"style\": {\"color\": \"#2563eb\", \"line_style\": \"-\", \"marker\": \"o\", \"width\": 1000, \"height\": 600}}"
+      }
+    ],
+    "response_format": {
+      "type": "json_object"
+    },
+    "enable_thinking": false,
+    "temperature": 0.7,
+    "max_tokens": 2048
+  },
+  "completion": {
+    "model": "qwen-plus",
+    "id": "chatcmpl-e5efd061-703c-9c3d-a4c4-ccddaa95f613",
+    "choices": [
+      {
+        "message": {
+          "content": "{\"title\": \"Hechi Daily Mean Temperature\", \"dates\": [\"2026-11-01\", \"2026-11-02\", \"2026-11-03\", \"2026-11-04\", \"2026-11-05\", \"2026-11-06\", \"2026-11-07\", \"2026-11-08\"], \"temperatures_c\": [25.0, 19.0, 19.8, 23.2, 21.4, 19.5, 19.5, 20.5], \"style\": {\"color\": \"#059669\", \"line_style\": \"--\", \"marker\": \"s\", \"width\": 1200, \"height\": 675}}",
+          "role": "assistant"
+        },
+        "index": 0,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1794513126,
+    "object": "chat.completion",
+    "usage": {
+      "total_tokens": 666,
+      "completion_tokens": 206,
+      "prompt_tokens": 460,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "spec": {
+    "title": "Hechi Daily Mean Temperature",
+    "dates": [
+      "2026-11-01",
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08"
+    ],
+    "temperatures_c": [
+      25.0,
+      19.0,
+      19.8,
+      23.2,
+      21.4,
+      19.5,
+      19.5,
+      20.5
+    ],
+    "style": {
+      "color": "#059669",
+      "line_style": "--",
+      "marker": "s",
+      "width": 1200,
+      "height": 675
+    }
+  },
+  "input_hash": "f754965d3b625252f346b63d4d8f6b0f330b1e7e49d7bfd1993d55b6f1519f20",
+  "provenance": {
+    "generator": "agent1_style_variants_v1",
+    "seed": 42,
+    "reference_dataset": "data_agent-50_WeatherPicture-300",
+    "reference_response": "images/agent-1/CN101301201_Hechi_20261101_20261108.png",
+    "reference_image_sha256": "19970eca2dc266f40c0450039bb5bc81ca3fd78ee46e934c403370324985013b",
+    "batch_index": 218,
+    "agent": "agent-1",
+    "synthetic_style_variant": false
+  },
+  "image_sha256": "19970eca2dc266f40c0450039bb5bc81ca3fd78ee46e934c403370324985013b"
+}

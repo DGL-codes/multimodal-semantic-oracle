@@ -1,3 +1,5 @@
 /config.json
 /published/
+/state/
+/node_tokens.json
 /__pycache__/

@@ -1,0 +1,87 @@
+{
+  "request": {
+    "model": "qwen-plus",
+    "messages": [
+      {
+        "role": "system",
+        "content": "你负责把已提供的天气数据转换为可绘图的 JSON 配置，准确保留日期、顺序和温度。"
+      },
+      {
+        "role": "user",
+        "content": "你是 agent-1，正在回答第 222 个三亚气温图表任务。根据提供的真实历史日平均气温生成单条折线图配置，只输出一个 JSON 对象。dates 与 temperatures_c 必须逐项使用给定数据。图表标题使用英文并包含城市名 Sanya。你可以独立选择配色、线型、标记和尺寸。color 从 ['#2563eb', '#dc2626', '#059669', '#7c3aed', '#d97706', '#0891b2'] 选择，line_style 从 ['-', '--', '-.', ':'] 选择，marker 从 ['o', 's', '^', 'D', 'v'] 选择。width 从 [960,1000,1200] 选择，height 从 [540,600,675] 选择。输出格式示例及本次数据如下。\n{\"title\": \"Sanya Daily Mean Temperature\", \"dates\": [\"2026-11-01\", \"2026-11-02\", \"2026-11-03\", \"2026-11-04\", \"2026-11-05\", \"2026-11-06\", \"2026-11-07\", \"2026-11-08\"], \"temperatures_c\": [27.3, 27.5, 24.5, 26.4, 27.1, 27.4, 27.1, 27.2], \"style\": {\"color\": \"#2563eb\", \"line_style\": \"-\", \"marker\": \"o\", \"width\": 1000, \"height\": 600}}"
+      }
+    ],
+    "response_format": {
+      "type": "json_object"
+    },
+    "enable_thinking": false,
+    "temperature": 0.7,
+    "max_tokens": 2048
+  },
+  "completion": {
+    "model": "qwen-plus",
+    "id": "chatcmpl-483e15ad-7684-9cd2-84f5-f1efdf522743",
+    "choices": [
+      {
+        "message": {
+          "content": "{\"title\": \"Sanya Daily Mean Temperature\", \"dates\": [\"2026-11-01\", \"2026-11-02\", \"2026-11-03\", \"2026-11-04\", \"2026-11-05\", \"2026-11-06\", \"2026-11-07\", \"2026-11-08\"], \"temperatures_c\": [27.3, 27.5, 24.5, 26.4, 27.1, 27.4, 27.1, 27.2], \"style\": {\"color\": \"#059669\", \"line_style\": \"-\", \"marker\": \"s\", \"width\": 1200, \"height\": 675}}",
+          "role": "assistant"
+        },
+        "index": 0,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1794514107,
+    "object": "chat.completion",
+    "usage": {
+      "total_tokens": 664,
+      "completion_tokens": 205,
+      "prompt_tokens": 459,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "spec": {
+    "title": "Sanya Daily Mean Temperature",
+    "dates": [
+      "2026-11-01",
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08"
+    ],
+    "temperatures_c": [
+      27.3,
+      27.5,
+      24.5,
+      26.4,
+      27.1,
+      27.4,
+      27.1,
+      27.2
+    ],
+    "style": {
+      "color": "#059669",
+      "line_style": "-",
+      "marker": "s",
+      "width": 1200,
+      "height": 675
+    }
+  },
+  "input_hash": "32162bee897413cf7dcc629f8f9939d3c54b535c829decd3a69230c955577d98",
+  "provenance": {
+    "generator": "agent1_style_variants_v1",
+    "seed": 42,
+    "reference_dataset": "data_agent-50_WeatherPicture-300",
+    "reference_response": "images/agent-1/CN101310201_Sanya_20261101_20261108.png",
+    "reference_image_sha256": "1caef5c25b7363b8e3d51de01c0c792e17996d51189c80d574d1b341487724f0",
+    "batch_index": 222,
+    "agent": "agent-1",
+    "synthetic_style_variant": false
+  },
+  "image_sha256": "1caef5c25b7363b8e3d51de01c0c792e17996d51189c80d574d1b341487724f0"
+}

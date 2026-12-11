@@ -1,0 +1,7 @@
+W1208 18:58:48.097000 18172 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+audio_demo | trend 20% | batch 1
+D:\program\anaconda3\Lib\site-packages\torch\nn\utils\weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+audio_demo | trend 20% | batch 2
+audio_demo | trend 20% | batch 3
+audio_demo | trend 20% | batch 4

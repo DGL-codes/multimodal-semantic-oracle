@@ -1,0 +1,3606 @@
+{
+  "job": {
+    "batches": [
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 1,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08北京市日平均气温变化",
+            "response": "images/agent-1/CN101010100_Beijing_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 2,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08上海市日平均气温变化",
+            "response": "images/agent-1/CN101020100_Shanghai_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 3,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08沈阳市日平均气温变化",
+            "response": "images/agent-1/CN101070101_Shenyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 4,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08石家庄市日平均气温变化",
+            "response": "images/agent-1/CN101090101_Shijiazhuang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 5,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08唐山市日平均气温变化",
+            "response": "images/agent-1/CN101090501_Tangshan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 6,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08秦皇岛市日平均气温变化",
+            "response": "images/agent-1/CN101091101_Qinhuangdao_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 7,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08邯郸市日平均气温变化",
+            "response": "images/agent-1/CN101091001_Handan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 8,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08邢台市日平均气温变化",
+            "response": "images/agent-1/CN101090901_Xingtai_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 9,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08保定市日平均气温变化",
+            "response": "images/agent-1/CN101090201_Baoding_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 10,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08张家口市日平均气温变化",
+            "response": "images/agent-1/CN101090301_Zhangjiakou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 11,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08承德市日平均气温变化",
+            "response": "images/agent-1/CN101090402_Chengde_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 12,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08沧州市日平均气温变化",
+            "response": "images/agent-1/CN101090701_Cangzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 13,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08廊坊市日平均气温变化",
+            "response": "images/agent-1/CN101090601_Langfang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 14,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08衡水市日平均气温变化",
+            "response": "images/agent-1/CN101090801_Hengshui_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 15,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08太原市日平均气温变化",
+            "response": "images/agent-1/CN101100101_Taiyuan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 16,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08大同市日平均气温变化",
+            "response": "images/agent-1/CN101100201_Datong_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 17,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08阳泉市日平均气温变化",
+            "response": "images/agent-1/CN101100301_Yangquan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 18,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08长治市日平均气温变化",
+            "response": "images/agent-1/CN101100501_Changzhi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 19,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08晋城市日平均气温变化",
+            "response": "images/agent-1/CN101100601_Jincheng_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 20,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08朔州市日平均气温变化",
+            "response": "images/agent-1/CN101100901_Shuozhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 21,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08晋中市日平均气温变化",
+            "response": "images/agent-1/CN101100401_Jinzhong_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 22,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08运城市日平均气温变化",
+            "response": "images/agent-1/CN101100801_Yuncheng_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 23,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08忻州市日平均气温变化",
+            "response": "images/agent-1/CN101101001_Xinzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 24,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08临汾市日平均气温变化",
+            "response": "images/agent-1/CN101100701_Linfen_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 25,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08吕梁市日平均气温变化",
+            "response": "images/agent-1/CN101101100_Lvliang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 26,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08呼和浩特市日平均气温变化",
+            "response": "images/agent-1/CN101080101_Huhehaote_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 27,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08包头市日平均气温变化",
+            "response": "images/agent-1/CN101080201_Baotou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 28,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08乌海市日平均气温变化",
+            "response": "images/agent-1/CN101080301_Wuhai_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 29,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08赤峰市日平均气温变化",
+            "response": "images/agent-1/CN101080601_Chifeng_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 30,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08通辽市日平均气温变化",
+            "response": "images/agent-1/CN101080501_Tongliao_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 31,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08鄂尔多斯市日平均气温变化",
+            "response": "images/agent-1/CN101080701_Eerduosi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 32,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08呼伦贝尔市日平均气温变化",
+            "response": "images/agent-1/CN101081013_Hulunbeier_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 33,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08巴彦淖尔市日平均气温变化",
+            "response": "images/agent-1/CN101080811_Bayannaoer_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 34,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08乌兰察布市日平均气温变化",
+            "response": "images/agent-1/CN101080405_Wulanchabu_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 35,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08大连市日平均气温变化",
+            "response": "images/agent-1/CN101070201_Dalian_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 36,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08鞍山市日平均气温变化",
+            "response": "images/agent-1/CN101070301_Anshan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 37,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08抚顺市日平均气温变化",
+            "response": "images/agent-1/CN101070401_Fushun_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 38,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08本溪市日平均气温变化",
+            "response": "images/agent-1/CN101070501_Benxi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 39,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08丹东市日平均气温变化",
+            "response": "images/agent-1/CN101070601_Dandong_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 40,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08锦州市日平均气温变化",
+            "response": "images/agent-1/CN101070701_Jinzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 41,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08营口市日平均气温变化",
+            "response": "images/agent-1/CN101070801_Yingkou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 42,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08阜新市日平均气温变化",
+            "response": "images/agent-1/CN101070901_Fuxin_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 43,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08辽阳市日平均气温变化",
+            "response": "images/agent-1/CN101071001_Liaoyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 44,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08盘锦市日平均气温变化",
+            "response": "images/agent-1/CN101071301_Panjin_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 45,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08铁岭市日平均气温变化",
+            "response": "images/agent-1/CN101071101_Tieling_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 46,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08朝阳市日平均气温变化",
+            "response": "images/agent-1/CN101071201_Chaoyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 47,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08葫芦岛市日平均气温变化",
+            "response": "images/agent-1/CN101071401_Huludao_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 48,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08长春市日平均气温变化",
+            "response": "images/agent-1/CN101060101_Changchun_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 49,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08吉林市日平均气温变化",
+            "response": "images/agent-1/CN101060201_Jilin_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 50,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08四平市日平均气温变化",
+            "response": "images/agent-1/CN101060401_Siping_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 51,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08辽源市日平均气温变化",
+            "response": "images/agent-1/CN101060701_Liaoyuan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 52,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08通化市日平均气温变化",
+            "response": "images/agent-1/CN101060501_Tonghua_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 53,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08白山市日平均气温变化",
+            "response": "images/agent-1/CN101060901_Baishan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 54,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08松原市日平均气温变化",
+            "response": "images/agent-1/CN101060801_Songyuan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 55,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08白城市日平均气温变化",
+            "response": "images/agent-1/CN101060601_Baicheng_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 56,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08哈尔滨市日平均气温变化",
+            "response": "images/agent-1/CN101050101_Haerbin_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 57,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08齐齐哈尔市日平均气温变化",
+            "response": "images/agent-1/CN101050201_Qiqihaer_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 58,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08鸡西市日平均气温变化",
+            "response": "images/agent-1/CN101051101_Jixi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 59,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08鹤岗市日平均气温变化",
+            "response": "images/agent-1/CN101051201_Hegang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 60,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08双鸭山市日平均气温变化",
+            "response": "images/agent-1/CN101051301_Shuangyashan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 61,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08大庆市日平均气温变化",
+            "response": "images/agent-1/CN101050901_Daqing_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 62,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08伊春市日平均气温变化",
+            "response": "images/agent-1/CN101050801_Yichun_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 63,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08佳木斯市日平均气温变化",
+            "response": "images/agent-1/CN101050401_Jiamusi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 64,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08七台河市日平均气温变化",
+            "response": "images/agent-1/CN101051002_Qitaihe_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 65,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08牡丹江市日平均气温变化",
+            "response": "images/agent-1/CN101050301_Mudanjiang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 66,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08黑河市日平均气温变化",
+            "response": "images/agent-1/CN101050601_Heihe_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 67,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08绥化市日平均气温变化",
+            "response": "images/agent-1/CN101050501_Suihua_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 68,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08南京市日平均气温变化",
+            "response": "images/agent-1/CN101190101_Nanjing_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 69,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08无锡市日平均气温变化",
+            "response": "images/agent-1/CN101190201_Wuxi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 70,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08徐州市日平均气温变化",
+            "response": "images/agent-1/CN101190801_Xuzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 71,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08常州市日平均气温变化",
+            "response": "images/agent-1/CN101191101_Changzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 72,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08苏州市日平均气温变化",
+            "response": "images/agent-1/CN101190401_Suzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 73,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08南通市日平均气温变化",
+            "response": "images/agent-1/CN101190501_Nantong_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 74,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08连云港市日平均气温变化",
+            "response": "images/agent-1/CN101191001_Lianyungang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 75,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08淮安市日平均气温变化",
+            "response": "images/agent-1/CN101190901_Huaian_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 76,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08盐城市日平均气温变化",
+            "response": "images/agent-1/CN101190701_Yancheng_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 77,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08扬州市日平均气温变化",
+            "response": "images/agent-1/CN101190601_Yangzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 78,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08镇江市日平均气温变化",
+            "response": "images/agent-1/CN101190301_Zhenjiang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 79,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08泰州市日平均气温变化",
+            "response": "images/agent-1/CN101191201_Taizhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 80,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08宿迁市日平均气温变化",
+            "response": "images/agent-1/CN101191301_Suqian_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 81,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08杭州市日平均气温变化",
+            "response": "images/agent-1/CN101210101_Hangzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 82,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08宁波市日平均气温变化",
+            "response": "images/agent-1/CN101210401_Ningbo_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 83,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08温州市日平均气温变化",
+            "response": "images/agent-1/CN101210701_Wenzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 84,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08嘉兴市日平均气温变化",
+            "response": "images/agent-1/CN101210301_Jiaxing_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 85,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08湖州市日平均气温变化",
+            "response": "images/agent-1/CN101210201_Huzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 86,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08绍兴市日平均气温变化",
+            "response": "images/agent-1/CN101210507_Shaoxing_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 87,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08金华市日平均气温变化",
+            "response": "images/agent-1/CN101210901_Jinhua_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 88,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08衢州市日平均气温变化",
+            "response": "images/agent-1/CN101211001_Quzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 89,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08舟山市日平均气温变化",
+            "response": "images/agent-1/CN101211101_Zhoushan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 90,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08台州市日平均气温变化",
+            "response": "images/agent-1/CN101210601_Taizhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 91,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08丽水市日平均气温变化",
+            "response": "images/agent-1/CN101210801_Lishui_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 92,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08合肥市日平均气温变化",
+            "response": "images/agent-1/CN101220101_Hefei_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 93,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08芜湖市日平均气温变化",
+            "response": "images/agent-1/CN101220301_Wuhu_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 94,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08蚌埠市日平均气温变化",
+            "response": "images/agent-1/CN101220201_Bengbu_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 95,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08淮南市日平均气温变化",
+            "response": "images/agent-1/CN101220401_Huainan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 96,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08马鞍山市日平均气温变化",
+            "response": "images/agent-1/CN101220501_Maanshan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 97,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08淮北市日平均气温变化",
+            "response": "images/agent-1/CN101221201_Huaibei_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 98,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08铜陵市日平均气温变化",
+            "response": "images/agent-1/CN101221301_Tongling_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 99,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08安庆市日平均气温变化",
+            "response": "images/agent-1/CN101220601_Anqing_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 100,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08黄山市日平均气温变化",
+            "response": "images/agent-1/CN101221001_Huangshan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 101,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08滁州市日平均气温变化",
+            "response": "images/agent-1/CN101221101_Chuzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 102,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08阜阳市日平均气温变化",
+            "response": "images/agent-1/CN101220801_Fuyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 103,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08宿州市日平均气温变化",
+            "response": "images/agent-1/CN101220701_Suzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 104,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08六安市日平均气温变化",
+            "response": "images/agent-1/CN101221501_Luan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 105,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08亳州市日平均气温变化",
+            "response": "images/agent-1/CN101220901_Bozhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 106,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08池州市日平均气温变化",
+            "response": "images/agent-1/CN101221701_Chizhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 107,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08宣城市日平均气温变化",
+            "response": "images/agent-1/CN101221401_Xuancheng_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 108,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08福州市日平均气温变化",
+            "response": "images/agent-1/CN101230101_Fuzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 109,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08厦门市日平均气温变化",
+            "response": "images/agent-1/CN101230201_Xiamen_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 110,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08莆田市日平均气温变化",
+            "response": "images/agent-1/CN101230401_Putian_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 111,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08三明市日平均气温变化",
+            "response": "images/agent-1/CN101230801_Sanming_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 112,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08泉州市日平均气温变化",
+            "response": "images/agent-1/CN101230501_Quanzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 113,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08漳州市日平均气温变化",
+            "response": "images/agent-1/CN101230601_Zhangzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 114,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08南平市日平均气温变化",
+            "response": "images/agent-1/CN101230901_Nanping_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 115,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08龙岩市日平均气温变化",
+            "response": "images/agent-1/CN101230701_Longyan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 116,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08宁德市日平均气温变化",
+            "response": "images/agent-1/CN101230301_Ningde_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 117,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08南昌市日平均气温变化",
+            "response": "images/agent-1/CN101240101_Nanchang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 118,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08景德镇市日平均气温变化",
+            "response": "images/agent-1/CN101240801_Jingdezhen_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 119,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08萍乡市日平均气温变化",
+            "response": "images/agent-1/CN101240901_Pingxiang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 120,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08九江市日平均气温变化",
+            "response": "images/agent-1/CN101240201_Jiujiang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 121,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08新余市日平均气温变化",
+            "response": "images/agent-1/CN101241001_Xinyu_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 122,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08鹰潭市日平均气温变化",
+            "response": "images/agent-1/CN101241101_Yingtan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 123,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08赣州市日平均气温变化",
+            "response": "images/agent-1/CN101240701_Ganzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 124,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08吉安市日平均气温变化",
+            "response": "images/agent-1/CN101240601_Jian_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 125,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08宜春市日平均气温变化",
+            "response": "images/agent-1/CN101240501_Yichun_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 126,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08抚州市日平均气温变化",
+            "response": "images/agent-1/CN101240401_Fuzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 127,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08上饶市日平均气温变化",
+            "response": "images/agent-1/CN101240301_Shangrao_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 128,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08济南市日平均气温变化",
+            "response": "images/agent-1/CN101120101_Jinan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 129,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08青岛市日平均气温变化",
+            "response": "images/agent-1/CN101120201_Qingdao_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 130,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08淄博市日平均气温变化",
+            "response": "images/agent-1/CN101120301_Zibo_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 131,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08枣庄市日平均气温变化",
+            "response": "images/agent-1/CN101121401_Zaozhuang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 132,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08东营市日平均气温变化",
+            "response": "images/agent-1/CN101121201_Dongying_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 133,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08烟台市日平均气温变化",
+            "response": "images/agent-1/CN101120501_Yantai_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 134,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08潍坊市日平均气温变化",
+            "response": "images/agent-1/CN101120601_Weifang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 135,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08济宁市日平均气温变化",
+            "response": "images/agent-1/CN101120701_Jining_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 136,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08泰安市日平均气温变化",
+            "response": "images/agent-1/CN101120801_Taian_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 137,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08威海市日平均气温变化",
+            "response": "images/agent-1/CN101121301_Weihai_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 138,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08日照市日平均气温变化",
+            "response": "images/agent-1/CN101121501_Rizhao_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 139,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08临沂市日平均气温变化",
+            "response": "images/agent-1/CN101120901_Linyi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 140,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08德州市日平均气温变化",
+            "response": "images/agent-1/CN101120401_Dezhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 141,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08聊城市日平均气温变化",
+            "response": "images/agent-1/CN101121701_Liaocheng_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 142,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08滨州市日平均气温变化",
+            "response": "images/agent-1/CN101121101_Binzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 143,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08菏泽市日平均气温变化",
+            "response": "images/agent-1/CN101121001_Heze_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 144,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08郑州市日平均气温变化",
+            "response": "images/agent-1/CN101180101_Zhengzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 145,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08开封市日平均气温变化",
+            "response": "images/agent-1/CN101180801_Kaifeng_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 146,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08洛阳市日平均气温变化",
+            "response": "images/agent-1/CN101180901_Luoyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 147,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08平顶山市日平均气温变化",
+            "response": "images/agent-1/CN101180501_Pingdingshan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 148,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08安阳市日平均气温变化",
+            "response": "images/agent-1/CN101180201_Anyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 149,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08鹤壁市日平均气温变化",
+            "response": "images/agent-1/CN101181201_Hebi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 150,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08新乡市日平均气温变化",
+            "response": "images/agent-1/CN101180301_Xinxiang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 151,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08焦作市日平均气温变化",
+            "response": "images/agent-1/CN101181101_Jiaozuo_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 152,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08濮阳市日平均气温变化",
+            "response": "images/agent-1/CN101181301_Puyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 153,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08许昌市日平均气温变化",
+            "response": "images/agent-1/CN101180401_Xuchang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 154,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08漯河市日平均气温变化",
+            "response": "images/agent-1/CN101181501_Luohe_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 155,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08三门峡市日平均气温变化",
+            "response": "images/agent-1/CN101181701_Sanmenxia_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 156,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08南阳市日平均气温变化",
+            "response": "images/agent-1/CN101180701_Nanyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 157,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08商丘市日平均气温变化",
+            "response": "images/agent-1/CN101181001_Shangqiu_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 158,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08信阳市日平均气温变化",
+            "response": "images/agent-1/CN101180601_Xinyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 159,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08周口市日平均气温变化",
+            "response": "images/agent-1/CN101181401_Zhoukou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 160,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08驻马店市日平均气温变化",
+            "response": "images/agent-1/CN101181601_Zhumadian_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 161,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08武汉市日平均气温变化",
+            "response": "images/agent-1/CN101200101_Wuhan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 162,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08黄石市日平均气温变化",
+            "response": "images/agent-1/CN101200601_Huangshi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 163,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08十堰市日平均气温变化",
+            "response": "images/agent-1/CN101201101_Shiyan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 164,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08宜昌市日平均气温变化",
+            "response": "images/agent-1/CN101200901_Yichang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 165,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08襄阳市日平均气温变化",
+            "response": "images/agent-1/CN101200201_Xiangyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 166,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08鄂州市日平均气温变化",
+            "response": "images/agent-1/CN101200301_Ezhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 167,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08荆门市日平均气温变化",
+            "response": "images/agent-1/CN101201401_Jingmen_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 168,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08孝感市日平均气温变化",
+            "response": "images/agent-1/CN101200401_Xiaogan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 169,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08荆州市日平均气温变化",
+            "response": "images/agent-1/CN101200801_Jingzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 170,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08黄冈市日平均气温变化",
+            "response": "images/agent-1/CN101200501_Huanggang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 171,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08咸宁市日平均气温变化",
+            "response": "images/agent-1/CN101200701_Xianning_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 172,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08随州市日平均气温变化",
+            "response": "images/agent-1/CN101201301_Suizhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 173,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08长沙市日平均气温变化",
+            "response": "images/agent-1/CN101250101_Changsha_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 174,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08株洲市日平均气温变化",
+            "response": "images/agent-1/CN101250301_Zhuzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 175,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08湘潭市日平均气温变化",
+            "response": "images/agent-1/CN101250201_Xiangtan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 176,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08衡阳市日平均气温变化",
+            "response": "images/agent-1/CN101250401_Hengyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 177,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08邵阳市日平均气温变化",
+            "response": "images/agent-1/CN101250901_Shaoyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 178,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08岳阳市日平均气温变化",
+            "response": "images/agent-1/CN101251001_Yueyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 179,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08常德市日平均气温变化",
+            "response": "images/agent-1/CN101250601_Changde_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 180,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08张家界市日平均气温变化",
+            "response": "images/agent-1/CN101251101_Zhangjiajie_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 181,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08益阳市日平均气温变化",
+            "response": "images/agent-1/CN101250700_Yiyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 182,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08郴州市日平均气温变化",
+            "response": "images/agent-1/CN101250501_Chenzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 183,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08永州市日平均气温变化",
+            "response": "images/agent-1/CN101251401_Yongzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 184,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08怀化市日平均气温变化",
+            "response": "images/agent-1/CN101251201_Huaihua_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 185,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08娄底市日平均气温变化",
+            "response": "images/agent-1/CN101250801_Loudi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 186,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08广州市日平均气温变化",
+            "response": "images/agent-1/CN101280101_Guangzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 187,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08韶关市日平均气温变化",
+            "response": "images/agent-1/CN101280201_Shaoguan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 188,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08深圳市日平均气温变化",
+            "response": "images/agent-1/CN101280601_Shenzhen_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 189,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08珠海市日平均气温变化",
+            "response": "images/agent-1/CN101280701_Zhuhai_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 190,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08汕头市日平均气温变化",
+            "response": "images/agent-1/CN101280501_Shantou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 191,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08佛山市日平均气温变化",
+            "response": "images/agent-1/CN101280800_Foshan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 192,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08江门市日平均气温变化",
+            "response": "images/agent-1/CN101281101_Jiangmen_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 193,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08湛江市日平均气温变化",
+            "response": "images/agent-1/CN101281001_Zhanjiang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 194,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08茂名市日平均气温变化",
+            "response": "images/agent-1/CN101282001_Maoming_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 195,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08肇庆市日平均气温变化",
+            "response": "images/agent-1/CN101280901_Zhaoqing_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 196,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08惠州市日平均气温变化",
+            "response": "images/agent-1/CN101280301_Huizhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 197,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08梅州市日平均气温变化",
+            "response": "images/agent-1/CN101280401_Meizhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 198,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08汕尾市日平均气温变化",
+            "response": "images/agent-1/CN101282101_Shanwei_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 199,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08河源市日平均气温变化",
+            "response": "images/agent-1/CN101281201_Heyuan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 200,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08阳江市日平均气温变化",
+            "response": "images/agent-1/CN101281801_Yangjiang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 201,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08清远市日平均气温变化",
+            "response": "images/agent-1/CN101281301_Qingyuan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 202,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08东莞市日平均气温变化",
+            "response": "images/agent-1/CN101281601_Dongguan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 203,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08中山市日平均气温变化",
+            "response": "images/agent-1/CN101281701_Zhongshan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 204,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08潮州市日平均气温变化",
+            "response": "images/agent-1/CN101281501_Chaozhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 205,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08揭阳市日平均气温变化",
+            "response": "images/agent-1/CN101281901_Jieyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 206,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08云浮市日平均气温变化",
+            "response": "images/agent-1/CN101281401_Yunfu_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 207,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08南宁市日平均气温变化",
+            "response": "images/agent-1/CN101300101_Nanning_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 208,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08柳州市日平均气温变化",
+            "response": "images/agent-1/CN101300301_Liuzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 209,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08桂林市日平均气温变化",
+            "response": "images/agent-1/CN101300501_Guilin_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 210,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08梧州市日平均气温变化",
+            "response": "images/agent-1/CN101300601_Wuzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 211,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08北海市日平均气温变化",
+            "response": "images/agent-1/CN101301301_Beihai_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 212,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08防城港市日平均气温变化",
+            "response": "images/agent-1/CN101301401_Fangchenggang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 213,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08钦州市日平均气温变化",
+            "response": "images/agent-1/CN101301101_Qinzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 214,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08贵港市日平均气温变化",
+            "response": "images/agent-1/CN101300801_Guigang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 215,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08玉林市日平均气温变化",
+            "response": "images/agent-1/CN101300901_Yulin_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 216,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08百色市日平均气温变化",
+            "response": "images/agent-1/CN101301001_Baise_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 217,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08贺州市日平均气温变化",
+            "response": "images/agent-1/CN101300701_Hezhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 218,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08河池市日平均气温变化",
+            "response": "images/agent-1/CN101301201_Hechi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 219,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08来宾市日平均气温变化",
+            "response": "images/agent-1/CN101300401_Laibin_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 220,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08崇左市日平均气温变化",
+            "response": "images/agent-1/CN101300201_Chongzuo_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 221,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08海口市日平均气温变化",
+            "response": "images/agent-1/CN101310101_Haikou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 222,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08三亚市日平均气温变化",
+            "response": "images/agent-1/CN101310201_Sanya_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 223,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08三沙市日平均气温变化",
+            "response": "images/agent-1/CN101310301_Sansha_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 224,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08儋州市日平均气温变化",
+            "response": "images/agent-1/CN101310205_Danzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 225,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08成都市日平均气温变化",
+            "response": "images/agent-1/CN101270101_Chengdu_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 226,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08自贡市日平均气温变化",
+            "response": "images/agent-1/CN101270301_Zigong_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 227,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08攀枝花市日平均气温变化",
+            "response": "images/agent-1/CN101270201_Panzhihua_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 228,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08泸州市日平均气温变化",
+            "response": "images/agent-1/CN101271001_Luzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 229,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08德阳市日平均气温变化",
+            "response": "images/agent-1/CN101272001_Deyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 230,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08绵阳市日平均气温变化",
+            "response": "images/agent-1/CN101270401_Mianyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 231,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08广元市日平均气温变化",
+            "response": "images/agent-1/CN101272101_Guangyuan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 232,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08遂宁市日平均气温变化",
+            "response": "images/agent-1/CN101270701_Suining_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 233,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08内江市日平均气温变化",
+            "response": "images/agent-1/CN101271201_Neijiang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 234,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08乐山市日平均气温变化",
+            "response": "images/agent-1/CN101271401_Leshan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 235,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08南充市日平均气温变化",
+            "response": "images/agent-1/CN101270501_Nanchong_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 236,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08眉山市日平均气温变化",
+            "response": "images/agent-1/CN101271501_Meishan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 237,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08宜宾市日平均气温变化",
+            "response": "images/agent-1/CN101271101_Yibin_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 238,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08广安市日平均气温变化",
+            "response": "images/agent-1/CN101270801_Guangan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 239,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08达州市日平均气温变化",
+            "response": "images/agent-1/CN101270601_Dazhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 240,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08雅安市日平均气温变化",
+            "response": "images/agent-1/CN101271701_Yaan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 241,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08巴中市日平均气温变化",
+            "response": "images/agent-1/CN101270901_Bazhong_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 242,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08资阳市日平均气温变化",
+            "response": "images/agent-1/CN101271301_Ziyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 243,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08贵阳市日平均气温变化",
+            "response": "images/agent-1/CN101260101_Guiyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 244,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08六盘水市日平均气温变化",
+            "response": "images/agent-1/CN101260803_Liupanshui_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 245,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08遵义市日平均气温变化",
+            "response": "images/agent-1/CN101260201_Zunyi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 246,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08安顺市日平均气温变化",
+            "response": "images/agent-1/CN101260301_Anshun_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 247,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08毕节市日平均气温变化",
+            "response": "images/agent-1/CN101260701_Bijie_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 248,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08铜仁市日平均气温变化",
+            "response": "images/agent-1/CN101260601_Tongren_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 249,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08昆明市日平均气温变化",
+            "response": "images/agent-1/CN101290101_Kunming_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 250,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08曲靖市日平均气温变化",
+            "response": "images/agent-1/CN101290401_Qujing_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 251,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08玉溪市日平均气温变化",
+            "response": "images/agent-1/CN101290701_Yuxi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 252,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08保山市日平均气温变化",
+            "response": "images/agent-1/CN101290501_Baoshan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 253,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08昭通市日平均气温变化",
+            "response": "images/agent-1/CN101291001_Zhaotong_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 254,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08丽江市日平均气温变化",
+            "response": "images/agent-1/CN101291401_Lijiang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 255,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08普洱市日平均气温变化",
+            "response": "images/agent-1/CN101290901_Puer_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 256,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08临沧市日平均气温变化",
+            "response": "images/agent-1/CN101291101_Lincang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 257,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08拉萨市日平均气温变化",
+            "response": "images/agent-1/CN101140101_Lasa_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 258,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08日喀则市日平均气温变化",
+            "response": "images/agent-1/CN101140201_Rikaze_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 259,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08昌都市日平均气温变化",
+            "response": "images/agent-1/CN101140501_Changdu_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 260,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08林芝市日平均气温变化",
+            "response": "images/agent-1/CN101140401_Linzhi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 261,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08山南市日平均气温变化",
+            "response": "images/agent-1/CN101140301_Shannan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 262,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08那曲市日平均气温变化",
+            "response": "images/agent-1/CN101140601_Naqu_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 263,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08西安市日平均气温变化",
+            "response": "images/agent-1/CN101110101_Xian_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 264,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08铜川市日平均气温变化",
+            "response": "images/agent-1/CN101111001_Tongchuan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 265,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08宝鸡市日平均气温变化",
+            "response": "images/agent-1/CN101110901_Baoji_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 266,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08咸阳市日平均气温变化",
+            "response": "images/agent-1/CN101110200_Xianyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 267,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08渭南市日平均气温变化",
+            "response": "images/agent-1/CN101110501_Weinan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 268,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08延安市日平均气温变化",
+            "response": "images/agent-1/CN101110300_Yanan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 269,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08汉中市日平均气温变化",
+            "response": "images/agent-1/CN101110801_Hanzhong_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 270,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08榆林市日平均气温变化",
+            "response": "images/agent-1/CN101110401_Yulin_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 271,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08安康市日平均气温变化",
+            "response": "images/agent-1/CN101110701_Ankang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 272,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08商洛市日平均气温变化",
+            "response": "images/agent-1/CN101110601_Shangluo_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 273,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08兰州市日平均气温变化",
+            "response": "images/agent-1/CN101160101_Lanzhou_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 274,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08嘉峪关市日平均气温变化",
+            "response": "images/agent-1/CN101161401_Jiayuguan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 275,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08金昌市日平均气温变化",
+            "response": "images/agent-1/CN101160601_Jinchang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 276,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08白银市日平均气温变化",
+            "response": "images/agent-1/CN101161301_Baiyin_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 277,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08天水市日平均气温变化",
+            "response": "images/agent-1/CN101160901_Tianshui_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 278,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08武威市日平均气温变化",
+            "response": "images/agent-1/CN101160501_Wuwei_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 279,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08张掖市日平均气温变化",
+            "response": "images/agent-1/CN101160701_Zhangye_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 280,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08平凉市日平均气温变化",
+            "response": "images/agent-1/CN101160301_Pingliang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 281,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08酒泉市日平均气温变化",
+            "response": "images/agent-1/CN101160801_Jiuquan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 282,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08庆阳市日平均气温变化",
+            "response": "images/agent-1/CN101160401_Qingyang_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 283,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08定西市日平均气温变化",
+            "response": "images/agent-1/CN101160201_Dingxi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 284,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08陇南市日平均气温变化",
+            "response": "images/agent-1/CN101161010_Longnan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 285,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08西宁市日平均气温变化",
+            "response": "images/agent-1/CN101150101_Xining_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 286,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08海东市日平均气温变化",
+            "response": "images/agent-1/CN101150207_Haidong_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 287,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08银川市日平均气温变化",
+            "response": "images/agent-1/CN101170101_Yinchuan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 288,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08石嘴山市日平均气温变化",
+            "response": "images/agent-1/CN101170201_Shizuishan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 289,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08吴忠市日平均气温变化",
+            "response": "images/agent-1/CN101170301_Wuzhong_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 290,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08固原市日平均气温变化",
+            "response": "images/agent-1/CN101170401_Guyuan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 291,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08中卫市日平均气温变化",
+            "response": "images/agent-1/CN101170501_Zhongwei_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 292,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08乌鲁木齐市日平均气温变化",
+            "response": "images/agent-1/CN101130101_Wulumuqi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 293,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08克拉玛依市日平均气温变化",
+            "response": "images/agent-1/CN101130201_Kelamayi_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 294,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08吐鲁番市日平均气温变化",
+            "response": "images/agent-1/CN101130501_Tulufan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 295,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08哈密市日平均气温变化",
+            "response": "images/agent-1/CN101131201_Hami_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 296,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08天津市日平均气温变化",
+            "response": "images/agent-1/CN101030100_Tianjin_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 297,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08重庆市日平均气温变化",
+            "response": "images/agent-1/CN101040100_Chongqing_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 298,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08昆山市日平均气温变化",
+            "response": "images/agent-1/CN101190404_Kunshan_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 299,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08义乌市日平均气温变化",
+            "response": "images/agent-1/CN101210904_Yiwu_20261101_20261108.png"
+          }
+        ]
+      },
+      {
+        "articleTimestamp": "2026-11-08T00:00:00+08:00",
+        "batchIndex": 300,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "2026-11-01至2026-11-08景洪市日平均气温变化",
+            "response": "images/agent-1/CN101291601_Jinghong_20261101_20261108.png"
+          }
+        ]
+      }
+    ]
+  }
+}

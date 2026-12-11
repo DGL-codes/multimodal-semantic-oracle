@@ -68,6 +68,7 @@ class ClipChartTableExtractor:
         self.local_files_only = local_files_only
         self._clip = None
         self._chart = None
+        self.inference = None
 
     def _load(self):
         if self._clip is not None and self._chart is not None:
@@ -95,13 +96,21 @@ class ClipChartTableExtractor:
 
     def extract(self, path, **_legacy_context) -> ChartFeatures:
         from PIL import Image, UnidentifiedImageError
-        import torch
 
         try:
             with Image.open(path) as image:
                 rgb = image.convert("RGB")
         except (OSError, UnidentifiedImageError) as exc:
             raise ChartDataError(f"Cannot read image: {exc}") from exc
+        vector, table = (self.inference or self.infer)(rgb)
+        # PP-Chart2Table emits pipe-separated rows, accepted by the existing parser.
+        data = parse_chart_table(table)
+        values = data.values[:, 0] if data.values.shape[1] == 1 else data.values
+        return ChartFeatures(vector, data.coordinates, values, table, data)
+
+    def infer(self, rgb):
+        import torch
+
         self._load()
         with torch.inference_mode():
             clip_inputs = self._clip_processor(images=rgb, return_tensors="pt").to(self.device)
@@ -118,10 +127,7 @@ class ClipChartTableExtractor:
             table = self._chart_processor.batch_decode(
                 generated, skip_special_tokens=True, clean_up_tokenization_spaces=False,
             )[0].strip()
-        # PP-Chart2Table emits pipe-separated rows, accepted by the existing parser.
-        data = parse_chart_table(table)
-        values = data.values[:, 0] if data.values.shape[1] == 1 else data.values
-        return ChartFeatures(vector, data.coordinates, values, table, data)
+        return vector, table
 
 
 # Keep imports in existing callers working after the model replacement.

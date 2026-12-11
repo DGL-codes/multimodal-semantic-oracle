@@ -1,0 +1,3306 @@
+{
+  "job": {
+    "batches": [
+      {
+        "batchIndex": 1,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000018（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000018.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 2,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000080（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000080.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 3,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000572（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000572.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 4,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-06 的录音片段 00000075（时长 10 秒）。",
+            "response": "audios/agent-1/slider-06_00000075.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 5,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000993（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000993.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 6,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000577（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000577.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 7,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000492（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000492.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 8,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000248（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000248.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 9,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000498（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000498.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 10,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000374（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000374.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 11,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000167（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000167.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 12,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-06 的录音片段 00000354（时长 10 秒）。",
+            "response": "audios/agent-1/slider-06_00000354.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 13,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-04 的录音片段 00000944（时长 10 秒）。",
+            "response": "audios/agent-1/fan-04_00000944.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 14,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000837（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000837.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 15,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000669（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000669.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 16,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-04 的录音片段 00000073（时长 10 秒）。",
+            "response": "audios/agent-1/slider-04_00000073.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 17,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000221（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000221.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 18,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00001023（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00001023.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 19,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000028（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000028.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 20,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-06 的录音片段 00000091（时长 10 秒）。",
+            "response": "audios/agent-1/slider-06_00000091.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 21,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000637（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000637.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 22,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000194（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000194.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 23,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000608（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000608.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 24,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000319（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000319.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 25,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-04 的录音片段 00000886（时长 10 秒）。",
+            "response": "audios/agent-1/fan-04_00000886.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 26,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000217（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000217.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 27,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000210（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000210.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 28,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-06 的录音片段 00000110（时长 10 秒）。",
+            "response": "audios/agent-1/slider-06_00000110.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 29,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000789（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000789.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 30,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000426（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000426.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 31,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000098（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000098.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 32,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000832（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000832.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 33,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-04 的录音片段 00000515（时长 10 秒）。",
+            "response": "audios/agent-1/fan-04_00000515.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 34,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000031（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000031.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 35,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000268（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000268.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 36,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-04 的录音片段 00000175（时长 10 秒）。",
+            "response": "audios/agent-1/slider-04_00000175.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 37,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000297（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000297.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 38,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000282（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000282.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 39,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000177（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000177.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 40,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000520（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000520.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 41,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000613（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000613.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 42,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000425（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000425.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 43,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000438（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000438.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 44,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-04 的录音片段 00000122（时长 10 秒）。",
+            "response": "audios/agent-1/slider-04_00000122.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 45,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000272（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000272.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 46,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000633（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000633.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 47,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000139（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000139.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 48,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000638（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000638.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 49,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000051（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000051.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 50,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000562（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000562.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 51,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000221（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000221.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 52,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000931（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000931.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 53,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-04 的录音片段 00000520（时长 10 秒）。",
+            "response": "audios/agent-1/fan-04_00000520.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 54,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000408（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000408.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 55,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000902（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000902.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 56,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000112（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000112.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 57,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-04 的录音片段 00000710（时长 10 秒）。",
+            "response": "audios/agent-1/fan-04_00000710.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 58,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000239（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000239.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 59,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000687（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000687.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 60,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000210（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000210.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 61,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000156（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000156.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 62,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000222（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000222.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 63,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000157（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000157.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 64,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00001038（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00001038.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 65,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000630（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000630.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 66,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000748（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000748.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 67,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000340（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000340.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 68,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000625（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000625.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 69,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000651（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000651.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 70,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000798（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000798.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 71,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000941（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000941.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 72,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000425（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000425.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 73,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000742（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000742.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 74,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000530（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000530.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 75,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000422（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000422.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 76,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000621（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000621.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 77,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000755（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000755.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 78,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000630（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000630.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 79,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000611（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000611.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 80,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000528（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000528.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 81,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-04 的录音片段 00000373（时长 10 秒）。",
+            "response": "audios/agent-1/fan-04_00000373.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 82,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000221（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000221.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 83,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000872（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000872.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 84,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-04 的录音片段 00000188（时长 10 秒）。",
+            "response": "audios/agent-1/slider-04_00000188.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 85,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-04 的录音片段 00000487（时长 10 秒）。",
+            "response": "audios/agent-1/fan-04_00000487.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 86,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000459（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000459.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 87,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000111（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000111.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 88,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000173（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000173.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 89,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000803（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000803.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 90,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000506（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000506.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 91,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000358（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000358.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 92,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-04 的录音片段 00000333（时长 10 秒）。",
+            "response": "audios/agent-1/slider-04_00000333.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 93,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-04 的录音片段 00000015（时长 10 秒）。",
+            "response": "audios/agent-1/fan-04_00000015.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 94,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000014（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000014.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 95,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000117（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000117.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 96,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000731（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000731.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 97,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000610（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000610.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 98,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000384（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000384.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 99,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000654（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000654.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 100,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000182（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000182.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 101,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000158（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000158.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 102,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000590（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000590.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 103,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000316（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000316.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 104,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000423（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000423.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 105,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000652（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000652.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 106,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000248（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000248.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 107,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000665（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000665.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 108,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000776（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000776.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 109,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000290（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000290.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 110,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000848（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000848.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 111,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000230（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000230.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 112,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000698（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000698.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 113,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000878（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000878.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 114,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000417（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000417.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 115,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000336（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000336.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 116,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000805（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000805.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 117,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000764（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000764.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 118,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000686（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000686.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 119,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000683（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000683.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 120,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00001020（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00001020.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 121,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000558（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000558.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 122,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000105（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000105.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 123,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000442（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000442.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 124,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000794（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000794.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 125,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000002（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000002.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 126,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000754（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000754.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 127,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000808（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000808.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 128,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-06 的录音片段 00000421（时长 10 秒）。",
+            "response": "audios/agent-1/slider-06_00000421.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 129,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000937（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000937.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 130,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000584（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000584.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 131,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000205（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000205.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 132,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000945（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000945.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 133,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-04 的录音片段 00000132（时长 10 秒）。",
+            "response": "audios/agent-1/fan-04_00000132.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 134,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000632（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000632.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 135,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000750（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000750.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 136,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-04 的录音片段 00000367（时长 10 秒）。",
+            "response": "audios/agent-1/slider-04_00000367.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 137,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000696（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000696.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 138,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00001024（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00001024.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 139,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000813（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000813.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 140,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000898（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000898.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 141,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000722（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000722.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 142,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000577（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000577.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 143,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000053（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000053.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 144,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-04 的录音片段 00000449（时长 10 秒）。",
+            "response": "audios/agent-1/slider-04_00000449.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 145,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000359（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000359.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 146,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000613（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000613.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 147,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000360（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000360.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 148,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000460（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000460.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 149,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-04 的录音片段 00000264（时长 10 秒）。",
+            "response": "audios/agent-1/fan-04_00000264.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 150,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000107（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000107.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 151,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000304（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000304.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 152,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-04 的录音片段 00000457（时长 10 秒）。",
+            "response": "audios/agent-1/slider-04_00000457.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 153,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000184（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000184.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 154,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000401（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000401.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 155,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000277（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000277.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 156,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000728（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000728.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 157,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000331（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000331.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 158,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000227（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000227.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 159,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000636（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000636.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 160,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000596（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000596.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 161,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000946（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000946.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 162,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000215（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000215.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 163,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000556（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000556.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 164,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000733（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000733.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 165,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-04 的录音片段 00000979（时长 10 秒）。",
+            "response": "audios/agent-1/fan-04_00000979.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 166,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000469（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000469.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 167,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000322（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000322.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 168,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000638（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000638.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 169,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000576（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000576.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 170,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000599（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000599.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 171,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000075（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000075.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 172,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000050（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000050.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 173,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000758（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000758.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 174,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000412（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000412.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 175,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000979（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000979.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 176,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000066（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000066.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 177,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000517（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000517.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 178,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000922（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000922.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 179,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000769（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000769.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 180,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000539（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000539.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 181,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000589（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000589.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 182,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000291（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000291.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 183,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000426（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000426.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 184,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000570（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000570.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 185,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000302（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000302.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 186,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000297（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000297.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 187,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000656（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000656.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 188,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000033（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000033.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 189,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-04 的录音片段 00000271（时长 10 秒）。",
+            "response": "audios/agent-1/fan-04_00000271.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 190,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000409（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000409.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 191,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000553（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000553.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 192,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000175（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000175.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 193,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-04 的录音片段 00000722（时长 10 秒）。",
+            "response": "audios/agent-1/fan-04_00000722.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 194,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000694（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000694.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 195,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000629（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000629.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 196,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-06 的录音片段 00000242（时长 10 秒）。",
+            "response": "audios/agent-1/slider-06_00000242.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 197,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000242（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000242.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 198,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000544（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000544.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 199,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000525（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000525.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 200,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-04 的录音片段 00000037（时长 10 秒）。",
+            "response": "audios/agent-1/slider-04_00000037.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 201,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000253（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000253.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 202,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000247（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000247.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 203,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000949（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000949.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 204,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-04 的录音片段 00000514（时长 10 秒）。",
+            "response": "audios/agent-1/slider-04_00000514.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 205,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000208（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000208.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 206,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000247（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000247.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 207,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000829（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000829.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 208,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000980（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000980.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 209,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000025（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000025.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 210,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000331（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000331.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 211,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000365（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000365.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 212,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-04 的录音片段 00000013（时长 10 秒）。",
+            "response": "audios/agent-1/slider-04_00000013.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 213,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000932（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000932.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 214,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000873（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000873.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 215,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000129（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000129.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 216,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-06 的录音片段 00000106（时长 10 秒）。",
+            "response": "audios/agent-1/slider-06_00000106.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 217,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000511（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000511.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 218,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000321（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000321.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 219,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000371（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000371.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 220,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000961（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000961.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 221,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000794（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000794.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 222,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000195（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000195.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 223,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000991（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000991.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 224,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000137（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000137.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 225,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000485（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000485.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 226,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000742（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000742.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 227,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000603（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000603.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 228,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00001052（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00001052.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 229,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000193（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000193.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 230,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000661（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000661.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 231,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000772（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000772.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 232,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-06 的录音片段 00000338（时长 10 秒）。",
+            "response": "audios/agent-1/slider-06_00000338.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 233,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000025（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000025.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 234,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000783（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000783.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 235,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000327（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000327.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 236,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000142（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000142.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 237,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000493（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000493.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 238,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000371（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000371.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 239,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000352（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000352.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 240,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000735（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000735.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 241,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000993（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000993.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 242,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000081（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000081.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 243,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000239（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000239.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 244,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00001053（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00001053.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 245,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000104（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000104.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 246,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000962（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000962.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 247,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000557（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000557.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 248,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000207（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000207.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 249,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000404（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000404.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 250,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000996（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000996.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 251,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000696（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000696.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 252,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00001013（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00001013.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 253,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000505（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000505.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 254,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000289（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000289.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 255,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000317（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000317.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 256,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000369（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000369.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 257,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000227（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000227.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 258,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000084（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000084.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 259,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000503（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000503.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 260,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000953（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000953.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 261,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000508（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000508.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 262,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-00 的录音片段 00000407（时长 10 秒）。",
+            "response": "audios/agent-1/pump-00_00000407.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 263,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000243（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000243.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 264,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000797（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000797.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 265,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000043（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000043.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 266,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000918（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000918.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 267,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000411（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000411.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 268,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000476（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000476.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 269,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000158（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000158.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 270,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000585（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000585.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 271,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000534（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000534.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 272,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000501（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000501.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 273,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-04 的录音片段 00000191（时长 10 秒）。",
+            "response": "audios/agent-1/fan-04_00000191.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 274,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000862（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000862.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 275,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000288（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000288.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 276,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000575（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000575.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 277,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000307（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000307.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 278,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000368（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000368.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 279,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-00 的录音片段 00000603（时长 10 秒）。",
+            "response": "audios/agent-1/valve-00_00000603.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 280,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-02 的录音片段 00000157（时长 10 秒）。",
+            "response": "audios/agent-1/slider-02_00000157.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 281,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000171（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000171.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 282,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-02 的录音片段 00000734（时长 10 秒）。",
+            "response": "audios/agent-1/pump-02_00000734.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 283,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-02 的录音片段 00000695（时长 10 秒）。",
+            "response": "audios/agent-1/valve-02_00000695.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 284,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000162（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000162.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 285,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-02 的录音片段 00000953（时长 10 秒）。",
+            "response": "audios/agent-1/fan-02_00000953.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 286,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000411（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000411.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 287,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000225（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000225.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 288,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000230（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000230.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 289,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-06 的录音片段 00000027（时长 10 秒）。",
+            "response": "audios/agent-1/fan-06_00000027.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 290,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000582（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000582.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 291,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000401（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000401.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 292,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000291（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000291.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 293,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000396（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000396.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 294,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-06 的录音片段 00000551（时长 10 秒）。",
+            "response": "audios/agent-1/pump-06_00000551.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 295,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-04 的录音片段 00000095（时长 10 秒）。",
+            "response": "audios/agent-1/valve-04_00000095.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 296,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000373（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000373.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 297,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交风扇设备 fan-00 的录音片段 00000438（时长 10 秒）。",
+            "response": "audios/agent-1/fan-00_00000438.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 298,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交水泵设备 pump-04 的录音片段 00000403（时长 10 秒）。",
+            "response": "audios/agent-1/pump-04_00000403.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 299,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交阀门设备 valve-06 的录音片段 00000680（时长 10 秒）。",
+            "response": "audios/agent-1/valve-06_00000680.wav"
+          }
+        ]
+      },
+      {
+        "batchIndex": 300,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交滑轨设备 slider-00 的录音片段 00000613（时长 10 秒）。",
+            "response": "audios/agent-1/slider-00_00000613.wav"
+          }
+        ]
+      }
+    ]
+  }
+}

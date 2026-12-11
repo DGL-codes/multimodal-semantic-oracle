@@ -1,0 +1,87 @@
+{
+  "request": {
+    "model": "qwen-plus",
+    "messages": [
+      {
+        "role": "system",
+        "content": "你负责把已提供的天气数据转换为可绘图的 JSON 配置，准确保留日期、顺序和温度。"
+      },
+      {
+        "role": "user",
+        "content": "你是 agent-1，正在回答第 187 个韶关气温图表任务。根据提供的真实历史日平均气温生成单条折线图配置，只输出一个 JSON 对象。dates 与 temperatures_c 必须逐项使用给定数据。图表标题使用英文并包含城市名 Shaoguan。你可以独立选择配色、线型、标记和尺寸。color 从 ['#2563eb', '#dc2626', '#059669', '#7c3aed', '#d97706', '#0891b2'] 选择，line_style 从 ['-', '--', '-.', ':'] 选择，marker 从 ['o', 's', '^', 'D', 'v'] 选择。width 从 [960,1000,1200] 选择，height 从 [540,600,675] 选择。输出格式示例及本次数据如下。\n{\"title\": \"Shaoguan Daily Mean Temperature\", \"dates\": [\"2026-11-01\", \"2026-11-02\", \"2026-11-03\", \"2026-11-04\", \"2026-11-05\", \"2026-11-06\", \"2026-11-07\", \"2026-11-08\"], \"temperatures_c\": [26.9, 23.5, 23.2, 24.8, 22.5, 21.7, 20.9, 21.8], \"style\": {\"color\": \"#2563eb\", \"line_style\": \"-\", \"marker\": \"o\", \"width\": 1000, \"height\": 600}}"
+      }
+    ],
+    "response_format": {
+      "type": "json_object"
+    },
+    "enable_thinking": false,
+    "temperature": 0.7,
+    "max_tokens": 2048
+  },
+  "completion": {
+    "model": "qwen-plus",
+    "id": "chatcmpl-1d0a17a0-5015-9b84-b9db-c6ccfc7aff75",
+    "choices": [
+      {
+        "message": {
+          "content": "{\"title\": \"Shaoguan Daily Mean Temperature\", \"dates\": [\"2026-11-01\", \"2026-11-02\", \"2026-11-03\", \"2026-11-04\", \"2026-11-05\", \"2026-11-06\", \"2026-11-07\", \"2026-11-08\"], \"temperatures_c\": [26.9, 23.5, 23.2, 24.8, 22.5, 21.7, 20.9, 21.8], \"style\": {\"color\": \"#059669\", \"line_style\": \"--\", \"marker\": \"s\", \"width\": 1200, \"height\": 675}}",
+          "role": "assistant"
+        },
+        "index": 0,
+        "finish_reason": "stop"
+      }
+    ],
+    "created": 1794505519,
+    "object": "chat.completion",
+    "usage": {
+      "total_tokens": 669,
+      "completion_tokens": 207,
+      "prompt_tokens": 462,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  "spec": {
+    "title": "Shaoguan Daily Mean Temperature",
+    "dates": [
+      "2026-11-01",
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08"
+    ],
+    "temperatures_c": [
+      26.9,
+      23.5,
+      23.2,
+      24.8,
+      22.5,
+      21.7,
+      20.9,
+      21.8
+    ],
+    "style": {
+      "color": "#059669",
+      "line_style": "--",
+      "marker": "s",
+      "width": 1200,
+      "height": 675
+    }
+  },
+  "input_hash": "f5779f8db85f3f3bca59ddc91f4a410b8d46cc8f45b14462686a2e2e478ebaac",
+  "provenance": {
+    "generator": "agent1_style_variants_v1",
+    "seed": 42,
+    "reference_dataset": "data_agent-50_WeatherPicture-300",
+    "reference_response": "images/agent-1/CN101280201_Shaoguan_20261101_20261108.png",
+    "reference_image_sha256": "5dffd0228c91b26db62ca245004b996df57c1266a256fe529bb049750e462fda",
+    "batch_index": 187,
+    "agent": "agent-1",
+    "synthetic_style_variant": false
+  },
+  "image_sha256": "5dffd0228c91b26db62ca245004b996df57c1266a256fe529bb049750e462fda"
+}

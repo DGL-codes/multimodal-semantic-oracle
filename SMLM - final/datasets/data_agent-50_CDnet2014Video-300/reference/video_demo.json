@@ -1,0 +1,3306 @@
+{
+  "job": {
+    "batches": [
+      {
+        "batchIndex": 1,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 overpass 号摄像头拍摄的高架道路与植被视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/dynamicBackground_overpass_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 2,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 skating 号摄像头拍摄的户外滑冰视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/badWeather_skating_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 3,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 sofa 号摄像头拍摄的室内沙发区域视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_sofa_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 4,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 pedestrians 号摄像头拍摄的行人通道视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/baseline_pedestrians_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 5,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 copyMachine 号摄像头拍摄的复印机区域视频（第 2501 至 2750 帧）。",
+            "response": "videos/agent-1/shadow_copyMachine_002501-002750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 6,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetCornerAtNight 号摄像头拍摄的夜间街角视频（第 3251 至 3500 帧）。",
+            "response": "videos/agent-1/nightVideos_streetCornerAtNight_003251-003500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 7,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence3 号摄像头拍摄的空气扰动下的远景视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence3_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 8,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 boats 号摄像头拍摄的船只与水面视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/dynamicBackground_boats_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 9,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 snowFall 号摄像头拍摄的降雪中的道路视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/badWeather_snowFall_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 10,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 parking 号摄像头拍摄的停车场视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_parking_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 11,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 highway 号摄像头拍摄的高速公路车流视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/baseline_highway_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 12,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 busStation 号摄像头拍摄的公交车站视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/shadow_busStation_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 13,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fluidHighway 号摄像头拍摄的夜间高速车流视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/nightVideos_fluidHighway_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 14,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence2 号摄像头拍摄的空气扰动下的远景视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence2_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 15,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 canoe 号摄像头拍摄的独木舟与水面视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/dynamicBackground_canoe_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 16,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 blizzard 号摄像头拍摄的暴雪中的道路视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/badWeather_blizzard_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 17,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterDriveway 号摄像头拍摄的冬季车道视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_winterDriveway_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 18,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 PETS2006 号摄像头拍摄的行人活动视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/baseline_PETS2006_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 19,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 peopleInShade 号摄像头拍摄的阴影下的行人视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/shadow_peopleInShade_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 20,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bridgeEntry 号摄像头拍摄的夜间桥入口视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/nightVideos_bridgeEntry_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 21,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence0 号摄像头拍摄的空气扰动下的远景视频（第 2751 至 3000 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence0_002751-003000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 22,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fountain01 号摄像头拍摄的喷泉视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fountain01_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 23,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 wetSnow 号摄像头拍摄的湿雪中的街道视频（第 2001 至 2250 帧）。",
+            "response": "videos/agent-1/badWeather_wetSnow_002001-002250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 24,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramstop 号摄像头拍摄的电车站视频（第 2251 至 2500 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_tramstop_002251-002500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 25,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 office 号摄像头拍摄的办公室视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/baseline_office_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 26,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 cubicle 号摄像头拍摄的办公室工位视频（第 6501 至 6750 帧）。",
+            "response": "videos/agent-1/shadow_cubicle_006501-006750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 27,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramStation 号摄像头拍摄的夜间电车站视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/nightVideos_tramStation_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 28,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence1 号摄像头拍摄的空气扰动下的远景视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence1_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 29,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fountain02 号摄像头拍摄的喷泉视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fountain02_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 30,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 skating 号摄像头拍摄的户外滑冰视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/badWeather_skating_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 31,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 abandonedBox 号摄像头拍摄的行人放置箱子的场景视频（第 3001 至 3250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_abandonedBox_003001-003250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 32,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 pedestrians 号摄像头拍摄的行人通道视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/baseline_pedestrians_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 33,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 backdoor 号摄像头拍摄的后门通道视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/shadow_backdoor_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 34,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 busyBoulvard 号摄像头拍摄的夜间繁忙街道视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/nightVideos_busyBoulvard_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 35,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence3 号摄像头拍摄的空气扰动下的远景视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence3_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 36,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fall 号摄像头拍摄的树叶与林间道路视频（第 3001 至 3250 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fall_003001-003250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 37,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 snowFall 号摄像头拍摄的降雪中的道路视频（第 6251 至 6500 帧）。",
+            "response": "videos/agent-1/badWeather_snowFall_006251-006500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 38,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetLight 号摄像头拍摄的路灯下的道路视频（第 2251 至 2500 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_streetLight_002251-002500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 39,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 highway 号摄像头拍摄的高速公路车流视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/baseline_highway_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 40,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bungalows 号摄像头拍摄的住宅区道路视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/shadow_bungalows_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 41,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterStreet 号摄像头拍摄的冬季夜间街道视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/nightVideos_winterStreet_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 42,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence2 号摄像头拍摄的空气扰动下的远景视频（第 3001 至 3250 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence2_003001-003250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 43,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 overpass 号摄像头拍摄的高架道路与植被视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/dynamicBackground_overpass_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 44,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 blizzard 号摄像头拍摄的暴雪中的道路视频（第 2001 至 2250 帧）。",
+            "response": "videos/agent-1/badWeather_blizzard_002001-002250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 45,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 sofa 号摄像头拍摄的室内沙发区域视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_sofa_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 46,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 PETS2006 号摄像头拍摄的行人活动视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/baseline_PETS2006_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 47,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 copyMachine 号摄像头拍摄的复印机区域视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/shadow_copyMachine_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 48,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetCornerAtNight 号摄像头拍摄的夜间街角视频（第 3501 至 3750 帧）。",
+            "response": "videos/agent-1/nightVideos_streetCornerAtNight_003501-003750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 49,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence0 号摄像头拍摄的空气扰动下的远景视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence0_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 50,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 boats 号摄像头拍摄的船只与水面视频（第 2501 至 2750 帧）。",
+            "response": "videos/agent-1/dynamicBackground_boats_002501-002750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 51,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 wetSnow 号摄像头拍摄的湿雪中的街道视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/badWeather_wetSnow_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 52,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 parking 号摄像头拍摄的停车场视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_parking_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 53,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 office 号摄像头拍摄的办公室视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/baseline_office_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 54,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 busStation 号摄像头拍摄的公交车站视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/shadow_busStation_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 55,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fluidHighway 号摄像头拍摄的夜间高速车流视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/nightVideos_fluidHighway_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 56,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence1 号摄像头拍摄的空气扰动下的远景视频（第 3251 至 3500 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence1_003251-003500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 57,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 canoe 号摄像头拍摄的独木舟与水面视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/dynamicBackground_canoe_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 58,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 skating 号摄像头拍摄的户外滑冰视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/badWeather_skating_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 59,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterDriveway 号摄像头拍摄的冬季车道视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_winterDriveway_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 60,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 pedestrians 号摄像头拍摄的行人通道视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/baseline_pedestrians_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 61,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 peopleInShade 号摄像头拍摄的阴影下的行人视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/shadow_peopleInShade_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 62,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bridgeEntry 号摄像头拍摄的夜间桥入口视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/nightVideos_bridgeEntry_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 63,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence3 号摄像头拍摄的空气扰动下的远景视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence3_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 64,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fountain01 号摄像头拍摄的喷泉视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fountain01_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 65,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 snowFall 号摄像头拍摄的降雪中的道路视频（第 3001 至 3250 帧）。",
+            "response": "videos/agent-1/badWeather_snowFall_003001-003250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 66,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramstop 号摄像头拍摄的电车站视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_tramstop_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 67,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 highway 号摄像头拍摄的高速公路车流视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/baseline_highway_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 68,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 cubicle 号摄像头拍摄的办公室工位视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/shadow_cubicle_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 69,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramStation 号摄像头拍摄的夜间电车站视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/nightVideos_tramStation_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 70,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence2 号摄像头拍摄的空气扰动下的远景视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence2_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 71,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fountain02 号摄像头拍摄的喷泉视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fountain02_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 72,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 blizzard 号摄像头拍摄的暴雪中的道路视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/badWeather_blizzard_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 73,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 abandonedBox 号摄像头拍摄的行人放置箱子的场景视频（第 3751 至 4000 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_abandonedBox_003751-004000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 74,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 PETS2006 号摄像头拍摄的行人活动视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/baseline_PETS2006_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 75,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 backdoor 号摄像头拍摄的后门通道视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/shadow_backdoor_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 76,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 busyBoulvard 号摄像头拍摄的夜间繁忙街道视频（第 2001 至 2250 帧）。",
+            "response": "videos/agent-1/nightVideos_busyBoulvard_002001-002250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 77,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence0 号摄像头拍摄的空气扰动下的远景视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence0_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 78,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fall 号摄像头拍摄的树叶与林间道路视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fall_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 79,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 wetSnow 号摄像头拍摄的湿雪中的街道视频（第 2751 至 3000 帧）。",
+            "response": "videos/agent-1/badWeather_wetSnow_002751-003000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 80,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetLight 号摄像头拍摄的路灯下的道路视频（第 2001 至 2250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_streetLight_002001-002250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 81,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 office 号摄像头拍摄的办公室视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/baseline_office_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 82,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bungalows 号摄像头拍摄的住宅区道路视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/shadow_bungalows_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 83,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterStreet 号摄像头拍摄的冬季夜间街道视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/nightVideos_winterStreet_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 84,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence1 号摄像头拍摄的空气扰动下的远景视频（第 3751 至 4000 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence1_003751-004000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 85,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 overpass 号摄像头拍摄的高架道路与植被视频（第 2501 至 2750 帧）。",
+            "response": "videos/agent-1/dynamicBackground_overpass_002501-002750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 86,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 skating 号摄像头拍摄的户外滑冰视频（第 2501 至 2750 帧）。",
+            "response": "videos/agent-1/badWeather_skating_002501-002750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 87,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 sofa 号摄像头拍摄的室内沙发区域视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_sofa_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 88,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 pedestrians 号摄像头拍摄的行人通道视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/baseline_pedestrians_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 89,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 copyMachine 号摄像头拍摄的复印机区域视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/shadow_copyMachine_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 90,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetCornerAtNight 号摄像头拍摄的夜间街角视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/nightVideos_streetCornerAtNight_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 91,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence3 号摄像头拍摄的空气扰动下的远景视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence3_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 92,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 boats 号摄像头拍摄的船只与水面视频（第 6001 至 6250 帧）。",
+            "response": "videos/agent-1/dynamicBackground_boats_006001-006250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 93,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 snowFall 号摄像头拍摄的降雪中的道路视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/badWeather_snowFall_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 94,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 parking 号摄像头拍摄的停车场视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_parking_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 95,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 highway 号摄像头拍摄的高速公路车流视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/baseline_highway_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 96,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 busStation 号摄像头拍摄的公交车站视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/shadow_busStation_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 97,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fluidHighway 号摄像头拍摄的夜间高速车流视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/nightVideos_fluidHighway_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 98,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence2 号摄像头拍摄的空气扰动下的远景视频（第 2251 至 2500 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence2_002251-002500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 99,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 canoe 号摄像头拍摄的独木舟与水面视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/dynamicBackground_canoe_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 100,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 blizzard 号摄像头拍摄的暴雪中的道路视频（第 3001 至 3250 帧）。",
+            "response": "videos/agent-1/badWeather_blizzard_003001-003250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 101,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterDriveway 号摄像头拍摄的冬季车道视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_winterDriveway_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 102,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 PETS2006 号摄像头拍摄的行人活动视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/baseline_PETS2006_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 103,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 peopleInShade 号摄像头拍摄的阴影下的行人视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/shadow_peopleInShade_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 104,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bridgeEntry 号摄像头拍摄的夜间桥入口视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/nightVideos_bridgeEntry_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 105,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence0 号摄像头拍摄的空气扰动下的远景视频（第 3251 至 3500 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence0_003251-003500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 106,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fountain01 号摄像头拍摄的喷泉视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fountain01_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 107,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 wetSnow 号摄像头拍摄的湿雪中的街道视频（第 3001 至 3250 帧）。",
+            "response": "videos/agent-1/badWeather_wetSnow_003001-003250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 108,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramstop 号摄像头拍摄的电车站视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_tramstop_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 109,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 office 号摄像头拍摄的办公室视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/baseline_office_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 110,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 cubicle 号摄像头拍摄的办公室工位视频（第 5501 至 5750 帧）。",
+            "response": "videos/agent-1/shadow_cubicle_005501-005750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 111,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramStation 号摄像头拍摄的夜间电车站视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/nightVideos_tramStation_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 112,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence1 号摄像头拍摄的空气扰动下的远景视频（第 3001 至 3250 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence1_003001-003250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 113,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fountain02 号摄像头拍摄的喷泉视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fountain02_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 114,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 skating 号摄像头拍摄的户外滑冰视频（第 3501 至 3750 帧）。",
+            "response": "videos/agent-1/badWeather_skating_003501-003750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 115,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 abandonedBox 号摄像头拍摄的行人放置箱子的场景视频（第 4001 至 4250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_abandonedBox_004001-004250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 116,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 highway 号摄像头拍摄的高速公路车流视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/baseline_highway_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 117,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 backdoor 号摄像头拍摄的后门通道视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/shadow_backdoor_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 118,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 busyBoulvard 号摄像头拍摄的夜间繁忙街道视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/nightVideos_busyBoulvard_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 119,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence3 号摄像头拍摄的空气扰动下的远景视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence3_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 120,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fall 号摄像头拍摄的树叶与林间道路视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fall_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 121,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 snowFall 号摄像头拍摄的降雪中的道路视频（第 5251 至 5500 帧）。",
+            "response": "videos/agent-1/badWeather_snowFall_005251-005500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 122,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetLight 号摄像头拍摄的路灯下的道路视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_streetLight_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 123,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 office 号摄像头拍摄的办公室视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/baseline_office_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 124,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bungalows 号摄像头拍摄的住宅区道路视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/shadow_bungalows_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 125,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterStreet 号摄像头拍摄的冬季夜间街道视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/nightVideos_winterStreet_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 126,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence2 号摄像头拍摄的空气扰动下的远景视频（第 4251 至 4500 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence2_004251-004500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 127,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 overpass 号摄像头拍摄的高架道路与植被视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/dynamicBackground_overpass_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 128,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 blizzard 号摄像头拍摄的暴雪中的道路视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/badWeather_blizzard_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 129,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 sofa 号摄像头拍摄的室内沙发区域视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_sofa_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 130,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 highway 号摄像头拍摄的高速公路车流视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/baseline_highway_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 131,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 copyMachine 号摄像头拍摄的复印机区域视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/shadow_copyMachine_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 132,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetCornerAtNight 号摄像头拍摄的夜间街角视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/nightVideos_streetCornerAtNight_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 133,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence0 号摄像头拍摄的空气扰动下的远景视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence0_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 134,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 boats 号摄像头拍摄的船只与水面视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/dynamicBackground_boats_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 135,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 wetSnow 号摄像头拍摄的湿雪中的街道视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/badWeather_wetSnow_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 136,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 parking 号摄像头拍摄的停车场视频（第 2001 至 2250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_parking_002001-002250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 137,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 office 号摄像头拍摄的办公室视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/baseline_office_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 138,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 busStation 号摄像头拍摄的公交车站视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/shadow_busStation_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 139,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fluidHighway 号摄像头拍摄的夜间高速车流视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/nightVideos_fluidHighway_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 140,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence1 号摄像头拍摄的空气扰动下的远景视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence1_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 141,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 canoe 号摄像头拍摄的独木舟与水面视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/dynamicBackground_canoe_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 142,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 skating 号摄像头拍摄的户外滑冰视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/badWeather_skating_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 143,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterDriveway 号摄像头拍摄的冬季车道视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_winterDriveway_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 144,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 office 号摄像头拍摄的办公室视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/baseline_office_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 145,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 peopleInShade 号摄像头拍摄的阴影下的行人视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/shadow_peopleInShade_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 146,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bridgeEntry 号摄像头拍摄的夜间桥入口视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/nightVideos_bridgeEntry_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 147,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence3 号摄像头拍摄的空气扰动下的远景视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence3_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 148,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fountain01 号摄像头拍摄的喷泉视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fountain01_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 149,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 snowFall 号摄像头拍摄的降雪中的道路视频（第 4501 至 4750 帧）。",
+            "response": "videos/agent-1/badWeather_snowFall_004501-004750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 150,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramstop 号摄像头拍摄的电车站视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_tramstop_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 151,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 office 号摄像头拍摄的办公室视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/baseline_office_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 152,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 cubicle 号摄像头拍摄的办公室工位视频（第 2501 至 2750 帧）。",
+            "response": "videos/agent-1/shadow_cubicle_002501-002750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 153,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramStation 号摄像头拍摄的夜间电车站视频（第 2001 至 2250 帧）。",
+            "response": "videos/agent-1/nightVideos_tramStation_002001-002250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 154,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence2 号摄像头拍摄的空气扰动下的远景视频（第 4001 至 4250 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence2_004001-004250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 155,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fountain02 号摄像头拍摄的喷泉视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fountain02_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 156,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 blizzard 号摄像头拍摄的暴雪中的道路视频（第 6751 至 7000 帧）。",
+            "response": "videos/agent-1/badWeather_blizzard_006751-007000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 157,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 abandonedBox 号摄像头拍摄的行人放置箱子的场景视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_abandonedBox_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 158,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 backdoor 号摄像头拍摄的后门通道视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/shadow_backdoor_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 159,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 busyBoulvard 号摄像头拍摄的夜间繁忙街道视频（第 2251 至 2500 帧）。",
+            "response": "videos/agent-1/nightVideos_busyBoulvard_002251-002500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 160,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence0 号摄像头拍摄的空气扰动下的远景视频（第 3751 至 4000 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence0_003751-004000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 161,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fall 号摄像头拍摄的树叶与林间道路视频（第 2001 至 2250 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fall_002001-002250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 162,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 wetSnow 号摄像头拍摄的湿雪中的街道视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/badWeather_wetSnow_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 163,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetLight 号摄像头拍摄的路灯下的道路视频（第 2751 至 3000 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_streetLight_002751-003000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 164,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bungalows 号摄像头拍摄的住宅区道路视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/shadow_bungalows_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 165,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterStreet 号摄像头拍摄的冬季夜间街道视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/nightVideos_winterStreet_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 166,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence1 号摄像头拍摄的空气扰动下的远景视频（第 2251 至 2500 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence1_002251-002500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 167,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 overpass 号摄像头拍摄的高架道路与植被视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/dynamicBackground_overpass_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 168,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 skating 号摄像头拍摄的户外滑冰视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/badWeather_skating_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 169,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 sofa 号摄像头拍摄的室内沙发区域视频（第 2501 至 2750 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_sofa_002501-002750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 170,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 copyMachine 号摄像头拍摄的复印机区域视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/shadow_copyMachine_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 171,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetCornerAtNight 号摄像头拍摄的夜间街角视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/nightVideos_streetCornerAtNight_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 172,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence3 号摄像头拍摄的空气扰动下的远景视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence3_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 173,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 boats 号摄像头拍摄的船只与水面视频（第 6251 至 6500 帧）。",
+            "response": "videos/agent-1/dynamicBackground_boats_006251-006500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 174,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 snowFall 号摄像头拍摄的降雪中的道路视频（第 2501 至 2750 帧）。",
+            "response": "videos/agent-1/badWeather_snowFall_002501-002750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 175,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 parking 号摄像头拍摄的停车场视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_parking_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 176,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 busStation 号摄像头拍摄的公交车站视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/shadow_busStation_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 177,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fluidHighway 号摄像头拍摄的夜间高速车流视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/nightVideos_fluidHighway_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 178,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence2 号摄像头拍摄的空气扰动下的远景视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence2_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 179,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fountain02 号摄像头拍摄的喷泉视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fountain02_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 180,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 blizzard 号摄像头拍摄的暴雪中的道路视频（第 3501 至 3750 帧）。",
+            "response": "videos/agent-1/badWeather_blizzard_003501-003750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 181,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterDriveway 号摄像头拍摄的冬季车道视频（第 2251 至 2500 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_winterDriveway_002251-002500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 182,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 cubicle 号摄像头拍摄的办公室工位视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/shadow_cubicle_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 183,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bridgeEntry 号摄像头拍摄的夜间桥入口视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/nightVideos_bridgeEntry_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 184,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence0 号摄像头拍摄的空气扰动下的远景视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence0_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 185,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fall 号摄像头拍摄的树叶与林间道路视频（第 2501 至 2750 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fall_002501-002750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 186,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 wetSnow 号摄像头拍摄的湿雪中的街道视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/badWeather_wetSnow_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 187,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramstop 号摄像头拍摄的电车站视频（第 2001 至 2250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_tramstop_002001-002250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 188,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 backdoor 号摄像头拍摄的后门通道视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/shadow_backdoor_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 189,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramStation 号摄像头拍摄的夜间电车站视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/nightVideos_tramStation_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 190,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence1 号摄像头拍摄的空气扰动下的远景视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence1_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 191,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 overpass 号摄像头拍摄的高架道路与植被视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/dynamicBackground_overpass_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 192,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 skating 号摄像头拍摄的户外滑冰视频（第 2001 至 2250 帧）。",
+            "response": "videos/agent-1/badWeather_skating_002001-002250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 193,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 abandonedBox 号摄像头拍摄的行人放置箱子的场景视频（第 2501 至 2750 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_abandonedBox_002501-002750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 194,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bungalows 号摄像头拍摄的住宅区道路视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/shadow_bungalows_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 195,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 busyBoulvard 号摄像头拍摄的夜间繁忙街道视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/nightVideos_busyBoulvard_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 196,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence3 号摄像头拍摄的空气扰动下的远景视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence3_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 197,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 boats 号摄像头拍摄的船只与水面视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/dynamicBackground_boats_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 198,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 snowFall 号摄像头拍摄的降雪中的道路视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/badWeather_snowFall_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 199,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetLight 号摄像头拍摄的路灯下的道路视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_streetLight_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 200,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 copyMachine 号摄像头拍摄的复印机区域视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/shadow_copyMachine_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 201,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterStreet 号摄像头拍摄的冬季夜间街道视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/nightVideos_winterStreet_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 202,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence2 号摄像头拍摄的空气扰动下的远景视频（第 3251 至 3500 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence2_003251-003500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 203,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fall 号摄像头拍摄的树叶与林间道路视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fall_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 204,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 blizzard 号摄像头拍摄的暴雪中的道路视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/badWeather_blizzard_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 205,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 sofa 号摄像头拍摄的室内沙发区域视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_sofa_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 206,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 cubicle 号摄像头拍摄的办公室工位视频（第 6751 至 7000 帧）。",
+            "response": "videos/agent-1/shadow_cubicle_006751-007000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 207,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetCornerAtNight 号摄像头拍摄的夜间街角视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/nightVideos_streetCornerAtNight_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 208,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence0 号摄像头拍摄的空气扰动下的远景视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence0_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 209,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 overpass 号摄像头拍摄的高架道路与植被视频（第 2001 至 2250 帧）。",
+            "response": "videos/agent-1/dynamicBackground_overpass_002001-002250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 210,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 wetSnow 号摄像头拍摄的湿雪中的街道视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/badWeather_wetSnow_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 211,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 parking 号摄像头拍摄的停车场视频（第 2251 至 2500 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_parking_002251-002500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 212,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 backdoor 号摄像头拍摄的后门通道视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/shadow_backdoor_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 213,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bridgeEntry 号摄像头拍摄的夜间桥入口视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/nightVideos_bridgeEntry_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 214,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence1 号摄像头拍摄的空气扰动下的远景视频（第 2501 至 2750 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence1_002501-002750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 215,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 boats 号摄像头拍摄的船只与水面视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/dynamicBackground_boats_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 216,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 skating 号摄像头拍摄的户外滑冰视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/badWeather_skating_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 217,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterDriveway 号摄像头拍摄的冬季车道视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_winterDriveway_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 218,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bungalows 号摄像头拍摄的住宅区道路视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/shadow_bungalows_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 219,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramStation 号摄像头拍摄的夜间电车站视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/nightVideos_tramStation_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 220,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence2 号摄像头拍摄的空气扰动下的远景视频（第 2501 至 2750 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence2_002501-002750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 221,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fall 号摄像头拍摄的树叶与林间道路视频（第 3751 至 4000 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fall_003751-004000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 222,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 snowFall 号摄像头拍摄的降雪中的道路视频（第 2251 至 2500 帧）。",
+            "response": "videos/agent-1/badWeather_snowFall_002251-002500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 223,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramstop 号摄像头拍摄的电车站视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_tramstop_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 224,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 copyMachine 号摄像头拍摄的复印机区域视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/shadow_copyMachine_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 225,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 busyBoulvard 号摄像头拍摄的夜间繁忙街道视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/nightVideos_busyBoulvard_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 226,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence0 号摄像头拍摄的空气扰动下的远景视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence0_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 227,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 overpass 号摄像头拍摄的高架道路与植被视频（第 2251 至 2500 帧）。",
+            "response": "videos/agent-1/dynamicBackground_overpass_002251-002500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 228,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 blizzard 号摄像头拍摄的暴雪中的道路视频（第 5251 至 5500 帧）。",
+            "response": "videos/agent-1/badWeather_blizzard_005251-005500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 229,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 abandonedBox 号摄像头拍摄的行人放置箱子的场景视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_abandonedBox_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 230,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 cubicle 号摄像头拍摄的办公室工位视频（第 4501 至 4750 帧）。",
+            "response": "videos/agent-1/shadow_cubicle_004501-004750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 231,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterStreet 号摄像头拍摄的冬季夜间街道视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/nightVideos_winterStreet_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 232,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence1 号摄像头拍摄的空气扰动下的远景视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence1_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 233,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 boats 号摄像头拍摄的船只与水面视频（第 2251 至 2500 帧）。",
+            "response": "videos/agent-1/dynamicBackground_boats_002251-002500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 234,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 wetSnow 号摄像头拍摄的湿雪中的街道视频（第 2501 至 2750 帧）。",
+            "response": "videos/agent-1/badWeather_wetSnow_002501-002750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 235,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetLight 号摄像头拍摄的路灯下的道路视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_streetLight_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 236,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 backdoor 号摄像头拍摄的后门通道视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/shadow_backdoor_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 237,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetCornerAtNight 号摄像头拍摄的夜间街角视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/nightVideos_streetCornerAtNight_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 238,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence2 号摄像头拍摄的空气扰动下的远景视频（第 3501 至 3750 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence2_003501-003750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 239,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fall 号摄像头拍摄的树叶与林间道路视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fall_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 240,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 skating 号摄像头拍摄的户外滑冰视频（第 2751 至 3000 帧）。",
+            "response": "videos/agent-1/badWeather_skating_002751-003000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 241,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 sofa 号摄像头拍摄的室内沙发区域视频（第 2001 至 2250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_sofa_002001-002250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 242,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 copyMachine 号摄像头拍摄的复印机区域视频（第 2001 至 2250 帧）。",
+            "response": "videos/agent-1/shadow_copyMachine_002001-002250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 243,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bridgeEntry 号摄像头拍摄的夜间桥入口视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/nightVideos_bridgeEntry_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 244,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence0 号摄像头拍摄的空气扰动下的远景视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence0_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 245,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 overpass 号摄像头拍摄的高架道路与植被视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/dynamicBackground_overpass_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 246,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 snowFall 号摄像头拍摄的降雪中的道路视频（第 2751 至 3000 帧）。",
+            "response": "videos/agent-1/badWeather_snowFall_002751-003000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 247,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 parking 号摄像头拍摄的停车场视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_parking_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 248,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 cubicle 号摄像头拍摄的办公室工位视频（第 4251 至 4500 帧）。",
+            "response": "videos/agent-1/shadow_cubicle_004251-004500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 249,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramStation 号摄像头拍摄的夜间电车站视频（第 2751 至 3000 帧）。",
+            "response": "videos/agent-1/nightVideos_tramStation_002751-003000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 250,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence1 号摄像头拍摄的空气扰动下的远景视频（第 3501 至 3750 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence1_003501-003750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 251,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 boats 号摄像头拍摄的船只与水面视频（第 6751 至 7000 帧）。",
+            "response": "videos/agent-1/dynamicBackground_boats_006751-007000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 252,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 blizzard 号摄像头拍摄的暴雪中的道路视频（第 4501 至 4750 帧）。",
+            "response": "videos/agent-1/badWeather_blizzard_004501-004750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 253,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterDriveway 号摄像头拍摄的冬季车道视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_winterDriveway_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 254,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 backdoor 号摄像头拍摄的后门通道视频（第 1501 至 1750 帧）。",
+            "response": "videos/agent-1/shadow_backdoor_001501-001750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 255,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 busyBoulvard 号摄像头拍摄的夜间繁忙街道视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/nightVideos_busyBoulvard_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 256,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence2 号摄像头拍摄的空气扰动下的远景视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence2_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 257,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fall 号摄像头拍摄的树叶与林间道路视频（第 3251 至 3500 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fall_003251-003500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 258,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 wetSnow 号摄像头拍摄的湿雪中的街道视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/badWeather_wetSnow_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 259,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramstop 号摄像头拍摄的电车站视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_tramstop_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 260,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 copyMachine 号摄像头拍摄的复印机区域视频（第 2251 至 2500 帧）。",
+            "response": "videos/agent-1/shadow_copyMachine_002251-002500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 261,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterStreet 号摄像头拍摄的冬季夜间街道视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/nightVideos_winterStreet_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 262,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence0 号摄像头拍摄的空气扰动下的远景视频（第 3501 至 3750 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence0_003501-003750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 263,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 overpass 号摄像头拍摄的高架道路与植被视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/dynamicBackground_overpass_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 264,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 skating 号摄像头拍摄的户外滑冰视频（第 3001 至 3250 帧）。",
+            "response": "videos/agent-1/badWeather_skating_003001-003250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 265,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 abandonedBox 号摄像头拍摄的行人放置箱子的场景视频（第 4251 至 4500 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_abandonedBox_004251-004500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 266,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 cubicle 号摄像头拍摄的办公室工位视频（第 2251 至 2500 帧）。",
+            "response": "videos/agent-1/shadow_cubicle_002251-002500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 267,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetCornerAtNight 号摄像头拍摄的夜间街角视频（第 3751 至 4000 帧）。",
+            "response": "videos/agent-1/nightVideos_streetCornerAtNight_003751-004000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 268,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence1 号摄像头拍摄的空气扰动下的远景视频（第 2751 至 3000 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence1_002751-003000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 269,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 boats 号摄像头拍摄的船只与水面视频（第 7501 至 7750 帧）。",
+            "response": "videos/agent-1/dynamicBackground_boats_007501-007750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 270,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 snowFall 号摄像头拍摄的降雪中的道路视频（第 4001 至 4250 帧）。",
+            "response": "videos/agent-1/badWeather_snowFall_004001-004250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 271,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetLight 号摄像头拍摄的路灯下的道路视频（第 1751 至 2000 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_streetLight_001751-002000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 272,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 copyMachine 号摄像头拍摄的复印机区域视频（第 1 至 250 帧）。",
+            "response": "videos/agent-1/shadow_copyMachine_000001-000250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 273,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bridgeEntry 号摄像头拍摄的夜间桥入口视频（第 2251 至 2500 帧）。",
+            "response": "videos/agent-1/nightVideos_bridgeEntry_002251-002500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 274,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence2 号摄像头拍摄的空气扰动下的远景视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence2_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 275,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fall 号摄像头拍摄的树叶与林间道路视频（第 1001 至 1250 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fall_001001-001250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 276,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 blizzard 号摄像头拍摄的暴雪中的道路视频（第 4251 至 4500 帧）。",
+            "response": "videos/agent-1/badWeather_blizzard_004251-004500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 277,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 sofa 号摄像头拍摄的室内沙发区域视频（第 751 至 1000 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_sofa_000751-001000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 278,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 cubicle 号摄像头拍摄的办公室工位视频（第 5001 至 5250 帧）。",
+            "response": "videos/agent-1/shadow_cubicle_005001-005250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 279,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramStation 号摄像头拍摄的夜间电车站视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/nightVideos_tramStation_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 280,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence0 号摄像头拍摄的空气扰动下的远景视频（第 4751 至 5000 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence0_004751-005000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 281,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 overpass 号摄像头拍摄的高架道路与植被视频（第 2751 至 3000 帧）。",
+            "response": "videos/agent-1/dynamicBackground_overpass_002751-003000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 282,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 wetSnow 号摄像头拍摄的湿雪中的街道视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/badWeather_wetSnow_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 283,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 parking 号摄像头拍摄的停车场视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_parking_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 284,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 copyMachine 号摄像头拍摄的复印机区域视频（第 2751 至 3000 帧）。",
+            "response": "videos/agent-1/shadow_copyMachine_002751-003000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 285,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 busyBoulvard 号摄像头拍摄的夜间繁忙街道视频（第 2501 至 2750 帧）。",
+            "response": "videos/agent-1/nightVideos_busyBoulvard_002501-002750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 286,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence1 号摄像头拍摄的空气扰动下的远景视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence1_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 287,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 boats 号摄像头拍摄的船只与水面视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/dynamicBackground_boats_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 288,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 skating 号摄像头拍摄的户外滑冰视频（第 2251 至 2500 帧）。",
+            "response": "videos/agent-1/badWeather_skating_002251-002500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 289,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 winterDriveway 号摄像头拍摄的冬季车道视频（第 2001 至 2250 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_winterDriveway_002001-002250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 290,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 cubicle 号摄像头拍摄的办公室工位视频（第 6001 至 6250 帧）。",
+            "response": "videos/agent-1/shadow_cubicle_006001-006250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 291,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 streetCornerAtNight 号摄像头拍摄的夜间街角视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/nightVideos_streetCornerAtNight_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 292,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence2 号摄像头拍摄的空气扰动下的远景视频（第 3751 至 4000 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence2_003751-004000.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 293,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 fall 号摄像头拍摄的树叶与林间道路视频（第 1251 至 1500 帧）。",
+            "response": "videos/agent-1/dynamicBackground_fall_001251-001500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 294,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 snowFall 号摄像头拍摄的降雪中的道路视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/badWeather_snowFall_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 295,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 tramstop 号摄像头拍摄的电车站视频（第 501 至 750 帧）。",
+            "response": "videos/agent-1/intermittentObjectMotion_tramstop_000501-000750.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 296,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 copyMachine 号摄像头拍摄的复印机区域视频（第 3001 至 3250 帧）。",
+            "response": "videos/agent-1/shadow_copyMachine_003001-003250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 297,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 bridgeEntry 号摄像头拍摄的夜间桥入口视频（第 2001 至 2250 帧）。",
+            "response": "videos/agent-1/nightVideos_bridgeEntry_002001-002250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 298,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 turbulence0 号摄像头拍摄的空气扰动下的远景视频（第 4001 至 4250 帧）。",
+            "response": "videos/agent-1/turbulence_turbulence0_004001-004250.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 299,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 overpass 号摄像头拍摄的高架道路与植被视频（第 251 至 500 帧）。",
+            "response": "videos/agent-1/dynamicBackground_overpass_000251-000500.mp4"
+          }
+        ]
+      },
+      {
+        "batchIndex": 300,
+        "itemCount": 1,
+        "items": [
+          {
+            "agent": "agent-1",
+            "object": "请提交 blizzard 号摄像头拍摄的暴雪中的道路视频（第 5751 至 6000 帧）。",
+            "response": "videos/agent-1/badWeather_blizzard_005751-006000.mp4"
+          }
+        ]
+      }
+    ]
+  }
+}

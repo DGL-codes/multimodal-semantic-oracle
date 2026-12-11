@@ -2,6 +2,7 @@
 
 import argparse
 from dataclasses import dataclass
+from functools import partial
 import json
 import os
 from pathlib import Path
@@ -9,11 +10,13 @@ from typing import Callable
 
 from decentralized_truth_discovery.baselines.ground_truth_evaluator import GroundTruthImageScorer, weather_facts
 from decentralized_truth_discovery.baselines.image_baselines import ImageDigests, atomic_json
-from decentralized_truth_discovery.core import SemanticTruthFinder
 from decentralized_truth_discovery.core.chart_images import DEFAULT_CHART_MODEL
 from .compare_multimodal_truth import _evaluate, _prepare_cases
 from .dataset_reference import reference_input
-from .deepseek_agents import AgentWorkflow, DeepSeekClient, MEDIA_EXTENSIONS, candidate_reports
+from .agent_processes import SourceRuntime
+from .deepseek_agents import (
+    DeepSeekClient, MEDIA_EXTENSIONS, OursProcessWorkflow, SourceAgent, candidate_reports, make_ours_tools,
+)
 
 
 MANIFESTS = {"image": "pic_demo", "audio": "audio_demo", "video": "video_demo", "mixed": "multimodal_demo"}
@@ -209,12 +212,12 @@ def evaluate_batch(case, index, groups, consistency):
 
 
 def run_case(workflow, case, output_dir):
-    workflow.finder.reset()
+    workflow.reset()
     tasks, batches = [], []
     for index, reports in case.batches.items():
         print(f"{case.dataset} | {case.attack} {case.ratio}% | batch {index}", flush=True)
         tasks.extend(evaluate_batch(case, index, *workflow.process_batch(index, reports, case.sources)))
-        batches.append({"batch_index": index, "source_reliability": workflow.finder.get_reliability()})
+        batches.append({"batch_index": index, "source_reliability": workflow.get_reliability()})
     correct = sum(task["evaluation"]["correct"] for task in tasks)
     if not tasks:
         raise ValueError(f"No media tasks in {case.path}.")
@@ -266,15 +269,19 @@ def main(argv=None):
     if not key:
         parser.error("Set the DEEPSEEK_API_KEY environment variable.")
     device = None if args.device == "auto" else args.device
-    finder = SemanticTruthFinder(use_sbert=False, local_files_only=args.local_files_only,
-                                 clip_model=args.clip_model, chart_model=args.chart_model,
-                                 image_device=device, beats_checkpoint=args.beats_checkpoint,
-                                 audio_device=device, video_ffmpeg=args.ffmpeg)
-    workflow = AgentWorkflow(DeepSeekClient(key, model=args.model), finder, workers=args.workers)
+    tools_factory = partial(make_ours_tools, {
+        "use_sbert": False, "local_files_only": args.local_files_only, "clip_model": args.clip_model,
+        "chart_model": args.chart_model, "image_device": device, "audio_device": device,
+        "beats_checkpoint": args.beats_checkpoint, "video_ffmpeg": args.ffmpeg,
+    })
+    client_factory = partial(DeepSeekClient, key, model=args.model)
+    node_factory = partial(SourceAgent, client_factory, tools_factory)
     summaries = []
-    for case in experiments(args, digests):
-        summaries.append(run_case(workflow, case, args.output_dir))
-        atomic_json(args.output_dir / "summary.json", {"model": args.model, "cases": summaries})
+    with SourceRuntime(node_factory, workers=args.workers) as agents:
+        workflow = OursProcessWorkflow(client_factory(), tools_factory(), agents)
+        for case in experiments(args, digests):
+            summaries.append(run_case(workflow, case, args.output_dir))
+            atomic_json(args.output_dir / "summary.json", {"model": args.model, "cases": summaries})
 
 
 if __name__ == "__main__":

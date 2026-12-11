@@ -86,6 +86,8 @@ def _similarities(left, right, scales, interval):
 
 
 class VideoAggregator:
+    feature_error = VideoDataError
+
     def __init__(self, *, extractor=None, base_dir=None, ffmpeg=None):
         self.extractor = extractor if extractor is not None else VideoExtractor(ffmpeg)
         self.base_dir = Path(base_dir or ".").resolve()
@@ -113,6 +115,9 @@ class VideoAggregator:
     def _mix(appearance, motion):
         return 0.5 * (appearance + motion)
 
+    def extract_candidate(self, path):
+        return self.extractor.extract(path)
+
     def build_pairwise(self, frame, reliabilities, weighted_median):
         frame = self.normalize_frame(frame)
         for object_id, group in frame.groupby("object", sort=True):
@@ -120,28 +125,31 @@ class VideoAggregator:
             for row in group.sort_values("website", kind="stable").itertuples():
                 path = (self.base_dir / row.fact).resolve()
                 try:
-                    native.append(self.extractor.extract(path))
+                    native.append(self.extract_candidate(path))
                 except VideoDataError as exc:
                     errors.append({"agent": row.website, "error": str(exc)})
                     continue
                 candidates.append((row.website, str(path)))
-            count = len(candidates)
-            pairs = []
-            if count < 2:
-                yield str(object_id), candidates, pairs, errors
-                continue
-
-            weights = np.array([reliabilities[source] for source, _ in candidates], dtype=float)
-            if not np.isfinite(weights).all() or (weights < 0).any():
-                raise ValueError("EqO-RepW requires finite, nonnegative source reputations.")
-            interval = weighted_median(np.array([video.typical_interval for video in native]), weights)
-            # 每条原始时间轴完成采样后即释放。
-            series = [native.pop(0).sample(interval) for _ in candidates]
-            scales = _common_scales(series, weights, weighted_median)
-            for i in range(count):
-                for j in range(i + 1, count):
-                    delta = _best_offset(series[i][0], series[j][0])
-                    shifted = tuple(feature.move(-delta) for feature in series[j])
-                    appearance, motion = _similarities(series[i], shifted, scales, interval)
-                    pairs.append((i, j, (appearance, motion)))
+            pairs = self.compare_features([source for source, _ in candidates], native, reliabilities, weighted_median)
             yield str(object_id), candidates, pairs, errors
+
+    def compare_features(self, sources, native, reliabilities, weighted_median):
+        count = len(sources)
+        if count < 2:
+            return []
+
+        weights = np.array([reliabilities[source] for source in sources], dtype=float)
+        if not np.isfinite(weights).all() or (weights < 0).any():
+            raise ValueError("EqO-RepW requires finite, nonnegative source reputations.")
+        interval = weighted_median(np.array([video.typical_interval for video in native]), weights)
+        # 每条原始时间轴完成采样后即释放。
+        series = [native.pop(0).sample(interval) for _ in sources]
+        scales = _common_scales(series, weights, weighted_median)
+        pairs = []
+        for i in range(count):
+            for j in range(i + 1, count):
+                delta = _best_offset(series[i][0], series[j][0])
+                shifted = tuple(feature.move(-delta) for feature in series[j])
+                appearance, motion = _similarities(series[i], shifted, scales, interval)
+                pairs.append((i, j, (appearance, motion)))
+        return pairs

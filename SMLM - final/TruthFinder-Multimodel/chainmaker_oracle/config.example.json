@@ -27,5 +27,16 @@
     "port": 8091,
     "public_base_url": "http://127.0.0.1:8091"
   },
+  "workflow": {
+    "state_directory": "state"
+  },
+  "collection": {
+    "host": "127.0.0.1",
+    "port": 8092,
+    "url": "http://127.0.0.1:8092",
+    "tokens_file": "node_tokens.json",
+    "timeout_seconds": 120,
+    "max_archive_bytes": 1073741824
+  },
   "poll_seconds": 3
 }

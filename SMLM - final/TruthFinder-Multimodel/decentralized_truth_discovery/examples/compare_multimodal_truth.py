@@ -128,7 +128,7 @@ def _run_ours(args, cases, references, digests):
     return [(row["correct"], row["tasks"]) for row in summaries]
 
 
-def _make_baseline(method, args, digests):
+def _make_baseline(method, args, digests, *, inference=None):
     package = f"decentralized_truth_discovery.baselines.{BASELINE_PACKAGES[method]}"
     if args.modality == "image":
         images = import_module(f"{package}.chart_images")
@@ -136,6 +136,8 @@ def _make_baseline(method, args, digests):
             clip_model=args.clip_model, chart_model=args.chart_model,
             device=args.device, local_files_only=args.local_files_only,
         )
+        if inference is not None:
+            extractor.inference = inference.image_for(extractor)
         cache = FeatureCache(args.cache_dir / method, {
             "schema": 1, "kind": "chart-features", "device": args.device, "runtime": runtime_versions(),
             "clip": model_identity(args.clip_model), "chart": model_identity(args.chart_model),
@@ -175,10 +177,11 @@ def _make_baseline(method, args, digests):
             "checkpoint": digests(extractor.checkpoint),
             "implementation": [digests(audio.__file__), digests(Path(audio.__file__).with_name("audio_features.py"))],
         }, digests, refresh=args.refresh)
+        model_embedding = None if inference is None else inference.audio_for(extractor, audio.AudioDataError)
 
         class CachedBeats(audio.BeatsAudioExtractor):
             def embedding(self, path, waveform):
-                compute = super().embedding
+                compute = model_embedding or super().embedding
                 return np.asarray(cache.get(path, lambda _: compute(path, waveform).tolist()))
 
         frontend = audio.AudioAggregator(extractor=CachedBeats(extractor.checkpoint, args.device))

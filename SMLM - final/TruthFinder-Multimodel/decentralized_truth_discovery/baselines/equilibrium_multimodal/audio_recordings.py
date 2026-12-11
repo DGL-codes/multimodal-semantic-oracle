@@ -136,6 +136,8 @@ def _similarities(left, right, scales):
 
 
 class AudioAggregator:
+    feature_error = AudioDataError
+
     def __init__(self, *, extractor=None, base_dir=None, checkpoint=None, device=None):
         self.extractor = extractor if extractor is not None else BeatsAudioExtractor(checkpoint, device)
         self.base_dir = Path(base_dir or ".").resolve()
@@ -163,6 +165,9 @@ class AudioAggregator:
     def _mix(embedding, spectral, temporal):
         return WEIGHTS @ (embedding, spectral, temporal)
 
+    def extract_candidate(self, path):
+        return self.extractor.extract(path)
+
     def build_pairwise(self, frame, reliabilities, weighted_median):
         frame = self.normalize_frame(frame)
         for object_id, group in frame.groupby("object", sort=True):
@@ -170,29 +175,31 @@ class AudioAggregator:
             for row in group.sort_values("website", kind="stable").itertuples():
                 path = (self.base_dir / row.fact).resolve()
                 try:
-                    features = self.extractor.extract(path)
+                    extracted.append(self.extract_candidate(path))
                 except AudioDataError as exc:
                     errors.append({"agent": row.website, "error": str(exc)})
                     continue
                 candidates.append((row.website, str(path)))
-                extracted.append(features)
-            count = len(candidates)
-            pairs = []
-            if count < 2:
-                yield str(object_id), candidates, pairs, errors
-                continue
-
-            weights = np.array([reliabilities[source] for source, _ in candidates], dtype=float)
-            if not np.isfinite(weights).all() or (weights < 0).any():
-                raise ValueError("EqO-RepW requires finite, nonnegative source reputations.")
-            series = [features.series for features in extracted]
-            scales = common_scales(series, weights)
-            vectors = np.stack([features.embedding for features in extracted])
-            embedding_similarity = np.clip(vectors @ vectors.T, 0, 1)
-            for i in range(count):
-                for j in range(i + 1, count):
-                    delta = best_offset(series[i][0], series[j][0])
-                    shifted = tuple(x.move(-delta) for x in series[j])
-                    spectral, temporal = _similarities(series[i], shifted, scales)
-                    pairs.append((i, j, (embedding_similarity[i, j], spectral, temporal)))
+            pairs = self.compare_features([source for source, _ in candidates], extracted, reliabilities, weighted_median)
             yield str(object_id), candidates, pairs, errors
+
+    def compare_features(self, sources, extracted, reliabilities, weighted_median):
+        count = len(sources)
+        if count < 2:
+            return []
+
+        weights = np.array([reliabilities[source] for source in sources], dtype=float)
+        if not np.isfinite(weights).all() or (weights < 0).any():
+            raise ValueError("EqO-RepW requires finite, nonnegative source reputations.")
+        series = [features.series for features in extracted]
+        scales = common_scales(series, weights)
+        vectors = np.stack([features.embedding for features in extracted])
+        embedding_similarity = np.clip(vectors @ vectors.T, 0, 1)
+        pairs = []
+        for i in range(count):
+            for j in range(i + 1, count):
+                delta = best_offset(series[i][0], series[j][0])
+                shifted = tuple(x.move(-delta) for x in series[j])
+                spectral, temporal = _similarities(series[i], shifted, scales)
+                pairs.append((i, j, (embedding_similarity[i, j], spectral, temporal)))
+        return pairs
