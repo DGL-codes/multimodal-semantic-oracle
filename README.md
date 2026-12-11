@@ -21,7 +21,7 @@ These versions were recorded on the server used for the paper's evaluation.
 
 ### Download the Models
 
-The weights are available for download. See [audion&image-models.txt](audion%26image-models.txt) for the download links for CLIP ViT-B/32, PP-Chart2Table, and BEATs Iter3+ AS2M. Place the files in the locations below so the evaluation commands can find them.
+The weights are available for download. See audion&image-models.txt for the download links for CLIP ViT-B/32, PP-Chart2Table, and BEATs Iter3+ AS2M. Place the files in the locations below so the evaluation commands can find them.
 
 | Modality | Model | Path relative to the release root |
 | --- | --- | --- |
