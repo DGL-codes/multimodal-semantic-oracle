@@ -1,10 +1,10 @@
 audio:
 BEATs Iter3+ (AS2M)
-https://huggingface.co/alibabasglab/beats/resolve/main/BEATs_iter3_plus_AS2M.pt?download=true
+https://huggingface.co/lpepino/beats_ckpts/resolve/main/BEATs_iter3_plus_AS2M.pt?download=true
 
 images:
 OpenAI CLIP ViT-B/32
-https://huggingface.co/openai/clip-vit-base-patch32/resolve/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/pytorch_model.bin?download=true
+https://huggingface.co/openai/clip-vit-base-patch32/tree/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268
 
 PaddlePaddle PP-Chart2Table
-https://huggingface.co/PaddlePaddle/PP-Chart2Table_safetensors/resolve/13f9fa591480881e8eba90080dee5f82020007b2/model.safetensors?download=true
+https://huggingface.co/PaddlePaddle/PP-Chart2Table_safetensors/tree/13f9fa591480881e8eba90080dee5f82020007b2
